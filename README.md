@@ -94,7 +94,7 @@ El enunciado pide un recorrido que funcione sin tocar código. El de BluffJack-A
 (con su confianza) y las señales ya extraídas. Solo hay que aceptar los dos asientos en la pantalla inicial y, cuando termine la calibración, pulsar **Espacio** («cartas repartidas»): a partir de ahí la mano
 se juega sola (incluida la confirmación de la carta dudosa). En este modo no hay vídeo: la interfaz enseña una silueta.
 
-> ⚠ **Honestidad:** `demo_session.jsonl` es **sintético** (lo genera [`scripts/make_demo_replay.py`](scripts/make_demo_replay.py)); no es una grabación real de personas. Las partidas reales quedan en `data/sessions/`, que Git ignora porque son datos biométricos.
+> **Honestidad:** `demo_session.jsonl` es **sintético** (lo genera [`scripts/make_demo_replay.py`](scripts/make_demo_replay.py)); no es una grabación real de personas. Las partidas reales quedan en `data/sessions/`, que Git ignora porque son datos biométricos.
 
 ## 5. Controles de teclado (alternativa completa a la voz)
 
