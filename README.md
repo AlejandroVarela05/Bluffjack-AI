@@ -4,7 +4,7 @@
 (cartas, fichas, bote y probabilidades), lleva la partida por **voz y teclado** y, con una cámara, muestra las señales observables de cada jugador
 **con su incertidumbre**. Al final de cada mano descubre las cartas y **comprueba si sus sospechas eran ciertas**: se audita contra la verdad y aprende.
 
-![La mesa](docs/mockups_v2/capturas_reales/P2_mesa_apuestas.jpg)
+![La mesa en directo, con los jugadores ocultos por privacidad](docs/mockups_v2/capturas_reales/mesa_en_directo_privacidad.png)
 
 > **Qué NO es:** no es un detector de mentiras. Mide señales (pulso relativo, parpadeo, gestos, empuje de fichas, tono de voz) y estima cuánto se parece
 > una decisión a las jugadas engañosas anteriores *de esa misma persona*. Siempre enseña su acierto real al lado. Todo se procesa en local y **no se guarda vídeo ni audio**.
