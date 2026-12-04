@@ -1,0 +1,5 @@
+experimento: E1
+parametros:
+  max_sujetos: 42
+  ruta: C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\data\datasets\UBFC-rPPG\DATASET_2
+semilla: 42

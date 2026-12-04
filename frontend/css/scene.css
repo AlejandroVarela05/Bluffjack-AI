@@ -1,0 +1,22 @@
+/*
+ * Aquí defino la escena, con el fondo, la luz cenital tipo foco, la viñeta oscura y la distribución general de la
+ * pantalla. Quiero que parezca una escena de casino y no una página web, con un tapete de fieltro en perspectiva con
+ * borde de madera acolchado y un tema oscuro por defecto, como en una retransmisión de póker.
+ */
+body::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background:
+    radial-gradient(ellipse at 50% 34%, rgba(255, 244, 214, 0.20), transparent 55%),   /* luz cenital */
+    radial-gradient(ellipse at center, transparent 48%, rgba(0, 0, 0, 0.78) 100%);     /* viñeta */
+}
+#mesa.escena {
+  position: relative; z-index: 1;
+  display: grid; grid-template-columns: minmax(210px, 24%) 1fr minmax(210px, 24%);
+  gap: var(--esp); padding: 14px 18px 8px;
+  height: calc(100vh - 150px);
+  perspective: 1400px;
+}
+@media (max-width: 900px) {
+  #mesa.escena { grid-template-columns: 1fr; height: auto; overflow-y: auto; }
+  body { overflow: auto; }
+}

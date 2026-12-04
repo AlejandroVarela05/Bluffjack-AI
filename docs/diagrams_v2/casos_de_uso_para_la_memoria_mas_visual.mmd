@@ -1,0 +1,15 @@
+%% Casos de uso de BluffJack (v2), versión para la memoria: los casos van numerados como en las fichas (UC1 a UC10), en el mismo orden, con los actores a los lados.
+%%{init: {"flowchart": {"nodeSpacing": 30, "rankSpacing": 110, "padding": 14, "curve": "basis", "wrappingWidth": 400}}}%%
+flowchart LR
+    J["Jugador"] --> UC1("UC1 · Calibrarse")
+    J --> UC2("UC2 · Mirar la carta")
+    J --> UC3("UC3 · Apostar")
+    J --> UC4("UC4 · Enseñar carta")
+    UC4 -. extiende .-> UC5("UC5 · Confirmar carta")
+    J --> UC6("UC6 · Showdown y auditoría")
+    J --> UC7("UC7 · Ver perfil")
+    J --> UC8("UC8 · Borrar datos")
+    E["Espectador"] --> UC9("UC9 · Ver la mesa")
+    S[("Sistema")] --> UC10("UC10 · Degradar modalidades")
+    UC3 -. incluye .-> UC10
+    UC1 -. incluye .-> UC10

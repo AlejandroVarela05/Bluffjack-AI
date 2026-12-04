@@ -1,0 +1,7 @@
+experimento: E9
+parametros:
+  instruccion: config
+  modelo: null
+  n_manos: 60
+  temperatura: null
+semilla: 11

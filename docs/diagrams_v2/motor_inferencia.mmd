@@ -1,0 +1,66 @@
+%% Aquí dibujo el motor de inferencia de BluffJack tal y como lo hace el código de src/bluffjack/inference/, como explico en la sección 3.3. Los números salen de los archivos reales. Lo que tiene trazo discontinuo está en el código, pero hoy nadie lo alimenta (ver la leyenda).
+%%{init: {"flowchart": {"wrappingWidth": 520, "nodeSpacing": 28, "rankSpacing": 50, "curve": "basis", "padding": 10}}}%%
+flowchart TB
+    CAL["Calibración guiada (app.py)<br/>50 s, o 30 s si los dos ya tienen perfil<br/>acumula blendshapes de tensión, asimetrías,<br/>mirada, cabeceo y pulso"]
+    PER[("Perfil guardado (SQLite)<br/>línea base · pesos β · estadísticas")]
+    LENTA["Actualización lenta (media exponencial, α = 0,01)<br/>fuera de ventanas de observación y de habla<br/>definida en baseline.py, sin ninguna llamada"]
+
+    LB["① Línea base robusta (baseline.py)<br/>por asiento y rasgo: mediana y MAD<br/>(con al menos 5 muestras)<br/>z = clip((x − mediana) / max(1,4826·MAD, ε), ±3,5)<br/>ε = 0,01 · pulso: sigma mínima de 2,0 lpm"]
+    SINBASE["Sin muestras de calibración:<br/>tasa de parpadeo, F0 e intensidad<br/>su z vale siempre 0"]
+
+    RAS["Rasgos de cada asiento, cada uno con (z, q)<br/>pulso_rel_z · q = sigmoide(0,5·SNR en dB)<br/>inquietud_z = clip(1,5·ln(energía relativa), ±3,5)<br/>parpadeo_z, f0_z, intensidad_z: z de línea base<br/>activacion_vocal_z = 6·(p − 0,5), p de la voz<br/>q = 1,0 en todos menos en el pulso"]
+    QUAL["② Calidad por modalidad, de 0 a 1<br/>(quality.py + policies.py)<br/>cara y manos: fracción de fotogramas con<br/>detección en 2 s · pulso: sigmoide(0,5·SNR)<br/>histéresis cada 0,5 s: bajo 0,5 más de 1,0 s<br/>→ no disponible; desde 0,5 más de 2,0 s<br/>→ disponible · sin dato de calidad → 1,0"]
+
+    subgraph Informativo["Camino informativo, 10 veces por segundo"]
+        IDX["③ Índice de activación A e incertidumbre U<br/>(indices.py)<br/>A = 100·sigmoide(Σ q·w·z / Σ q·w)<br/>U = 1 − Σ q·w / Σ w<br/>w: pulso 1,5 · parpadeo 0,8 · inquietud 1,0<br/>F0 1,0 · intensidad 0,7 · activación vocal 1,0<br/>(Σ w = 6,0) · rasgo que falta: q = 0<br/>sin ninguna señal: A = 50, U = 1"]
+        INC["Aviso de incongruencia (indices.py)<br/>expresión − max(pulso, voz) mayor que 1,5<br/>q del pulso mayor que 0,5<br/>y (duración mayor que 1,5 s<br/>o asimetría mayor que 2,0)"]
+    end
+
+    subgraph Decision["Camino de decisión, al aceptar una orden de juego"]
+        EV["Orden aceptada (engine._al_comando)<br/>apostar · subir · pasar · igualar ·<br/>plantarse · carta"]
+        EMB["Embedding de la ventana y rareza<br/>engine.embeddings_ventana: nadie lo rellena<br/>el bloque embedding (17 rasgos)<br/>llega siempre ausente"]
+        VEC["④ Vector de rasgos de la decisión<br/>(feature_blocks.construir)<br/>huella de la ventana: desde el inicio de su<br/>última ventana de observación (máximo 30 s<br/>atrás) hasta la orden + latencia de decisión<br/>+ contexto de juego<br/>6 bloques, 46 rasgos acotados<br/>bloque con peso bajo 0,25 → todo a 0, ausente<br/>sin biometría: solo el bloque de juego"]
+        PRIOR["Punto de partida del modelo (engine.sentar)<br/>jugador nuevo: prior β de su nivel declarado<br/>(novato · intermedio · experto), levels.py<br/>intercepto −0,6, escala 0,5<br/>jugador conocido: β guardados en su perfil"]
+        MOD["⑤ Modelo de farol del jugador (bluff_model.py)<br/>regresión logística<br/>logit = β0 + Σ βk·xk · p = sigmoide(logit)<br/>con el prior y sin señales: p = sigmoide(−0,6) ≈ 0,35<br/>menos de 5 eventos etiquetados: «calibrando»"]
+    end
+
+    AUD["⑥ Auditoría del showdown (audit.py)<br/>con la suma real de cada jugador etiqueta<br/>cada decisión (labels.py): 1 engañosa,<br/>0 honesta, sin etiqueta si es ambigua<br/>la empareja con la p guardada<br/>acierto = (p mayor que 0,5) igual a la etiqueta"]
+    UPD["⑦ Actualización del modelo (ajustar_map)<br/>MAP con Newton-Raphson, hasta 8 iteraciones<br/>(para si el paso es menor que 1e-6)<br/>reajusta desde el prior con todos los eventos<br/>de la sesión · regularizado con τ = 1,0"]
+    AUX["Estadísticas del jugador<br/>nivel observado, desde 10 eventos etiquetados:<br/>el prior de nivel que mejor explica sus eventos<br/>marcador IA contra rival (McNemar exacto)"]
+    GUARDA["⑧ Perfil (engine.guardar_perfiles)<br/>al terminar la sesión: pesos β, línea base<br/>y estadísticas, solo si marcó «recuérdame»<br/>y tiene biometría"]
+    UI["Interfaz web<br/>barra de activación con banda de incertidumbre<br/>veredicto del showdown: p, 3 mayores<br/>contribuciones βk·xk y acierto"]
+
+    LEY["Leyenda: trazo discontinuo = existe en el código,<br/>pero hoy nadie lo alimenta"]
+
+    CAL -- "mediana y MAD al cerrar" --> LB
+    PER -- "jugador conocido:<br/>cargar (arranque en caliente)" --> LB
+    LENTA -.-> LB
+    SINBASE -.-> RAS
+    LB -- "z de cada valor nuevo" --> RAS
+    LB ~~~ QUAL
+
+    RAS -- "(z, q)" --> IDX
+    RAS -. "faltan expresion_z, duracion_expr<br/>y asimetria_z: ningún emisor" .-> INC
+    QUAL -- "calidad del pulso" --> INC
+    IDX --> UI
+    INC -.-> UI
+    IDX ~~~ INC
+
+    LB -- "z de gestos, mirada y latencia" --> VEC
+    QUAL -- "peso de cada bloque: su calidad,<br/>o 0 si no está disponible" --> VEC
+    EV --> VEC
+    EMB -.-> VEC
+    VEC -- "x" --> MOD
+    PER --> PRIOR
+    PRIOR -- "β inicial" --> MOD
+    MOD -- "p, contribuciones y x,<br/>guardados por id de acción" --> AUD
+    AUD --> UPD
+    UPD -- "β nuevos para la siguiente decisión" --> MOD
+    AUD --> AUX
+    AUD --> UI
+    UPD --> GUARDA
+    AUX --> GUARDA
+    GUARDA ~~~ LEY
+
+    classDef noalimentado stroke-dasharray: 6 4,fill:#f4f4f4,stroke:#777,color:#444
+    class LENTA,SINBASE,INC,EMB,LEY noalimentado

@@ -1,0 +1,2 @@
+=== E6 · 2026-11-18 01:58:53 · semilla 7 ===
+[saltado] Hacen falta ≥ 40 eventos etiquetados de ≥ 2 jugadores y con las dos clases (hay 0). Juega más partidas con amigos (el showdown etiqueta cada mano).

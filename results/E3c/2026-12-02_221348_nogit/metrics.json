@@ -1,0 +1,29 @@
+{
+  "_notas": {
+    "limitacion": "La verdad es quien tiene el turno, una orden dicha fuera de turno cuenta como error. Pocos hablantes."
+  },
+  "acierto_labios_solo (órdenes con ambas fuentes)": {
+    "valor": 0.8604651162790697,
+    "ic_bajo": 0.8081395348837209,
+    "ic_alto": 0.9127906976744186,
+    "n": 172
+  },
+  "acierto_voz_solo (órdenes con ambas fuentes)": {
+    "valor": 0.8895348837209303,
+    "ic_bajo": 0.8372093023255814,
+    "ic_alto": 0.936046511627907,
+    "n": 172
+  },
+  "acierto_fusion (órdenes con ambas fuentes)": {
+    "valor": 0.9593023255813954,
+    "ic_bajo": 0.9244186046511628,
+    "ic_alto": 0.9825581395348837,
+    "n": 172
+  },
+  "criterio_fusion_ge_cada_fuente": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  }
+}

@@ -1,0 +1,2 @@
+=== E5 · 2026-11-18 01:58:53 · semilla 42 ===
+[saltado] Falta la grabación D2-mini (D2_P01_luzN.mp4, D2_cues.csv y D2_blocks.csv en C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\data\D2_mini). Se graba una vez (~25 min) siguiendo el audio de pautas de scripts/make_cues.py y se sincroniza con scripts/sincronizar_d2.py.

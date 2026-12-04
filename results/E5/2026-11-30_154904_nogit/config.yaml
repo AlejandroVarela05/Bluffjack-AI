@@ -1,0 +1,5 @@
+experimento: E5
+parametros:
+  carpeta: C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\data\D2_mini
+  protocolo: corregido
+semilla: 42

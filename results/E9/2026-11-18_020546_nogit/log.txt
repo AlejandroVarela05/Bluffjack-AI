@@ -1,0 +1,41 @@
+=== E9 · 2026-11-18 02:05:46 · semilla 11 ===
+Modelo qwen2.5:3b · instrucción «base» · temperatura 0.2
+Calentando el modelo (la 1.ª ejecución sin calentar dejó 11 de 30 resúmenes en timeout por la carga en frío)...
+mano 1: llm · La mano terminó con el jugador 1 ganando con una pareja de ocho, EXCLUSIVAMENTE con las ca
+mano 2: plantilla · Mano 2: gana el jugador 1 con 17. El jugador 1 sumó 17 y el jugador 2 sumó 16.
+mano 3: plantilla · Mano 3: gana el jugador 2 con 20. El jugador 1 sumó 16 y el jugador 2 sumó 20.
+mano 4: llm · La mano incluye el dos de corazones y el nueve de tréboles, con una suma de 19, ganada por
+mano 5: llm · Cartas del jugador ganador: ocho de picas y nueve de tréboles. Suma: 17. Cartas del jugado
+mano 6: llm · La mano muestra un 6 de picas y una 2 de picas contra un 2 de tréboles y una 6 de tréboles
+mano 7: plantilla · Mano 7: gana el jugador 1 con 17. El jugador 1 sumó 17 y el jugador 2 sumó 6.
+mano 8: plantilla · Mano 8: gana el jugador 1 con 16. El jugador 1 sumó 16 y el jugador 2 sumó 12.
+mano 9: plantilla · Mano 9: gana el jugador 1 con 14. El jugador 1 sumó 14 y el jugador 2 sumó 8.
+mano 10: plantilla · Mano 10: gana el jugador 1 con 20. El jugador 1 sumó 20 y el jugador 2 sumó 18.
+mano 11: llm · La mano muestra un as de diamantes y un rey de tréboles para el jugador 1, sumando 21 punt
+mano 12: llm · La mano incluye el ocho de tréboles y el diez de corazones, sumando 18, que es igual al va
+mano 13: llm · La mano incluye la sota de diamantes y la reina de diamantes del jugador 1, sumando 20 pun
+mano 14: llm · La mano muestra un doble de corazones y un doble de diamantes como cartas habladas, con un
+mano 15: llm · El crupier reveló las cartas As de tréboles, Dos de tréboles, Tres de tréboles y Sota de p
+mano 16: plantilla · Mano 16: gana el jugador 1 con 18. El jugador 1 sumó 18 y el jugador 2 sumó 9.
+mano 17: llm · La mano incluye el as de picas y el tres de picas contra el as de picas y el cinco de diam
+mano 18: plantilla · Mano 18: gana el jugador 2 con 17. El jugador 1 sumó 10 y el jugador 2 sumó 17.
+mano 19: llm · La mano muestra un siete de tréboles y una reina de picas como cartas del jugador ganador 
+mano 20: plantilla · Mano 20: gana el jugador 1 con 15. El jugador 1 sumó 15 y el jugador 2 sumó 14.
+mano 21: llm · La mano terminó con un 21 para el jugador 1, quien tenía 16 puntos con las cartas ocho de 
+mano 22: llm · La mano incluye el ocho de diamantes y el nueve de tréboles del jugador 1, que suman 19. E
+mano 23: llm · La mano incluye el As de Picas y el Rey de Picas, sumando 19 puntos, igualando al ganador.
+mano 24: llm · La mano muestra un diez de diamantes y un cuatro de tréboles contra un rey de tréboles y u
+mano 25: llm · La mano incluye la sota de corazones y el cuatro de diamantes para el jugador ganador de 2
+mano 26: plantilla · Mano 26: gana el jugador 2 con 16. El jugador 1 sumó 10 y el jugador 2 sumó 16.
+mano 27: plantilla · Mano 27: gana el jugador 2 con 18. El jugador 1 sumó 16 y el jugador 2 sumó 18.
+mano 28: plantilla · Mano 28: gana el jugador 1 con 18. El jugador 1 sumó 18 y el jugador 2 sumó 18.
+mano 29: plantilla · Mano 29: gana el jugador 2 con 18. El jugador 1 sumó 12 y el jugador 2 sumó 18.
+mano 30: llm · La mano incluye el as de diamantes y el as de picas para el ganador, mientras que el jugad
+[métrica] resumenes_totales = 30
+[métrica] porcentaje_con_dato_inventado_antes_de_verificar = 43.33 n=30
+[métrica] porcentaje_rechazados = 43.33 n=30
+[métrica] timeouts_o_sin_respuesta = 0 n=30
+[métrica] latencia_p50_s = 0.768 n=30
+[métrica] latencia_p95_s = 0.9153 n=30
+[métrica] datos_falsos_mostrados = 0 n=30
+[métrica] criterio_cero_datos_falsos_mostrados = 1

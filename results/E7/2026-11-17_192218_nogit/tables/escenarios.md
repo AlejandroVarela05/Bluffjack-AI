@@ -1,0 +1,12 @@
+| fallo                                 | esperado                                                          | observado                                                           |   t_aviso_s | ok   | reinicio   |
+|:--------------------------------------|:------------------------------------------------------------------|:--------------------------------------------------------------------|------------:|:-----|:-----------|
+| cara no visible (F7)                  | banner < 2 s; índices sin cara (solo voz y juego); el juego sigue | banner en 1.1 s; pesos cara/embedding = 0.0/0.0; juego sigue = True |         1.1 | True | False      |
+| cara vuelve a verse                   | banner se retira tras ~2 s de calidad buena (histéresis)          | modalidad disponible de nuevo en 2.1 s                              |         2.1 | True | False      |
+| fallo breve de 0,5 s                  | NO sale banner (histéresis)                                       | disponible = True                                                   |         0   | True | False      |
+| pulso con SNR bajo                    | se excluye el pulso; resto de señales intactas                    | pulso no disponible en 1.1 s; cara disponible = True                |         1.1 | True | False      |
+| micrófono silenciado / ruido (F6, F8) | banner «usa el teclado»; el teclado da órdenes                    | banner en 1.1 s; teclado acepta orden = True                        |         1.1 | True | False      |
+| ASR no entiende (2 veces)             | 1.ª vez pedir repetir; 2.ª ofrecer el teclado                     | ofrecer_teclado = [False, True]                                     |         0   | True | False      |
+| carta duplicada (ya en la mesa)       | pide confirmación con otras candidatas; no corrompe el estado     | fase = CONFIRMAR; QS visibles en mesa = 1                           |         0   | True | False      |
+| narrador suena en el micrófono        | audio marcado como eco, no se analiza                             | es_eco mientras habla = True                                        |         0   | True | False      |
+| fallo del narrador (TTS)              | solo subtítulos; el juego sigue                                   | frases emitidas = 1                                                 |         0   | True | False      |
+| asiento «sin análisis biométrico»     | solo el bloque de juego aporta rasgos                             | bloques presentes = ['juego']                                       |         0   | True | False      |

@@ -1,0 +1,13 @@
+# Aquí defino el entorno conda del proyecto. Fijo Python 3.11, que es el que pide el documento de arquitectura por ser
+# compatible con MediaPipe y PyTorch, y delego el resto en requirements.txt, para tener las versiones fijadas en un
+# solo sitio. Para crearlo y activarlo se ejecuta conda env create -f environment.yml y luego conda activate
+# bluffjack.
+name: bluffjack
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
+      - -e .

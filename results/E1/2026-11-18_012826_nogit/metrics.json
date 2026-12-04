@@ -1,0 +1,116 @@
+{
+  "mae_green": {
+    "valor": 19.828372619533482,
+    "ic_bajo": 17.13128330413336,
+    "ic_alto": 22.676232351131457,
+    "n": 249
+  },
+  "rmse_green": {
+    "valor": 30.339207748824585,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "pearson_green": {
+    "valor": 0.2632528714565692,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "mae_chrom": {
+    "valor": 13.042573209655151,
+    "ic_bajo": 10.135062848185463,
+    "ic_alto": 16.283615269332397,
+    "n": 249
+  },
+  "rmse_chrom": {
+    "valor": 28.219215187684622,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "pearson_chrom": {
+    "valor": 0.30016275267604897,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "mae_ica": {
+    "valor": 18.370775281788003,
+    "ic_bajo": 15.380394891917243,
+    "ic_alto": 21.718758433788853,
+    "n": 249
+  },
+  "rmse_ica": {
+    "valor": 31.9809276715604,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "pearson_ica": {
+    "valor": 0.18165905156673928,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "mae_pos": {
+    "valor": 16.078391947481013,
+    "ic_bajo": 12.85737966085718,
+    "ic_alto": 19.62934327861557,
+    "n": 249
+  },
+  "rmse_pos": {
+    "valor": 31.87357976696491,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "pearson_pos": {
+    "valor": 0.12463181463743633,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "mae_pos_snr": {
+    "valor": 15.814455305564493,
+    "ic_bajo": 13.085474188782296,
+    "ic_alto": 18.862999814715046,
+    "n": 249
+  },
+  "rmse_pos_snr": {
+    "valor": 28.084031881676918,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "pearson_pos_snr": {
+    "valor": 0.20007164653505136,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "mae_pos_snr_kalman": {
+    "valor": 15.33987186163299,
+    "ic_bajo": 12.689645434255688,
+    "ic_alto": 18.198866144110507,
+    "n": 249
+  },
+  "rmse_pos_snr_kalman": {
+    "valor": 27.103176877767837,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "pearson_pos_snr_kalman": {
+    "valor": 0.22442356930267593,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 249
+  },
+  "criterio_nuestro_le_pos_en_mae": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  }
+}

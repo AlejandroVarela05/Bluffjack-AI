@@ -1,0 +1,21 @@
+%% Aquí dibujo la secuencia 1, en la que digo "enseño reina de picas" con confianza baja y el sistema pide una confirmación n-best.
+sequenceDiagram
+    actor J as Jugador 1
+    participant Mic as Audio (VAD + Vosk)
+    participant Fus as Fusión de órdenes
+    participant FSM as Máquina de estados
+    participant UI as Web (navegador)
+    participant Nar as Narrador (fisión + TTS)
+    J->>Mic: «enseño reina de picas»
+    Mic-->>UI: voice.start (< 100 ms) → «te escucho»
+    Mic->>Fus: asr.command (texto, confianza 0,52, n-best: Q♠ 0,52 · K♠ 0,41 · J♠ 0,07)
+    Fus->>Fus: labios + voz → atribuye asiento 1
+    Fus->>Fus: confianza < 0,92 → carta dudosa (coste alto)
+    Fus->>FSM: pedir_confirmacion([Q♠, K♠, J♠])
+    FSM-->>UI: state = CONFIRMAR + confirm_request
+    FSM-->>Nar: evento «confirmacion»
+    Nar-->>J: «¿Has dicho reina de picas o rey de picas?» (+ subtítulo)
+    J->>Fus: «uno» (o tecla 1 / clic)
+    Fus->>FSM: confirmar(1) → carta Q♠ con confianza 1
+    FSM->>FSM: valida que Q♠ no está en la mesa, aplica, turno al rival
+    FSM-->>UI: state = PEDIR (Q♠ visible, P(pasarse) recalculada)

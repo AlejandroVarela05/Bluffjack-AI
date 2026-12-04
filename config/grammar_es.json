@@ -1,0 +1,94 @@
+{
+  "_comentario": "Gramática cerrada de órdenes. Vosk solo puede devolver frases de esta lista (más las comunes y [unk]), por eso es rápido y predecible. command_parser.py expande las plantillas {hueco} con el vocabulario. Cada frase de aquí tiene que existir también como patrón en command_parser._PATRONES (lo comprueba tests/test_parser.py) y cada palabra tiene que estar en el vocabulario del modelo Vosk (lo comprueba tests/test_vocabulario_vosk.py). Versión 2: ampliada con muchos sinónimos y formas naturales de decir lo mismo, porque en los ensayos previos se vio que un vocabulario tan corto obligaba a conocer la frase exacta.",
+  "vocabulario": {
+    "valores": {
+      "as": ["as"],
+      "dos": ["dos"],
+      "tres": ["tres"],
+      "cuatro": ["cuatro"],
+      "cinco": ["cinco"],
+      "seis": ["seis"],
+      "siete": ["siete"],
+      "ocho": ["ocho"],
+      "nueve": ["nueve"],
+      "diez": ["diez"],
+      "sota": ["sota", "jota"],
+      "reina": ["reina", "dama"],
+      "rey": ["rey"]
+    },
+    "palos": {
+      "picas": ["picas"],
+      "corazones": ["corazones"],
+      "diamantes": ["diamantes", "rombos"],
+      "treboles": ["treboles"]
+    },
+    "cantidades": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200],
+    "jugadores": { "1": ["uno"], "2": ["dos"] }
+  },
+  "fases": {
+    "REPARTO": [
+      "listo", "listos", "siguiente", "adelante", "vamos", "seguimos", "dale", "empezamos", "empieza",
+      "podemos empezar", "todo listo", "cartas repartidas", "cartas listas",
+      "ya está", "ya estamos", "ya estamos listos", "ya estamos todos",
+      "ya tengo carta", "ya tengo mi carta", "ya tenemos carta", "ya tenemos todos carta",
+      "ya tenemos las cartas", "ya tenemos todas las cartas",
+      "ya vi mi carta", "ya he visto mi carta", "ya miré", "ya hemos mirado"
+    ],
+    "APUESTAS": [
+      "apuesto {cantidad}", "apuesto {cantidad} fichas", "pongo {cantidad}", "pongo {cantidad} fichas",
+      "meto {cantidad}", "meto {cantidad} fichas",
+      "subo a {cantidad}", "subo {cantidad}", "subo hasta {cantidad}", "subo a {cantidad} fichas",
+      "subo la apuesta a {cantidad}", "aumento a {cantidad}", "elevo a {cantidad}",
+      "paso", "paso turno", "no apuesto", "no subo",
+      "igual", "igualar", "igual la apuesta", "voy", "veo", "veo la apuesta", "la veo", "te sigo", "sigo",
+      "acepto", "acepto la apuesta", "pago", "pago la apuesta", "me apunto",
+      "me retiro", "no voy", "me voy", "me rindo", "abandono", "me bajo", "me tiro", "tiro las cartas",
+      "me descarto", "no te sigo", "no veo", "no acepto", "fuera"
+    ],
+    "PEDIR": [
+      "pido carta", "carta", "otra carta", "dame carta", "dame otra carta", "dame otra", "dame una más",
+      "quiero carta", "quiero otra carta", "quiero otra", "pido otra carta", "pido otra", "pido una más",
+      "una más", "robo", "robo carta",
+      "me planto", "plantado", "me quedo", "me quedo así", "me quedo con estas", "me quedo con esto",
+      "no quiero carta", "no quiero más", "no pido", "no pido carta", "paso"
+    ],
+    "ENSEÑAR": [
+      "enseño {valor} de {palo}", "muestro {valor} de {palo}", "tenía {valor} de {palo}",
+      "jugador {jugador} enseña {valor} de {palo}", "jugador {jugador} muestra {valor} de {palo}",
+      "jugador {jugador} tiene {valor} de {palo}", "jugador {jugador} tenía {valor} de {palo}",
+      "tengo {valor} de {palo}", "es {valor} de {palo}", "mi carta es {valor} de {palo}", "era {valor} de {palo}",
+      "{valor} de {palo}", "me salió {valor} de {palo}", "saqué {valor} de {palo}",
+      "levanto {valor} de {palo}", "descubro {valor} de {palo}"
+    ],
+    "CONFIRMAR": [
+      "uno", "dos", "tres", "otra", "sí", "si", "no",
+      "primera", "segunda", "tercera", "opción uno", "opción dos", "opción tres",
+      "correcto", "exacto", "eso es", "esa no", "ninguna", "incorrecto", "no es esa"
+    ],
+    "SHOWDOWN": [
+      "enseño {valor} de {palo}", "muestro {valor} de {palo}", "tenía {valor} de {palo}",
+      "jugador {jugador} enseña {valor} de {palo}", "jugador {jugador} muestra {valor} de {palo}",
+      "jugador {jugador} tiene {valor} de {palo}", "jugador {jugador} tenía {valor} de {palo}",
+      "tengo {valor} de {palo}", "es {valor} de {palo}", "mi carta es {valor} de {palo}", "era {valor} de {palo}",
+      "{valor} de {palo}", "me salió {valor} de {palo}", "saqué {valor} de {palo}",
+      "levanto {valor} de {palo}", "descubro {valor} de {palo}"
+    ],
+    "FIN_SIN_SHOWDOWN": [
+      "enseño {valor} de {palo}", "muestro {valor} de {palo}", "tenía {valor} de {palo}",
+      "jugador {jugador} enseña {valor} de {palo}", "tengo {valor} de {palo}", "es {valor} de {palo}",
+      "{valor} de {palo}",
+      "no enseño", "no muestro", "no quiero enseñar", "prefiero no enseñar", "me guardo la carta"
+    ],
+    "REVISION": [
+      "listo", "listos", "siguiente", "adelante", "vamos", "seguimos", "dale", "empezamos", "empieza",
+      "siguiente mano", "nueva mano", "otra mano", "ya está", "ya estamos"
+    ]
+  },
+  "alias_fases": { "APUESTAS_2": "APUESTAS" },
+  "comunes": [
+    "deshacer", "atrás", "vuelve atrás", "me equivoqué", "me he equivocado",
+    "repite", "repítelo", "otra vez",
+    "ayuda", "ayúdame", "qué puedo decir", "qué hago", "opciones"
+  ],
+  "palabra_comodin": "[unk]"
+}

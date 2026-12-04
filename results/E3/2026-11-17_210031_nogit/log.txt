@@ -1,0 +1,11 @@
+=== E3 · 2026-11-17 21:00:31 · semilla 42 ===
+[métrica] vosk_gramatica_acierto_sin_ruido = 0.7969 (IC 0.7396–0.849) n=192
+[métrica] vosk_gramatica_acierto_con_ruido = 0.7882 (IC 0.7552–0.8212) n=576
+[métrica] vosk_gramatica_latencia_p95_ms = 56.23 n=768
+[métrica] whisper_base_acierto_sin_ruido = 0.4896 (IC 0.4167–0.5573) n=192
+[métrica] whisper_base_acierto_con_ruido = 0.4583 (IC 0.4167–0.5) n=576
+[métrica] whisper_base_latencia_p95_ms = 898.1 n=768
+[métrica] whisper_tiny_acierto_sin_ruido = 0.5469 (IC 0.4792–0.6146) n=192
+[métrica] whisper_tiny_acierto_con_ruido = 0.4392 (IC 0.401–0.4809) n=576
+[métrica] whisper_tiny_latencia_p95_ms = 1149 n=768
+[métrica] cartas_erroneas_que_piden_confirmacion = 0 n=88

@@ -1,0 +1,2 @@
+skipped
+Los CSV del estudio están vacíos: todavía no hay sesiones con personas ajenas al grupo.

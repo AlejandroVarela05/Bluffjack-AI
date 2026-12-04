@@ -1,0 +1,78 @@
+<!doctype html>
+<!--
+  Aquí monto la página de BluffJack-AI. Para empezar defino la estructura, que son las zonas fijas, con la barra
+  de estado, la escena de la mesa, las dos cápsulas de jugador, el rótulo del narrador y la barra de frases
+  válidas, y un contenedor por pantalla, de P0 a P6, que main.js muestra u oculta según la fase que dice el
+  servidor. No hay lógica de juego aquí, ya que la página solo pinta. Así mismo, los subtítulos del narrador van
+  en una región ARIA "live" para que un lector de pantalla los anuncie.
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BluffJack-AI</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/scene.css">
+  <link rel="stylesheet" href="css/table.css">
+  <link rel="stylesheet" href="css/pods.css">
+  <link rel="stylesheet" href="css/broadcast.css">
+</head>
+<body>
+  <a class="saltar" href="#mesa">Saltar a la mesa</a>
+
+  <!-- Barra superior estilo retransmisión, con "EN DIRECTO", la mano, el bote y los cuatro iconos de estado fijos -->
+  <header id="barra-estado" role="status">
+    <div class="directo"><span class="punto-directo" aria-hidden="true"></span> EN DIRECTO
+      · Mano <b id="n-mano">0</b> · Bote <b id="n-bote">0</b> fichas</div>
+    <div class="estados" id="estados">
+      <span class="estado" data-mod="camara">Cámara <i class="forma">●</i><em>ok</em></span>
+      <span class="estado" data-mod="pulso">Pulso <i class="forma">●</i><em>ok</em></span>
+      <span class="estado" data-mod="audio">Micro <i class="forma">●</i><em>ok</em></span>
+      <span class="estado" data-mod="narrador">Narrador <i class="forma">●</i><em>ok</em></span>
+      <span class="te-escucho" id="te-escucho" aria-live="off">● te escucho</span>
+      <button id="btn-a11y" class="icono" aria-haspopup="dialog" title="Accesibilidad">Aa</button>
+    </div>
+  </header>
+
+  <div id="banners" aria-live="assertive"></div>
+
+  <main id="mesa" class="escena">
+    <!-- Cápsula del jugador 1, que va a la izquierda -->
+    <aside class="pod" id="pod-1" aria-label="Jugador 1"></aside>
+
+    <!-- Tapete con el mazo, el bote, las cartas y las probabilidades -->
+    <section class="tapete" id="tapete" aria-label="Tapete de juego">
+      <div class="mazo" id="mazo" aria-hidden="true"></div>
+      <div class="bote" id="bote" aria-label="Bote"></div>
+      <div class="mano mano-1" id="mano-1"></div>
+      <div class="mano mano-2" id="mano-2"></div>
+      <div class="prob" id="prob-1"></div>
+      <div class="prob" id="prob-2"></div>
+    </section>
+
+    <aside class="pod" id="pod-2" aria-label="Jugador 2"></aside>
+  </main>
+
+  <!-- Rótulo inferior del narrador y barra de frases y atajos válidos ahora, siguiendo reconocer antes que recordar -->
+  <div id="rotulo-narrador"><b>NARRADOR</b> <span id="texto-narrador">…</span></div>
+  <div id="subtitulo-aria" class="sr-only" aria-live="polite"></div>
+  <footer id="barra-atajos"><span id="texto-atajos">Puedes decir…</span>
+    <span id="buffer-teclado" aria-live="polite"></span></footer>
+  <div id="transcripcion" aria-hidden="true"></div>
+
+  <!-- Aquí van las pantallas de P0 a P6 -->
+  <section class="pantalla" id="p0" aria-labelledby="t-p0"></section>
+  <section class="pantalla" id="p1" aria-labelledby="t-p1" hidden></section>
+  <section class="pantalla" id="p1b" aria-labelledby="t-p1b" hidden></section>
+  <section class="pantalla superposicion" id="p3" role="dialog" aria-modal="true" aria-labelledby="t-p3" hidden></section>
+  <section class="pantalla superposicion" id="p4" role="dialog" aria-labelledby="t-p4" hidden></section>
+  <section class="pantalla" id="p5" aria-labelledby="t-p5" hidden></section>
+  <section class="pantalla superposicion" id="p6" role="dialog" aria-modal="true" aria-labelledby="t-p6" hidden></section>
+
+  <!-- Panel de latencias (F2) y panel de accesibilidad -->
+  <aside id="panel-f2" hidden aria-label="Latencias en directo"></aside>
+  <dialog id="panel-a11y" aria-labelledby="t-a11y"></dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

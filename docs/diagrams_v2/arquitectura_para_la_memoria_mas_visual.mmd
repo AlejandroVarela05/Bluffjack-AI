@@ -1,0 +1,37 @@
+%% Arquitectura W3C MMI de BluffJack, versión para la memoria: el gestor de interacción decide y los componentes de modalidad solo perciben o emiten. Cinco capas de arriba abajo.
+%%{init: {"flowchart": {"nodeSpacing": 40, "rankSpacing": 55, "padding": 14, "curve": "basis", "wrappingWidth": 460}}}%%
+flowchart TB
+    subgraph L1["1 · Entradas"]
+        CAM["Cámara del móvil<br/>por USB"]
+        MIC["Micrófono<br/>16 kHz"]
+        TEC["Teclado"]
+    end
+    subgraph L2["2 · Componentes de modalidad (modalities/)"]
+        VIS["<b>Visión</b><br/>MediaPipe ×2 asientos + manos<br/>rPPG · parpadeo · mirada<br/>gestos · empuje"]
+        AUD["<b>Audio</b><br/>Silero VAD · Vosk con gramática<br/>eGeMAPS · quién habla"]
+        KEY["<b>Entrada por teclado</b>"]
+    end
+    BUS["<b>3 · Bus de eventos</b><br/>interpretación · confianza · inicio/fin · n-best"]
+    subgraph L4["4 · Núcleo"]
+        direction LR
+        GM["<b>Gestor de interacción</b> (interaction/)<br/>máquina de estados · fusión de órdenes<br/>política de conflictos · fisión"]
+        DAT["<b>Componente de datos</b> (game/ + inference/)<br/>estado de la partida · líneas base<br/>modelo de farol · auditoría"]
+    end
+    subgraph L5["5 · Salidas"]
+        WEB["Interfaz web local:<br/>mesa, cartas, vídeo, señales"]
+        NAR["Narrador Piper:<br/>frases cortas + subtítulos"]
+        LOG["Registro JSONL:<br/>solo rasgos, nunca vídeo"]
+    end
+    CAM --> VIS
+    MIC --> AUD
+    TEC --> KEY
+    VIS --> BUS
+    AUD --> BUS
+    KEY --> BUS
+    BUS --> GM
+    GM <--> DAT
+    GM --> WEB
+    GM --> NAR
+    GM --> LOG
+    ECO(["Narrador Piper activo (narrator_busy):<br/>el audio del micro se marca como eco"])
+    ECO -.-> AUD

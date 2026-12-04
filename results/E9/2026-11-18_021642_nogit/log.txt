@@ -1,0 +1,173 @@
+=== E9 · 2026-11-18 02:16:42 · semilla 11 ===
+Modelo qwen2.5:3b · instrucción «narrativa» · temperatura 0.0
+Calentando el modelo (la 1.ª ejecución sin calentar dejó 11 de 30 resúmenes en timeout por la carga en frío)...
+mano 1: llm · El jugador 1 se la jugó con el ocho de diamantes y ganó con una suma de 13.
+
+El jugador 2 igualó la apuesta con el siete de tréboles y el seis de picas, pero el jugador 1 se quedó con el ocho de diamantes y el cinco de picas para llevarse la mano.
+mano 2: llm · El jugador 1 se la jugó con la reina de tréboles y ganó con una suma de 17. El jugador 2 quedó en 16.
+
+El jugador 1 se la jugó con la reina de tréboles y ganó con una suma de 17. El jugador 2 se quedó con una suma de 16.
+mano 3: llm · Gana el jugador 2 con 20 y se la jugó con la reina de diamantes. Al jugador 1 se le quedó en 16.
+
+Gana el jugador 2 con 20 y se la jugó con el sota de diamantes. Al jugador 1 se le quedó en 16.
+mano 4: llm · Gana el jugador 2 con 19 y se la jugó con el nueve de tréboles. Al jugador 1 se le quedó en 7.
+
+Gana el jugador 2 con 19 y se la jugó con la reina de corazones. Al jugador 1 se le quedó en 7.
+mano 5: llm · Gana el jugador 2 con 17 y se la jugó con el nueve de tréboles. Al jugador 1 se le quedó en 11.
+
+Gana el jugador 2 con 17 y se la jugó con el ocho de picas. Al jugador 1 se le quedó en 11.
+mano 6: llm · Gana el jugador 2 con 20 y se la jugó con la reina de tréboles. Al jugador 1 se le quedó en 6.
+
+Otra opción podría ser: El jugador 2, con 20 en total, se la jugó con la reina de tréboles y gana. Por su parte, el jugador 1 quedó con 6.
+mano 7: llm · El jugador 1 se la jugó con el dos de diamantes y ganó con 17, igualando la apuesta del jugador 2.
+
+El jugador 1 se quedó con 17 y el jugador 2 con 6, al apostar inicialmente el jugador 1 y el jugador 2 igualar.
+mano 8: llm · El jugador 1 se la jugó con el seis de diamantes y ganó con 16, igualando la apuesta del jugador 2.
+
+El jugador 2 quedó con 12, al igualar la apuesta del jugador 1 que se la jugó con el ocho de diamantes.
+mano 9: plantilla · Mano 9: gana el jugador 1 con 14. El jugador 1 sumó 14 y el jugador 2 sumó 8.
+mano 10: llm · El jugador 1 se la jugó con el as de tréboles y ganó con 20, dejando al jugador 2 con 18.
+
+El jugador 1 apostó 50 y el jugador 2 igualó la apuesta, al final ganando el jugador 1 con el as de tréboles.
+mano 11: llm · Gana el jugador 2 con 21 y se la jugó con el as de diamantes. Al jugador 1 se le quedó en 13.
+
+Gana el jugador 2 con 21 y se la jugó con el as de diamantes. Al jugador 1 se le quedó en 13. Además, el jugador 2 igualó la apuesta del jugador 1.
+mano 12: llm · El ganador es el jugador 1 con 18 y se la jugó con el ocho de tréboles. Al jugador 2 se le quedó en 15.
+
+El ganador es el jugador 1 con 18 y se la jugó con el ocho de tréboles. Al jugador 2 se le quedó en 15.
+mano 13: llm · El jugador 1 se la jugó con la sota de diamantes y ganó con 20, mientras que el jugador 2 quedó en 12.
+
+El ganador es el jugador 1 con 20 y apostó inicialmente, se la jugó con la sota de diamantes.
+mano 14: llm · Gana el jugador 2 con 17 y se la jugó con el siete de tréboles. Al jugador 1 se le quedó en 12.
+
+Gana el jugador 2 con 17 y se la jugó con el rey de diamantes. Al jugador 1 se le quedó en 12.
+mano 15: llm · El jugador 1 se la jugó con el as de tréboles y ganó con una suma de 14. El jugador 2 quedó en 12.
+
+El jugador 1 apostó 20 y el jugador 2 igualó la apuesta.
+mano 16: llm · El jugador 1 se la jugó con el ocho de tréboles y ganó con 18, mientras que el jugador 2 quedó en 9.
+mano 17: plantilla · Mano 17: gana el jugador 1 con 14. El jugador 1 sumó 14 y el jugador 2 sumó 14.
+mano 18: llm · Gana el jugador 2 con 17 y se la jugó con el siete de corazones. Al jugador 1 se le quedó en 10.
+
+Gana el jugador 2 con 17 y se la jugó con el rey de tréboles. Al jugador 1 se le quedó en 10.
+mano 19: llm · Gana el jugador 2 con 20 y se la jugó con la reina de diamantes. Al jugador 1 se le quedó en 12.
+
+Gana el jugador 2 con 20 y se la jugó con la reina de picas. Al jugador 1 se le quedó en 12.
+mano 20: llm · El jugador 1 se la jugó con el nueve de diamantes y ganó con una suma de 15. El jugador 2 quedó en 14.
+
+El jugador 1 se la jugó con el nueve de diamantes y ganó con una suma de 15, mientras que el jugador 2 quedó en 14.
+mano 21: llm · El jugador 1 se llevó la mano con 16 y se la jugó con el ocho de picas. El jugador 2 solo pudo igualar con los tres de corazones y los cuatro de corazones.
+
+El ganador es el jugador 1 con 16 y apostó 20 en su intento de llevarse la mano.
+mano 22: llm · Gana el jugador 2 con 19 y se la jugó con el nueve de tréboles. Al jugador 1 se le quedó en 10.
+
+Otra vez, el jugador 2 con el nueve de tréboles, esta vez con el rey de diamantes, ganó con 19, mientras que el jugador 1 quedó en 10.
+mano 23: llm · El jugador 1 se la jugó con el as de picas y ganó con 19, igualando con el jugador 2 que quedó con 17.
+
+El ganador es el jugador 1 con 19 y se lo jugó con el as de picas.
+mano 24: llm · El jugador 1 se la jugó con el diez de diamantes y ganó con 20, mientras que el jugador 2 quedó en 14.
+
+El ganador es el jugador 1 con 20 y se lo jugó con el diez de diamantes.
+mano 25: llm · El jugador 1 se la jugó con la sota de corazones y gana con 20, mientras que el jugador 2 quedó en 14.
+
+El ganador es el jugador 1 con 20 y se la jugó con la sota de corazones.
+mano 26: llm · Gana el jugador 2 con 16 y se la jugó con el siete de diamantes. Al jugador 1 se le quedó en 10.
+
+Gana el jugador 2 con 16 y se la jugó con el nueve de tréboles. Al jugador 1 se le quedó en 10.
+mano 27: llm · Gana el jugador 2 con 18 y se la jugó con el ocho de tréboles. Al jugador 1 se le quedó en 16.
+
+Gana el jugador 2 con 18 y se la jugó con el rey de diamantes. Al jugador 1 se le quedó en 16.
+mano 28: plantilla · Mano 28: gana el jugador 1 con 18. El jugador 1 sumó 18 y el jugador 2 sumó 18.
+mano 29: llm · Gana el jugador 2 con 18 y se la jugó con el nueve de diamantes. Al jugador 1 se le quedó en 12.
+
+Gana el jugador 2 con 18 y se la jugó con el nueve de corazones. Al jugador 1 se le quedó en 12.
+mano 30: llm · El jugador 2 se la jugó con el rey de diamantes y ganó con 20, mientras que el jugador 1 quedó en 12.
+mano 31: llm · Gana el jugador 2 con 19 y se la jugó con el nueve de diamantes. Al jugador 1 se le quedó en 12.
+
+Otra opción podría ser:
+Gana el jugador 2 con 19 y se la jugó con el sota de diamantes. Al jugador 1 se le quedó en 12.
+mano 32: llm · El jugador 1 se llevó la mano con 13 y se la jugó con el tres de corazones. El jugador 2 no pudo igualar el tres de corazones del jugador 1.
+
+El jugador 1 se llevó la mano con 13 y se la jugó con el tres de corazones. El jugador 2 no pudo igualar el tres de corazones del jugador 1.
+mano 33: llm · Gana el jugador 2 con 20 y se la jugó con la reina de diamantes. Al jugador 1 se le quedó en 17.
+
+Gana el jugador 2 con 20 y se la jugó con la sota de corazones. Al jugador 1 se le quedó en 17.
+mano 34: llm · Gana el jugador 2 con 20 y se la jugó con el rey de tréboles. Al jugador 1 se le quedó en 5.
+
+Otra opción podría ser:
+Gana el jugador 2 con 20 y se la jugó con la reina de picas. Al jugador 1 se le quedó en 5.
+mano 35: llm · El jugador 1 se la jugó con el as de corazones y ganó con 13. El jugador 2 quedó en 12.
+
+El jugador 1 apostó 20 y el jugador 2 igualó la apuesta.
+mano 36: llm · Gana el jugador 2 con 19 y se la jugó con el nueve de diamantes. Al jugador 1 se le quedó en 7.
+
+Otra mano: Gana el jugador 2 con 19 y se la jugó con el diez de corazones. Al jugador 1 se le quedó en 7.
+mano 37: plantilla · Mano 37: gana el jugador 1 con 17. El jugador 1 sumó 17 y el jugador 2 sumó 15.
+mano 38: llm · El jugador 1 se la jugó con el as de tréboles y ganó con 16, dejando en 4 al jugador 2.
+mano 39: llm · El jugador 1 se la jugó con el as de corazones y ganó con 20, mientras que el jugador 2 quedó en 14 y igualó la apuesta.
+
+El ganador es el jugador 1 con 20 y se la jugó con el as de corazones.
+mano 40: plantilla · Mano 40: gana el jugador 1 con 19. El jugador 1 sumó 19 y el jugador 2 sumó 11.
+mano 41: llm · Gana el jugador 2 con 18 y se la jugó con el ocho de picas. Al jugador 1 se le quedó en 12.
+
+Gana el jugador 2 con 18 y se la jugó con el sota de picas. Al jugador 1 se le quedó en 12.
+mano 42: plantilla · Mano 42: gana el jugador 1 con 14. El jugador 1 sumó 14 y el jugador 2 sumó 13.
+mano 43: llm · El jugador 1 se la jugó con el nueve de diamantes y ganó con una suma de 12. El jugador 2 igualó la apuesta.
+mano 44: llm · El jugador 1 se la jugó con el nueve de diamantes y ganó con 18, igualando la apuesta del jugador 2.
+
+El jugador 1 se quedó con 18 y el jugador 2 con 13, al apostar inicialmente y luego igualar la apuesta.
+mano 45: llm · El jugador 1 se la jugó con el seis de diamantes y ganó con 17. 
+
+El jugador 2 igualó la apuesta y quedó en 15.
+mano 46: llm · El jugador 1 se la jugó con el nueve de corazones y ganó con una suma de 13. El jugador 2 quedó en 12 y igualó la apuesta de 20.
+
+El ganador es el jugador 1 con una suma de 13 y se la jugó con el nueve de corazones.
+mano 47: llm · Gana el jugador 2 con 15 y se la jugó con el cinco de tréboles. Al jugador 1 se le quedó en 14.
+
+Gana el jugador 2 con 15 y se la jugó con el cinco de tréboles. Al jugador 1 se le quedó en 14.
+mano 48: llm · El jugador 1 se la jugó con el as de corazones y ganó con 21, mientras que el jugador 2 quedó en 13.
+
+El jugador 1 apostó 50 y el jugador 2 igualó la apuesta, pero el jugador 1 se llevó la mano con 21.
+mano 49: llm · El jugador 1 se la jugó con el diez de tréboles y ganó con 20, mientras que el jugador 2 quedó en 16.
+
+El jugador 1 se la jugó con el diez de tréboles y ganó con 20, mientras que el jugador 2 tuvo una mano de 16.
+mano 50: llm · El jugador 1 se llevó la mano con 9 y se la jugó con el seis de tréboles. El jugador 2 no pudo igualar el excelente seis de tréboles del jugador 1.
+
+El ganador es el jugador 1 con una suma de 9 y se la jugó con el seis de tréboles.
+mano 51: llm · Gana el jugador 2 con 18 y se la jugó con el ocho de tréboles. Al jugador 1 se le quedó en 14.
+
+Gana el jugador 2 con 18 y se la jugó con el reina de tréboles. Al jugador 1 se le quedó en 14.
+mano 52: llm · El jugador 1 se la jugó con el nueve de corazones y ganó con 19.
+
+El jugador 2 igualó la apuesta y quedó en 19.
+mano 53: llm · Gana el jugador 2 con 13 y se la jugó con el ocho de corazones. Al jugador 1 se le quedó en 12.
+
+Otra opción podría ser: El jugador 2 se llevó la mano con 13 y apostó con el ocho de corazones. El jugador 1 quedó con 12.
+mano 54: plantilla · Mano 54: gana el jugador 1 con 13. El jugador 1 sumó 13 y el jugador 2 sumó 12.
+mano 55: llm · El jugador 1 se la jugó con el nueve de tréboles y ganó con una suma de 16.
+
+El jugador 2 quedó en 8 y solo pudo igualar con el cinco de diamantes y el tres de picas.
+mano 56: llm · Gana el jugador 2 con 14 y se la jugó con el as de diamantes. Al jugador 1 se le quedó en 13.
+
+Gana el jugador 2 con 14 y se la jugó con el tres de picas. Al jugador 1 se le quedó en 13.
+mano 57: llm · Gana el jugador 2 con 18 y se la jugó con el as de tréboles. Al jugador 1 se le quedó en 10.
+
+Gana el jugador 2 con 18 y se la jugó con el siete de corazones. Al jugador 1 se le quedó en 10.
+mano 58: llm · El jugador 2 se la jugó con el as de diamantes y ganó con 14. El jugador 1 quedó en 12.
+
+Otra opción podría ser: El jugador 2 con el as de diamantes se la jugó y ganó con 14. El jugador 1 se quedó con 12.
+mano 59: llm · El jugador 1 se llevó la mano con 13 y se la jugó con el siete de corazones. El jugador 2 no pudo igualar el siete de corazones del jugador 1.
+
+El jugador 1 se llevó la mano con 13 y se la jugó con el siete de corazones. El jugador 2 no pudo igualar el siete de corazones del jugador 1.
+mano 60: llm · Gana el jugador 2 con 14 y se la jugó con el nueve de picas. Al jugador 1 se le quedó en 12.
+
+Gana el jugador 2 con 14 y se la jugó con el cinco de diamantes. Al jugador 1 se le quedó en 12.
+[métrica] porcentaje_mostrado_es_del_llm = 88.33 n=60
+[métrica] porcentaje_del_llm_que_menciona_una_carta = 100 n=53
+[métrica] resumenes_totales = 60
+[métrica] porcentaje_con_dato_inventado_antes_de_verificar = 11.67 n=60
+[métrica] porcentaje_rechazados = 11.67 n=60
+[métrica] timeouts_o_sin_respuesta = 0 n=60
+[métrica] latencia_p50_s = 1.267 n=60
+[métrica] latencia_p95_s = 1.816 n=60
+[métrica] datos_falsos_mostrados = 0 n=60
+[métrica] criterio_cero_datos_falsos_mostrados = 1

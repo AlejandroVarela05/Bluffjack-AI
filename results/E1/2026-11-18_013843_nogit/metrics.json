@@ -1,0 +1,128 @@
+{
+  "ventanas_totales": {
+    "valor": 249.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "ventanas_descartadas_por_referencia_invalida": {
+    "valor": 36.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mae_green": {
+    "valor": 6.674973332053425,
+    "ic_bajo": 5.288487349987184,
+    "ic_alto": 8.249418341025597,
+    "n": 213
+  },
+  "rmse_green": {
+    "valor": 12.60962312213016,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "pearson_green": {
+    "valor": 0.7857360928075837,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "mae_chrom": {
+    "valor": 4.7334805977797725,
+    "ic_bajo": 3.9754071767377033,
+    "ic_alto": 5.618716707385827,
+    "n": 213
+  },
+  "rmse_chrom": {
+    "valor": 7.646981643905805,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "pearson_chrom": {
+    "valor": 0.8980442959458339,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "mae_ica": {
+    "valor": 8.525989194062065,
+    "ic_bajo": 6.764303340935951,
+    "ic_alto": 10.507092876878463,
+    "n": 213
+  },
+  "rmse_ica": {
+    "valor": 16.358884732345132,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "pearson_ica": {
+    "valor": 0.6381822574476903,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "mae_pos": {
+    "valor": 5.168637989065548,
+    "ic_bajo": 4.192167416435722,
+    "ic_alto": 6.222317397542034,
+    "n": 213
+  },
+  "rmse_pos": {
+    "valor": 9.479518267600472,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "pearson_pos": {
+    "valor": 0.8467684388766714,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "mae_pos_snr": {
+    "valor": 5.368982397143765,
+    "ic_bajo": 4.433382493758018,
+    "ic_alto": 6.367139886271473,
+    "n": 213
+  },
+  "rmse_pos_snr": {
+    "valor": 9.213933800257802,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "pearson_pos_snr": {
+    "valor": 0.8567008876598787,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "mae_pos_snr_kalman": {
+    "valor": 4.061977851827152,
+    "ic_bajo": 3.501151877552274,
+    "ic_alto": 4.674321136440328,
+    "n": 213
+  },
+  "rmse_pos_snr_kalman": {
+    "valor": 6.035982364949895,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "pearson_pos_snr_kalman": {
+    "valor": 0.9490954857112739,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 213
+  },
+  "criterio_nuestro_le_pos_en_mae": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  }
+}

@@ -1,0 +1,148 @@
+# Aquí dejo las frases del narrador por evento y nivel de jugador. Tienen un máximo de unas 12 palabras y no llevan
+# listas de números, porque el audio no se puede releer y todo lo detallado queda en pantalla. Los huecos {jugador},
+# {carta} y {suma} los rellena interaction/fission.py, y los números se leen en letra al sintetizar.
+eventos:
+  reparto:
+    novato: "Cartas repartidas. Podéis mirar las cartas."
+    experto: "Cartas repartidas. Podéis mirar las cartas."
+  turno_apuesta:
+    novato: "Jugador {jugador}: puedes apostar, pasar o retirarte."
+    experto: "Jugador {jugador}."
+  carta_ensenada:
+    novato: "Jugador {jugador} enseña {carta}: {suma} visibles. Si pide otra, se pasa casi seguro."
+    experto: "Jugador {jugador} enseña {carta}: {suma} visibles."
+  turno_pedir:
+    novato: "Jugador {jugador}: ¿pides carta o te plantas?"
+    experto: "Jugador {jugador}."
+  confirmacion:
+    novato: "¿Has dicho {opciones}?"
+    experto: "¿Has dicho {opciones}?"
+  no_entendido:
+    novato: "No te he entendido. {guia}"
+    experto: "No te he entendido."
+  showdown:
+    novato: "Mostrad vuestras cartas ocultas."
+    experto: "Mostrad vuestras cartas ocultas."
+  modo_degradado:
+    novato: "No te veo bien, jugador {jugador}. Sigo solo con la voz."
+    experto: "No te veo bien, jugador {jugador}. Sigo solo con la voz."
+  ventana_robo:
+    novato: "Jugador {jugador}, mira tus cartas."
+    experto: "Jugador {jugador}, mira tus cartas."
+  ganador:
+    novato: "Gana el jugador {jugador} con {suma}."
+    experto: "Gana el jugador {jugador}."
+  empate:
+    novato: "Empate. El bote se reparte."
+    experto: "Empate."
+  recordatorio_carta:
+    novato: "Jugador {jugador}, falta que digas tu carta."
+    experto: "Jugador {jugador}, tu carta."
+  recordatorio_orden:
+    novato: "Jugador {jugador}, es tu turno."
+    experto: "Jugador {jugador}."
+
+# Aquí va el guion del crupier, que es el modo guiado. Cuando algún jugador es "novato", el narrador lleva la partida
+# paso a paso, y dice en qué momento estáis, a quién le toca y qué puede decir. Así se puede sentar a alguien que no
+# conoce el juego y que no tenga que pensar nada. Cada frase es corta, porque el audio no se puede releer, y las
+# órdenes entre «» son exactamente frases que el reconocedor entiende en esa fase, algo que comprueba
+# tests/test_guion_narrador.py.
+#
+# Hay tres tipos de texto. La intro se dice solo la primera vez de la sesión, antes de las frases. Las frases se dicen
+# siempre. La primera_vez se dice solo la primera vez de la sesión, después de las frases, y son explicaciones que no
+# hace falta repetir.
+#
+# Los huecos son {jugador}, que es a quien le toca, {otro}, que es su rival, {apuesta}, que es la apuesta actual,
+# {sube}, que es una cantidad válida para subir, y {faltante}, que es el jugador que aún no ha enseñado su carta
+# oculta. Con "ayuda" el crupier repite lo que toca ahora, sin la parte de primera vez.
+guion:
+  reparto_pendiente:
+    intro:
+      - "Bienvenidos a la mesa. Yo soy el crupier y os guío en cada paso."
+      - "Gana quien más se acerque a veintiuno sin pasarse."
+      - "Las figuras valen diez y el as vale uno u once."
+    frases:
+      - "Nueva mano. Cada jugador ha puesto 10 fichas de ante en el bote."
+      - "Repartid una carta, boca abajo, a cada jugador."
+      - "Cuando las tengáis en la mesa, decid «listo»."
+  reparto:
+    frases:
+      - "Cada uno mira su carta sin enseñarla."
+      - "En unos segundos empiezan las apuestas."
+  turno_apuesta_abrir:
+    frases:
+      - "Jugador {jugador}, te toca apostar."
+      - "Di «apuesto veinte», o la cantidad que quieras."
+      - "Si no quieres apostar, di «paso». Para abandonar, di «me retiro»."
+    primera_vez:
+      - "Las apuestas son siempre de diez en diez."
+  turno_apuesta_2_abrir:
+    frases:
+      - "Los dos os habéis plantado. Ahora hay una segunda ronda de apuestas."
+      - "Jugador {jugador}, abre tú: di «apuesto veinte», o «paso» si no quieres apostar."
+      - "Para abandonar, di «me retiro»."
+    primera_vez:
+      - "Es la última ronda antes de enseñar la carta oculta."
+  turno_apuesta_responder:
+    frases:
+      - "Jugador {jugador}, la apuesta está en {apuesta} fichas."
+      - "Para igualarla, di «igual». Para subir, di «subo a {sube}» o más."
+      - "Si no quieres seguir, di «me retiro»."
+  turno_pedir:
+    frases:
+      - "Jugador {jugador}, ¿quieres otra carta?"
+      - "Si la quieres, di «pido carta». Si no, di «me planto»."
+    primera_vez:
+      - "Pedir carta sirve para acercarte a veintiuno, pero si te pasas pierdes."
+  ventana_robo:
+    frases:
+      - "Jugador {jugador}, coge una carta de la baraja y mírala sin enseñarla."
+      - "Ahora tienes dos cartas ocultas."
+  esperando_carta:
+    frases:
+      - "Jugador {jugador}, enseña a todos una de tus dos cartas."
+      - "Dila en voz alta, por ejemplo «siete de tréboles»."
+    primera_vez:
+      - "Tú eliges cuál enseñar. La otra se queda oculta."
+  retirada:
+    frases:
+      - "El jugador {jugador} se retira y el jugador {otro} gana el bote."
+      - "Jugador {otro}, puedes enseñar tu carta oculta o decir «no enseño»."
+  showdown:
+    frases:
+      - "Se acabaron las apuestas. Ahora toca enseñar la carta oculta."
+      - "Decid, por ejemplo, «jugador uno enseña cinco de tréboles»."
+  carta_revelada:
+    frases:
+      - "Falta la carta oculta del jugador {faltante}."
+      - "Jugador {faltante}, enséñala."
+  revision:
+    frases:
+      - "Para jugar otra mano, decid «siguiente»."
+  recordatorio_orden:
+    frases:
+      - "Jugador {jugador}, es tu turno."
+      - "Si necesitas ayuda, di «ayuda»."
+  recordatorio_carta:
+    frases:
+      - "Jugador {jugador}, falta que digas tu carta."
+      - "Por ejemplo, «siete de tréboles»."
+
+# Aquí va el texto fijo de instrucción para el LLM local, que solo sirve para el resumen de la mano, y la plantilla de
+# respaldo. Lo elegí con E9, que comparó modelos e instrucciones, y con phi3:mini y esta instrucción el LLM inventó el
+# 3,3 % de los datos, frente al 25 % de Qwen2.5 3B con la instrucción original, y casi siempre nombra una carta del
+# ganador. La verificación sigue siendo obligatoria.
+llm_instruccion: >
+  Eres un crupier de póker que narra con gracia. Escribe DOS frases cortas en español sobre la mano usando SOLO datos del JSON:
+  nombra al ganador (campo ganador), da su suma tal cual (suma_ganador) y menciona UNA carta DEL GANADOR (de su lista
+  cartas_jugador_N) escrita exactamente como aparece. No calcules, no inventes cartas, números ni apuestas y no digas que nadie miente.
+  Ejemplo. Datos: {"mano": 3, "ganador": 2, "suma_ganador": 19, "suma_1": 15, "suma_2": 19,
+  "cartas_jugador_1": ["siete de tréboles", "ocho de picas"], "cartas_jugador_2": ["nueve de diamantes", "diez de corazones"],
+  "cartas_habladas": ["siete de tréboles", "nueve de diamantes", "ocho de picas", "diez de corazones"], "acciones": []}
+  Respuesta: Gana el jugador 2 con 19 y se la jugó con el nueve de diamantes. Al jugador 1 se le quedó en 15.
+# Es la instrucción original, que usó la primera ejecución de E9, y la conservo para poder repetir la comparativa.
+llm_instruccion_original: >
+  Eres un crupier de póker. Resume la mano en dos frases cortas en español usando EXCLUSIVAMENTE
+  los datos del JSON. No inventes cartas, sumas ni jugadas. No digas que alguien miente.
+resumen_plantilla: "Mano {mano}: gana el jugador {ganador} con {suma_ganador}. El jugador 1 sumó {suma_1} y el jugador 2 sumó {suma_2}."
+

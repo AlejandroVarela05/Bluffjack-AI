@@ -1,0 +1,9 @@
+%% Arquitectura v1 (monolítica), versión para la memoria: misma información que arquitectura_v1, en dos filas paralelas (imagen y audio) que se juntan en los porcentajes y llegan a la interfaz.
+%%{init: {"flowchart": {"nodeSpacing": 40, "rankSpacing": 70, "padding": 16, "curve": "basis", "wrappingWidth": 360}}}%%
+flowchart LR
+    CAM["<b>Cámara</b><br/>1080p · 60 fps<br/>por wifi"] --> PIPE["<b>Pipeline único</b><br/>caras · pose de 33 puntos ·<br/>unidades de acción"]
+    MIC["<b>Micrófono</b>"] --> ASR["<b>Audio</b><br/>wav2vec2 de ehcalabres<br/>+ ASR libre"]
+    PIPE --> SCORE["<b>Porcentajes</b><br/>% Miente<br/>% Exageración<br/>% Nerviosismo"]
+    ASR --> SCORE
+    SCORE --> UI["<b>Interfaz de escritorio</b><br/>PySide6"]
+    HUMANO["Un humano dice<br/>«Podéis mirar las cartas»"] --> UI

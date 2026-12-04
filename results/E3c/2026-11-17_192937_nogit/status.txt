@@ -1,0 +1,2 @@
+skipped
+Hay 1 sesión(es), pero el análisis de hablante exige registros con 'labios' y 'similitud_voz' por orden; esos campos solo existen en sesiones en directo con el hardware completo (no en el modo repetición).

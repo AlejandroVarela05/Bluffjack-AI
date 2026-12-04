@@ -1,0 +1,2 @@
+skipped
+Ollama no responde en localhost:11434 (instálalo y ejecuta `ollama pull qwen2.5:3b`).

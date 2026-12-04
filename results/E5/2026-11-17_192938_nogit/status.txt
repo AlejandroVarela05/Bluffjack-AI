@@ -1,0 +1,2 @@
+skipped
+Falta la grabación D2-mini (D2_P01_luzN.mp4 y D2_cues.csv en C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\data\D2_mini). Se graba una vez (~25 min) siguiendo el audio de pautas de scripts/make_cues.py.

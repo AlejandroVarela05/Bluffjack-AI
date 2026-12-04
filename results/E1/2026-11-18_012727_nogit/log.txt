@@ -1,0 +1,13 @@
+=== E1 · 2026-11-18 01:27:27 · semilla 42 ===
+15 sujetos: 7 de ajuste y 8 de prueba
+Traceback (most recent call last):
+  File "C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\experiments\runner.py", line 142, in ejecutar
+    funcion(ctx)
+  File "C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\experiments\e1_rppg_ubfc.py", line 100, in ejecutar
+    rgb3, fps = _leer_video(s / "vid.avi")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\experiments\e1_rppg_ubfc.py", line 40, in _leer_video
+    ok, img = cap.read()
+              ^^^^^^^^^^
+cv2.error: Unknown C++ exception from OpenCV code
+

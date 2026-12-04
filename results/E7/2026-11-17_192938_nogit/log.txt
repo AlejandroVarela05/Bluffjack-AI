@@ -1,0 +1,16 @@
+=== E7 · 2026-11-17 19:29:38 · semilla 42 ===
+[métrica] escenarios_total = 10
+[métrica] escenarios_recuperados = 10 n=10
+[métrica] porcentaje_recuperados = 100 n=10
+[métrica] tiempo_maximo_hasta_aviso_s = 1.1 n=3
+[métrica] reinicios_necesarios = 0
+OK    cara no visible (F7) -> banner en 1.1 s; pesos cara/embedding = 0.0/0.0; juego sigue = True
+OK    cara vuelve a verse -> modalidad disponible de nuevo en 2.1 s
+OK    fallo breve de 0,5 s -> disponible = True
+OK    pulso con SNR bajo -> pulso no disponible en 1.1 s; cara disponible = True
+OK    micrófono silenciado / ruido (F6, F8) -> banner en 1.1 s; teclado acepta orden = True
+OK    ASR no entiende (2 veces) -> ofrecer_teclado = [False, True]
+OK    carta duplicada (ya en la mesa) -> fase = CONFIRMAR; QS visibles en mesa = 1
+OK    narrador suena en el micrófono -> es_eco mientras habla = True
+OK    fallo del narrador (TTS) -> frases emitidas = 1
+OK    asiento «sin análisis biométrico» -> bloques presentes = ['juego']

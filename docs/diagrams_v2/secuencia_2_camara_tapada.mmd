@@ -1,0 +1,21 @@
+%% Aquí dibujo la secuencia 2, en la que se tapa la cámara durante una apuesta, con su degradación y su recuperación.
+sequenceDiagram
+    actor J as Jugador
+    participant Cam as Cámara + visión
+    participant Pol as Políticas (histéresis)
+    participant Eng as Motor de inferencia
+    participant FSM as Máquina de estados
+    participant UI as Web
+    J->>Cam: tapa la cámara (o F5)
+    Cam-->>Pol: calidad cara = 0 (sin cara > 1 s)
+    Pol->>Pol: mala calidad > 1 s → modalidad NO disponible
+    Pol-->>UI: banner «Sin imagen fiable: uso solo voz» (< 2 s)
+    J->>FSM: «igualo» (voz) o tecla C
+    FSM->>FSM: la fase NO cambia por el fallo, la orden se aplica
+    FSM-->>Eng: acción aceptada
+    Eng->>Eng: pesos de cara y embedding = 0 · bloque «juego» sí aporta
+    Eng-->>UI: índices solo con voz y juego (incertidumbre alta)
+    J->>Cam: destapa la cámara
+    Cam-->>Pol: calidad cara buena
+    Pol->>Pol: buena calidad > 2 s → disponible de nuevo
+    Pol-->>UI: banner desaparece (sin parpadeos)

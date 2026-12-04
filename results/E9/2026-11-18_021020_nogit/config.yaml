@@ -1,0 +1,7 @@
+experimento: E9
+parametros:
+  instruccion: ejemplo
+  modelo: phi3:mini
+  n_manos: 30
+  temperatura: 0.0
+semilla: 11

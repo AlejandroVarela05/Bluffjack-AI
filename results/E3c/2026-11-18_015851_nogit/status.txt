@@ -1,0 +1,2 @@
+skipped
+Hacen falta ≥ 20 órdenes de voz atribuidas con 2 asientos en data/sessions/ (hay 0). Juega sesiones EN DIRECTO con micrófono y cámara reales: el modo repetición no genera estas puntuaciones.

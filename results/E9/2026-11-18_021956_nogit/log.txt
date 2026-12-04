@@ -1,0 +1,9 @@
+=== E9 · 2026-11-18 02:19:56 · semilla 11 ===
+Traceback (most recent call last):
+  File "C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\experiments\runner.py", line 142, in ejecutar
+    funcion(ctx)
+  File "C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\experiments\e9_narrator.py", line 67, in ejecutar
+    llm = NarradorLLM(modelo, 3.0, instruccion, plantillas["resumen_plantilla"], temperatura)
+                                                ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'resumen_plantilla'
+

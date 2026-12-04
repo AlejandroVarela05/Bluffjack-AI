@@ -1,0 +1,35 @@
+{
+  "escenarios_total": {
+    "valor": 10.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "escenarios_recuperados": {
+    "valor": 10.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 10
+  },
+  "porcentaje_recuperados": {
+    "valor": 100.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 10
+  },
+  "tiempo_maximo_hasta_aviso_s": {
+    "valor": 1.099999999999996,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 3
+  },
+  "reinicios_necesarios": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "_notas": {
+    "alcance": "Inyección con eventos simulados sobre los componentes reales (nivel software, reloj simulado). Falta repetirla en directo con el hardware real (F5-F9)."
+  }
+}

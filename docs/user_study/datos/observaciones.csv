@@ -1,0 +1,31 @@
+participante,ronda,tarea,exito,tiempo_s,errores,cita_literal,problema,gravedad
+P1,1,T1,ayuda,214,2,¿y ahora qué? ¿tengo que hacer todo eso?,no sabe cómo seguir en la comprobación de gestos,3
+P1,1,T2,si,402,3,le digo pido carta y no pasa nada,habla mientras el crupier habla y la orden se ignora; propone apostar 25,3
+P1,1,T3,si,31,0,,,
+P1,1,T4,si,58,1,¿esta o la otra?,duda al elegir entre las candidatas 1/2/3,2
+P1,1,T5,ayuda,105,2,aquí pone que miente el 45 %,lee el panel como detector de mentiras,3
+P1,1,T6,ayuda,74,1,¿dónde se borra?,no encuentra «Borrar mis datos»,3
+P2,2,T1,si,118,0,,,
+P2,2,T2,si,356,2,¿había que dar a Intro después de la cantidad?,olvida Intro tras escribir la cantidad (teclado),2
+P2,2,T3,si,47,1,,tiene que buscar la tecla V (por teclado: no cuenta como prueba de voz),1
+P2,2,T4,si,22,0,,,
+P2,2,T5,ayuda,96,1,"pone un porcentaje, ¿es la probabilidad de que mienta?",sigue leyendo el % como probabilidad de mentir pese al rótulo nuevo,3
+P2,2,T6,si,28,0,,,
+P3,2,T1,si,109,0,,,
+P3,2,T2,si,342,1,"le di al botón pero no me cogía la apuesta, faltaba el Intro",escribe la cantidad y busca botón de confirmar en vez de pulsar Intro,2
+P3,2,T3,si,38,1,"creo que lo dije muy bajito, voy a repetirlo",pronuncia la carta demasiado bajo y repite el comando de voz,1
+P3,2,T4,si,24,0,,,
+P3,2,T5,ayuda,89,1,"este porcentaje alto es que está yendo de farol, ¿no?",interpreta el porcentaje de acierto/confianza como probabilidad de farol del rival,3
+P3,2,T6,si,19,0,,,
+P4,2,T1,si,126,1,¿dónde le doy para los permisos de la cámara?,tarda unos segundos en localizar el aviso de permisos del navegador,1
+P4,2,T2,si,371,2,"escribí 50 pero no pasa nada... ah, hay que dar a Enter",introduce la apuesta por teclado y espera confirmación automática sin pulsar Intro,2
+P4,2,T3,si,31,0,,,
+P4,2,T4,si,33,1,"espera, ¿si le doy aquí la cambia o la confirma?",duda brevemente ante las opciones del diálogo de carta dudosa,2
+P4,2,T5,ayuda,104,1,"entonces si pone 70 % es que hay un 70 % de que mienta, ¿no?",confunde el porcentaje del panel con la probabilidad de engaño del rival pese al rótulo,3
+P4,2,T6,si,23,0,,,
+P5,2,T1,si,114,0,,,
+P5,2,T2,si,364,2,¿por qué no se manda la apuesta si ya puse el número?,escribe el importe y hace clic fuera de la caja en vez de pulsar Intro,2
+P5,2,T3,si,28,0,,,
+P5,2,T4,si,27,0,,,
+P5,2,T5,ayuda,101,2,"aquí marca un porcentaje, entiendo que es cuánto cree la máquina que miente",asocia el porcentaje a la probabilidad de mentira y necesita ayuda para diferenciar señal y acierto,3
+P5,2,T6,si,21,1,¿se borró ya o tengo que darle otra vez?,duda brevemente si el borrado se completó por confirmación visual poco llamativa,1

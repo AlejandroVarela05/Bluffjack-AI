@@ -1,0 +1,62 @@
+{
+  "vosk_gramatica_acierto_sin_ruido": {
+    "valor": 0.796875,
+    "ic_bajo": 0.7395833333333334,
+    "ic_alto": 0.8489583333333334,
+    "n": 192
+  },
+  "vosk_gramatica_acierto_con_ruido": {
+    "valor": 0.7881944444444444,
+    "ic_bajo": 0.7552083333333334,
+    "ic_alto": 0.8211805555555556,
+    "n": 576
+  },
+  "vosk_gramatica_latencia_p95_ms": {
+    "valor": 56.232870015082874,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 768
+  },
+  "whisper_base_acierto_sin_ruido": {
+    "valor": 0.4895833333333333,
+    "ic_bajo": 0.4166666666666667,
+    "ic_alto": 0.5572916666666666,
+    "n": 192
+  },
+  "whisper_base_acierto_con_ruido": {
+    "valor": 0.4583333333333333,
+    "ic_bajo": 0.4166666666666667,
+    "ic_alto": 0.5,
+    "n": 576
+  },
+  "whisper_base_latencia_p95_ms": {
+    "valor": 898.1354599818587,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 768
+  },
+  "whisper_tiny_acierto_sin_ruido": {
+    "valor": 0.546875,
+    "ic_bajo": 0.4791666666666667,
+    "ic_alto": 0.6145833333333334,
+    "n": 192
+  },
+  "whisper_tiny_acierto_con_ruido": {
+    "valor": 0.4392361111111111,
+    "ic_bajo": 0.4010416666666667,
+    "ic_alto": 0.4809027777777778,
+    "n": 576
+  },
+  "whisper_tiny_latencia_p95_ms": {
+    "valor": 1149.4667999912049,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 768
+  },
+  "cartas_erroneas_que_piden_confirmacion": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 88
+  }
+}

@@ -1,0 +1,30 @@
+%% Aquí dibujo el flujo de una mano con todas las ramas de error, como explico en la sección 4.6 de la arquitectura.
+flowchart TD
+    A([Reparto: ante y 1 carta boca abajo]) --> B[Narrador: «podéis mirar las cartas»]
+    B --> C{Ventana de observación 5 s}
+    C -- jugador fuera de cámara --> C1[Ventana marcada «sin datos»]
+    C -- cartas ocultan la cara --> C2[Se usan frente y ojos, más incertidumbre]
+    C --> D[Primera ronda de apuestas por turnos]
+    C1 --> D
+    C2 --> D
+    D --> E{¿Orden recibida?}
+    E -- no llega en 10 s --> E1[Recordatorio, nunca avanza solo] --> D
+    E -- llega mal / ilegal --> E2[Se rechaza y explica qué se puede decir] --> D
+    E -- llega tarde y el estado cambió --> E3[Se descarta] --> D
+    E -- válida --> F{Retirada?}
+    F -- sí --> Z1[Bote al otro; pide enseñar su carta]
+    F -- no, apuestas igualadas --> G[Pedir carta o plantarse]
+    G -- pide --> H[Ventana de robo 5 s] --> I{Carta dicha}
+    I -- no llega en 8 s --> I1[Narrador recuerda + selector de carta] --> I
+    I -- confianza baja o duplicada --> I2[Confirmación n-best 1/2/3] --> I
+    I -- ok --> G
+    G -- se planta (ambos) --> D2[Segunda ronda de apuestas: misma mecánica, abre quien no abrió antes]
+    D2 --> F2{Retirada?}
+    F2 -- sí --> Z1
+    F2 -- no, apuestas igualadas --> S[Showdown: cada uno dice su carta oculta]
+    S --> U[Auditoría: etiquetas 7.5, actualiza modelo y perfil]
+    Z1 --> U
+    U --> V[Revisión: lo que dejaste ver + IA vs rival]
+    V --> W{¿Otra mano?}
+    W -- sí --> A
+    W -- no --> R([Resumen y borrado de datos])

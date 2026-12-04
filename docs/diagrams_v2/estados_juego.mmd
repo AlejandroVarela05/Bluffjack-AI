@@ -1,0 +1,67 @@
+stateDiagram-v2
+    [*] --> INICIO
+    INICIO --> ENTRADA: listo
+    ENTRADA --> ENTRADA: asiento_listo
+    ENTRADA --> CALIBRACION: asiento_listo
+    CALIBRACION --> REPARTO: calibrado
+    CALIBRACION --> REPARTO: listo
+    CALIBRACION --> REPARTO: sin_biometria
+    CALIBRACION --> CALIBRACION: reintentar
+    REPARTO --> VENTANA: listo
+    VENTANA --> APUESTAS: fin_ventana
+    APUESTAS --> APUESTAS: apostar
+    APUESTAS --> PEDIR: apostar
+    APUESTAS --> FIN_SIN_SHOWDOWN: apostar
+    APUESTAS --> APUESTAS: subir
+    APUESTAS --> PEDIR: subir
+    APUESTAS --> FIN_SIN_SHOWDOWN: subir
+    APUESTAS --> APUESTAS: pasar
+    APUESTAS --> PEDIR: pasar
+    APUESTAS --> FIN_SIN_SHOWDOWN: pasar
+    APUESTAS --> APUESTAS: igualar
+    APUESTAS --> PEDIR: igualar
+    APUESTAS --> FIN_SIN_SHOWDOWN: igualar
+    APUESTAS --> APUESTAS: retirarse
+    APUESTAS --> PEDIR: retirarse
+    APUESTAS --> FIN_SIN_SHOWDOWN: retirarse
+    APUESTAS_2 --> APUESTAS_2: apostar
+    APUESTAS_2 --> SHOWDOWN: apostar
+    APUESTAS_2 --> FIN_SIN_SHOWDOWN: apostar
+    APUESTAS_2 --> APUESTAS_2: subir
+    APUESTAS_2 --> SHOWDOWN: subir
+    APUESTAS_2 --> FIN_SIN_SHOWDOWN: subir
+    APUESTAS_2 --> APUESTAS_2: pasar
+    APUESTAS_2 --> SHOWDOWN: pasar
+    APUESTAS_2 --> FIN_SIN_SHOWDOWN: pasar
+    APUESTAS_2 --> APUESTAS_2: igualar
+    APUESTAS_2 --> SHOWDOWN: igualar
+    APUESTAS_2 --> FIN_SIN_SHOWDOWN: igualar
+    APUESTAS_2 --> APUESTAS_2: retirarse
+    APUESTAS_2 --> SHOWDOWN: retirarse
+    APUESTAS_2 --> FIN_SIN_SHOWDOWN: retirarse
+    PEDIR --> VENTANA_ROBO: pedir
+    PEDIR --> PEDIR: plantarse
+    PEDIR --> APUESTAS_2: plantarse
+    VENTANA_ROBO --> ENSENAR: fin_ventana
+    ENSENAR --> PEDIR: carta
+    CONFIRMAR --> ENSENAR: confirmar
+    CONFIRMAR --> PEDIR: confirmar
+    CONFIRMAR --> SHOWDOWN: confirmar
+    CONFIRMAR --> FIN_SIN_SHOWDOWN: confirmar
+    CONFIRMAR --> REVISION: confirmar
+    CONFIRMAR --> ENSENAR: cancelar
+    CONFIRMAR --> SHOWDOWN: cancelar
+    CONFIRMAR --> FIN_SIN_SHOWDOWN: cancelar
+    SHOWDOWN --> SHOWDOWN: carta
+    SHOWDOWN --> REVISION: carta
+    FIN_SIN_SHOWDOWN --> FIN_SIN_SHOWDOWN: carta
+    FIN_SIN_SHOWDOWN --> REVISION: carta
+    FIN_SIN_SHOWDOWN --> REVISION: no_ensenar
+    REVISION --> REPARTO: listo
+    REVISION --> RESUMEN: terminar
+    RESUMEN --> RESUMEN: salir
+    RESUMEN --> RESUMEN: borrar
+    SHOWDOWN --> AUDITORIA: ambas cartas descubiertas
+    FIN_SIN_SHOWDOWN --> AUDITORIA: carta del ganador o no_enseñar
+    AUDITORIA --> REVISION: automático
+    RESUMEN --> [*]

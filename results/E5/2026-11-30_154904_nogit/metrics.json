@@ -1,0 +1,379 @@
+{
+  "pautas_excluidas_por_error_del_autor": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 101
+  },
+  "_notas": {
+    "protocolo": "corregido: gestos comparados por su instante de INICIO, pautas asignadas según el código de cada detector, estado de voz tomado del guion (VAD de oráculo) y detector de tragar saliva conectado al pipeline.",
+    "auc_empuje": "Pocos empujes detectados en las ventanas de las pautas para calcular el AUC seguro/titubeante.",
+    "limitacion": "Una sola persona (el autor), sin ajustar umbrales: no se puede afirmar que generalicen."
+  },
+  "mano_a_la_cara_aciertos": {
+    "valor": 12.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mano_a_la_cara_pautas": {
+    "valor": 22.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mano_a_la_cara_falsos_positivos": {
+    "valor": 5.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mano_a_la_cara_precision": {
+    "valor": 0.7058823529411765,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mano_a_la_cara_recall": {
+    "valor": 0.5454545454545454,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mano_a_la_cara_f1": {
+    "valor": 0.6153846153846153,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mano_a_la_cara_f1_por_publicacion": {
+    "valor": 0.15384615384615383,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirar_carta_aciertos": {
+    "valor": 5.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirar_carta_pautas": {
+    "valor": 6.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirar_carta_falsos_positivos": {
+    "valor": 35.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirar_carta_precision": {
+    "valor": 0.125,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirar_carta_recall": {
+    "valor": 0.8333333333333334,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirar_carta_f1": {
+    "valor": 0.21739130434782608,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirar_carta_f1_por_publicacion": {
+    "valor": 0.21739130434782608,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "evento_breve_aciertos": {
+    "valor": 9.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "evento_breve_pautas": {
+    "valor": 18.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "evento_breve_falsos_positivos": {
+    "valor": 770.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "evento_breve_precision": {
+    "valor": 0.011553273427471117,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "evento_breve_recall": {
+    "valor": 0.5,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "evento_breve_f1": {
+    "valor": 0.022584692597239647,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "evento_breve_f1_por_publicacion": {
+    "valor": 0.0224159402241594,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirada_aciertos": {
+    "valor": 8.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirada_pautas": {
+    "valor": 12.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirada_falsos_positivos": {
+    "valor": 292.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirada_precision": {
+    "valor": 0.02666666666666667,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirada_recall": {
+    "valor": 0.6666666666666666,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirada_f1": {
+    "valor": 0.05128205128205129,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "mirada_f1_por_publicacion": {
+    "valor": 0.05769230769230769,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "tragar_saliva_aciertos": {
+    "valor": 2.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "tragar_saliva_pautas": {
+    "valor": 8.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "tragar_saliva_falsos_positivos": {
+    "valor": 62.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "tragar_saliva_precision": {
+    "valor": 0.03125,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "tragar_saliva_recall": {
+    "valor": 0.25,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "tragar_saliva_f1": {
+    "valor": 0.05555555555555555,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "tragar_saliva_f1_por_publicacion": {
+    "valor": 0.05555555555555555,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "empuje_fichas_aciertos": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "empuje_fichas_pautas": {
+    "valor": 12.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "empuje_fichas_falsos_positivos": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "empuje_fichas_precision": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "empuje_fichas_recall": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "empuje_fichas_f1": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "empuje_fichas_f1_por_publicacion": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mano_a_la_cara_B1_reposo": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mirar_carta_B1_reposo": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_evento_breve_B1_reposo": {
+    "valor": 3.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mirada_B1_reposo": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_tragar_saliva_B1_reposo": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_empuje_fichas_B1_reposo": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mano_a_la_cara_B2_hablando": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mirar_carta_B2_hablando": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_evento_breve_B2_hablando": {
+    "valor": 49.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mirada_B2_hablando": {
+    "valor": 34.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_tragar_saliva_B2_hablando": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_empuje_fichas_B2_hablando": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mano_a_la_cara_B6_luz_baja": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mirar_carta_B6_luz_baja": {
+    "valor": 0.75,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_evento_breve_B6_luz_baja": {
+    "valor": 13.75,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_mirada_B6_luz_baja": {
+    "valor": 14.25,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_tragar_saliva_B6_luz_baja": {
+    "valor": 2.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "fp_por_min_empuje_fichas_B6_luz_baja": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "criterio_mano_a_la_cara_f1_ge_0_8": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  }
+}

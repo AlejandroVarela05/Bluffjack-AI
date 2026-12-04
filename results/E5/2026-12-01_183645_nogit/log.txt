@@ -1,0 +1,6 @@
+=== E5 · 2026-12-01 18:36:46 · semilla 42 ===
+[métrica] pautas_excluidas_por_error_del_autor = 0 n=24
+Vídeo 1280x720 a 30.0 fps; la línea base se calibra con el bloque de reposo (hasta 75 s)
+  1.7 min procesados
+  3.3 min procesados
+  5.0 min procesados

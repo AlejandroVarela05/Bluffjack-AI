@@ -1,0 +1,2 @@
+=== E3 · 2026-11-17 19:29:37 · semilla 42 ===
+[saltado] Faltan los audios sintéticos en C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\data\synthetic_commands: ejecuta scripts/make_synthetic_commands.py (necesita voces de Piper).

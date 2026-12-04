@@ -1,0 +1,41 @@
+{
+  "fusion_maquina_p50_ms": {
+    "valor": 0.25240000104531646,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 2000
+  },
+  "fusion_maquina_p95_ms": {
+    "valor": 0.358679995406419,
+    "ic_bajo": 0.33961996959988017,
+    "ic_alto": 0.3774285900726681,
+    "n": 2000
+  },
+  "websocket_ida_vuelta_p50_ms": {
+    "valor": 1.052949985023588,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 200
+  },
+  "websocket_ida_vuelta_p95_ms": {
+    "valor": 1.6662149864714588,
+    "ic_bajo": 1.4913000050000846,
+    "ic_alto": 1.9043000065721571,
+    "n": 200
+  },
+  "ram_proceso_mb": {
+    "valor": 170.827776,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "criterio_orden_reflejada_p95_lt_1000ms_parte_software": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "_notas": {
+    "alcance": "Solo la parte de SOFTWARE (fusión, máquina de estados y WebSocket en el mismo proceso, sin red real ni navegador). Pendiente de medir con hardware: cara, manos, rPPG, VAD, ASR, TTS y pintado en el navegador."
+  }
+}

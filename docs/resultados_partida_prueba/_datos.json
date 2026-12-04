@@ -1,0 +1,60 @@
+{
+ "n_decisiones": 11,
+ "p_nueva": [
+  50,
+  47,
+  45,
+  47,
+  43,
+  36,
+  46,
+  48,
+  40,
+  43,
+  28
+ ],
+ "p_vieja": [
+  100,
+  100,
+  100,
+  100,
+  95,
+  100,
+  98,
+  100,
+  100,
+  97,
+  100
+ ],
+ "n_eventos": 9,
+ "n_enganosas": 2,
+ "acierto_sistema": 8,
+ "mayoritaria": 7,
+ "brier_sistema": 0.21050864556289367,
+ "brier_constante_base": 0.1728395061728395,
+ "brier_05": 0.25,
+ "marcador": {
+  "n": 3,
+  "humano_aciertos": 1,
+  "sistema_aciertos": 3,
+  "solo_humano": 0,
+  "solo_sistema": 2,
+  "mcnemar_p": 0.5
+ },
+ "gestos": {
+  "1": {
+   "vision.brief_event": 334,
+   "vision.gaze": 226,
+   "vision.swallow": 13,
+   "vision.chip_push": 7,
+   "vision.adaptor": 3
+  },
+  "2": {
+   "vision.brief_event": 306,
+   "vision.gaze": 19,
+   "vision.swallow": 9,
+   "vision.chip_push": 1,
+   "vision.adaptor": 1
+  }
+ }
+}

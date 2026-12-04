@@ -1,0 +1,14 @@
+{
+  "fusion_maquina_p50_ms": {
+    "valor": 0.2332000294700265,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 2000
+  },
+  "fusion_maquina_p95_ms": {
+    "valor": 0.3118599881418049,
+    "ic_bajo": 0.29726327244134154,
+    "ic_alto": 0.32920000376179814,
+    "n": 2000
+  }
+}

@@ -1,0 +1,16 @@
+# Ignoro todo lo que es pesado o privado, que son los modelos, las sesiones grabadas, los perfiles de jugadores, los
+# vídeos y los audios. En cambio no ignoro results/, porque es pequeño y la memoria lo cita.
+data/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.npz
+*.db
+*.mp4
+*.wav
+*.mov
+.DS_Store

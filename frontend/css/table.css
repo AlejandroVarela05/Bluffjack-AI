@@ -1,0 +1,51 @@
+/*
+ * Aquí defino el tapete, con las posiciones de las cartas, del mazo y del bote, y el volteo 3D de las cartas. Las
+ * cartas son SVG generados por cards.js, sin archivos de imagen de terceros. Cada carta nueva "vuela" desde el mazo y
+ * la que se enseña se voltea en 3D, en 200 a 400 ms. El tapete usa una ligera perspectiva para dar profundidad.
+ */
+.tapete {
+  position: relative; border-radius: 50% / 42%;
+  background: radial-gradient(ellipse at center, var(--fieltro) 0%, var(--fieltro-oscuro) 100%);
+  border: 14px solid var(--madera); box-shadow: var(--sombra), inset 0 0 60px rgba(0, 0, 0, 0.55), 0 0 0 3px var(--madera-clara);
+  transform: rotateX(14deg); transform-origin: 50% 80%;
+  min-height: 360px;
+}
+.mazo { position: absolute; left: 50%; top: 8%; transform: translateX(-50%); width: 64px; height: 90px; }
+.mazo .carta { position: absolute; }
+.mazo .carta:nth-child(2) { left: 3px; top: 3px; }
+.mazo .carta:nth-child(3) { left: 6px; top: 6px; }
+.bote { position: absolute; left: 50%; top: 40%; transform: translateX(-50%); text-align: center; }
+.bote .etiqueta { font-weight: 700; letter-spacing: 0.08em; color: var(--acento); }
+.bote .pila { display: flex; justify-content: center; align-items: flex-end; gap: 3px; height: 54px; }
+.mano { position: absolute; bottom: 14%; display: flex; gap: 6px; align-items: flex-end; min-height: 100px; }
+.mano-1 { left: 8%; }
+.mano-2 { right: 8%; flex-direction: row-reverse; }
+.prob { position: absolute; bottom: 2%; width: 38%; font-size: calc(var(--t-peq) * 0.9); line-height: 1.25; text-align: center;
+  background: rgba(0, 0, 0, 0.5); padding: 3px 8px; border-radius: 12px; }
+#prob-1 { left: 6%; } #prob-2 { right: 6%; }
+
+/* Aquí va la carta en SVG. */
+.carta { width: 64px; height: 90px; display: block; filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.5)); }
+.carta.grande { width: 120px; height: 168px; }
+.carta-3d { width: 64px; height: 90px; perspective: 600px; }
+.carta-3d.grande { width: 120px; height: 168px; }
+.carta-3d .giro { position: relative; width: 100%; height: 100%; transform-style: preserve-3d;
+  transition: transform var(--anim-larga) ease; }
+.carta-3d.volteada .giro { transform: rotateY(180deg); }
+.carta-3d .cara { position: absolute; inset: 0; backface-visibility: hidden; }
+.carta-3d .cara.frente { transform: rotateY(180deg); }
+.carta.reciente { outline: 3px solid var(--acento); border-radius: 8px; }
+.carta.oculta-revelada { box-shadow: 0 0 0 3px var(--info); border-radius: 8px; }
+@keyframes volar { from { transform: translate(var(--dx, 0), var(--dy, -80px)) scale(0.8); opacity: 0; } to { transform: none; opacity: 1; } }
+.entra { animation: volar var(--anim-media) ease-out both; }
+
+/* Aquí van las fichas. */
+.ficha { width: 26px; height: 8px; border-radius: 50%; border: 2px dashed rgba(255, 255, 255, 0.65);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.45); }
+.ficha.f10 { background: #1565c0; } .ficha.f50 { background: #c62828; } .ficha.f100 { background: #212121; }
+.pila-col { display: flex; flex-direction: column-reverse; gap: 1px; }
+@keyframes deslizar { from { transform: translate(var(--dx, 0), var(--dy, 0)); } to { transform: none; } }
+.ficha.nueva { animation: deslizar var(--anim-media) ease-out both; }
+.ganador-brillo { animation: brillo 1.2s ease-in-out infinite alternate; }
+@keyframes brillo { from { filter: drop-shadow(0 0 4px var(--acento)); } to { filter: drop-shadow(0 0 16px var(--acento)); } }
+:root[data-movimiento-reducido="1"] .ganador-brillo { animation: none; filter: drop-shadow(0 0 10px var(--acento)); }

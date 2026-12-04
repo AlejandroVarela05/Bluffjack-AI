@@ -1,0 +1,29 @@
+# ci.yml
+# Integración continua: en cada push se instala el núcleo, se pasa el linter (ruff) y se ejecutan los tests. Lo hago así porque
+# demuestra que el proyecto arranca "limpio" en un ordenador nuevo (Ubuntu, Python 3.11), distinto del mío, y que los tests
+# no dependen de mi portátil. Solo instalo lo imprescindible para los tests (sin cámara, micro ni GPU).
+name: tests
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Instalar dependencias del núcleo y de los tests
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy scipy pyyaml fastapi "uvicorn[standard]" opencv-python-headless pandas matplotlib scikit-learn tabulate joblib psutil httpx pytest ruff
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -e .
+      - name: Linter (ruff)
+        run: ruff check src tests experiments training scripts
+      - name: Tests
+        run: |
+          python scripts/make_demo_replay.py
+          pytest -q

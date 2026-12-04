@@ -1,0 +1,22 @@
+<!doctype html>
+<!--
+  Aquí tengo el visor de los diagramas Mermaid, en su versión v2. Cargo la librería Mermaid y dibujo los archivos
+  .mmd de esta carpeta. Necesito internet solo para descargar Mermaid desde un CDN, ya que esta página es una ayuda
+  de revisión y no forma parte de la aplicación, que funciona sin internet. Como alternativa sin internet, se puede
+  pegar el contenido de cada .mmd en https://mermaid.live o abrir los .md en un visor de Markdown con Mermaid, como
+  GitHub o VS Code con una extensión.
+-->
+<html lang="es"><head><meta charset="utf-8"><title>Diagramas v2 · BluffJack-AI</title>
+<style>body{font:16px/1.5 system-ui;max-width:70rem;margin:2rem auto;padding:0 1rem}h2{margin-top:2.5rem}pre.mermaid{background:#fafafa;padding:1rem;border:1px solid #ddd}</style></head>
+<body><h1>Diagramas v2</h1><div id="lista">Cargando…</div>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.esm.min.mjs";
+  const archivos = ["estados_juego.mmd", "flujo_mano.mmd", "secuencia_1_carta_dudosa.mmd", "secuencia_2_camara_tapada.mmd", "arquitectura.mmd", "motor_inferencia.mmd", "secuencia_3_fallo_microfono.mmd", "calibracion.mmd", "arquitectura_para_la_memoria_mas_visual.mmd", "calibracion_para_la_memoria_mas_visual.mmd", "casos_de_uso_para_la_memoria_mas_visual.mmd", "estados_juego_para_la_memoria_mas_visual_parte_1.mmd", "estados_juego_para_la_memoria_mas_visual_parte_2.mmd", "flujo_mano_para_la_memoria_mas_visual_parte_1.mmd", "flujo_mano_para_la_memoria_mas_visual_parte_2.mmd", "motor_inferencia_para_la_memoria_mas_visual_parte_1.mmd", "motor_inferencia_para_la_memoria_mas_visual_parte_2.mmd", "secuencia_1_carta_dudosa_para_la_memoria_mas_visual.mmd", "secuencia_2_camara_tapada_para_la_memoria_mas_visual.mmd", "secuencia_3_fallo_microfono_para_la_memoria_mas_visual.mmd"];
+  const cont = document.getElementById("lista"); cont.textContent = "";
+  for (const a of archivos) {
+    const r = await fetch(a); if (!r.ok) continue;
+    const h = document.createElement("h2"); h.textContent = a; cont.append(h);
+    const p = document.createElement("pre"); p.className = "mermaid"; p.textContent = await r.text(); cont.append(p);
+  }
+  mermaid.initialize({ startOnLoad: false }); await mermaid.run();
+</script></body></html>

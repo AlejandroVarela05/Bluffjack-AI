@@ -1,0 +1,89 @@
+# Aquí dejo todo lo que se puede configurar sin tocar el código, que es el criterio de configuración fuera del código
+# de la rúbrica. Cada bloque pertenece a un componente. Los números son puntos de partida razonables, ya que los
+# definitivos salen de los experimentos, de la carpeta experiments/.
+
+profile: full            # puede ser full, que lo pone todo en GPU, light, que va sin LLM ni rPPG neuronal, o cpu, que va sin tarjeta NVIDIA
+
+capture:
+  source: phone_usb      # puede ser phone_usb, webcam, file o replay
+  device_index: 1        # qué cámara abrir, siendo 0 la webcam del portátil y 1 la iVCam del iPhone, que comprobé con listar_camaras.py
+  file: null             # ruta de un vídeo si la fuente es "file"
+  replay: replays/demo_session.jsonl   # registro de rasgos si la fuente es "replay"
+  width: 1280            # iVCam entrega 1280x720, como vi con listar_camaras.py, y pedir más no aporta y carga la CPU
+  height: 720
+  fps: 30
+
+audio:
+  device: Realtek        # parte del nombre del micrófono, o un índice, o null para el de Windows. El de Windows por defecto era el del iPhone (iVCam), y
+                         # con voz real el de Realtek entendió 6 de 6 órdenes y el del iPhone 5 de 6, como comprobé
+                         # con scripts/probar_microfono.py
+  rate: 16000            # 16 kHz mono, que es el estándar para reconocimiento de voz
+  block_ms: 32           # tamaño de bloque que analiza el detector de voz, que son 512 muestras
+  speaker_voice: false   # con true atribuyo quién habla también por la voz (ECAPA), el perfil cpu lo desactiva y para E3c se arranca con --voz-hablante
+
+vision:
+  mirror: false          # si la imagen llega en espejo, los blendshapes izquierdo y derecho se intercambian
+  hands_hz_idle: 15      # frecuencia normal de las manos
+  hands_hz_push: 30      # frecuencia cuando alguien empuja fichas
+  pot_zone: [0.30, 0.80, 0.70, 1.00]   # rectángulo del bote, con x0, y0, x1 e y1, en fracción de la imagen
+  face_min_conf: 0.5     # por debajo de esta confianza consideramos que no hay cara fiable
+
+rppg:
+  method: pos            # puede ser pos o neural
+  window_s: 10
+  band_hz: [0.7, 3.0]    # de 42 a 180 latidos por minuto
+
+vad:
+  threshold: 0.5         # umbral de probabilidad de voz de Silero
+  open_blocks: 2         # bloques seguidos por encima del umbral para abrir un segmento
+  close_ms: 450          # silencio necesario para cerrar un segmento, que antes era 300 porque cortaba las frases con pausas, como cuento en design_changes nº 16
+  max_segment_s: 8
+
+asr:
+  engine: vosk           # puede ser vosk o whisper
+  whisper_size: small
+  confirm_below: 0.92    # confianza que obliga a confirmar una carta, recalibrada con E3, ya que con 0.65 no se capturaba ninguna carta errónea
+  vosk_model: data/models/vosk-model-small-es-0.42
+
+fusion:
+  window_ms: 300         # margen de más o menos 300 ms alrededor de la frase para mirar los labios
+
+narrator:
+  voice_enabled: true    # con false solo hay subtítulos, y lo usan los experimentos automáticos para no hablar en voz alta
+  voice: es_ES
+  max_words: 12
+  piper_model: data/models/es_ES-voice.onnx
+
+llm:
+  enabled: true
+  model: phi3:mini       # elegido con E9, ya que antes usaba qwen2.5:3b, que inventaba el 25 % de los datos con la misma verificación
+  timeout_s: 3
+  temperature: 0.0
+
+calibration:
+  seconds_new: 50      # antes eran 30, pero se pidió hacerla con calma, con más tiempo para leer la frase por turnos y empujar las fichas
+  seconds_known: 30    # antes eran 15
+  gesture_check: true  # tras la calibración hay una pantalla opcional que comprueba que el sistema detecta tus gestos
+
+levels:
+  priors: config/level_priors.yaml
+
+paths:
+  data: data
+  results: results
+
+server:
+  host: 127.0.0.1
+  port: 8765
+
+# Cada perfil sobrescribe solo las claves que cambian respecto al bloque principal.
+profiles:
+  full: {}
+  light:
+    llm: { enabled: false }
+    rppg: { method: pos }
+  cpu:
+    llm: { enabled: false }
+    rppg: { method: pos }
+    asr: { engine: vosk }
+    capture: { width: 1280, height: 720 }

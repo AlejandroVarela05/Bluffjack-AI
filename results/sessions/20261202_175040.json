@@ -1,0 +1,153 @@
+{
+  "manos": 12,
+  "perfil": "cpu",
+  "origen": "directo",
+  "jugadores": [
+    "Yo (intermedio)",
+    "Padre (intermedio)"
+  ],
+  "auditoria": {
+    "n": 90,
+    "aciertos": 59,
+    "precision": 0.6555555555555556,
+    "brier": 0.2344086168888889,
+    "calibracion": [
+      {
+        "p_media": 0.3677277777777778,
+        "frecuencia": 0.2777777777777778,
+        "n": 18
+      },
+      {
+        "p_media": 0.46033846153846153,
+        "frecuencia": 0.4230769230769231,
+        "n": 52
+      },
+      {
+        "p_media": 0.5332549999999999,
+        "frecuencia": 0.8,
+        "n": 20
+      }
+    ]
+  },
+  "marcador": {
+    "n": 55,
+    "humano_aciertos": 29,
+    "sistema_aciertos": 31,
+    "solo_humano": 9,
+    "solo_sistema": 11,
+    "mcnemar_p": 0.823
+  },
+  "latencias": {
+    "cara": {
+      "n": 970,
+      "p50": 19.13,
+      "p95": 38.83,
+      "max": 87.22
+    },
+    "manos": {
+      "n": 3153,
+      "p50": 26.19,
+      "p95": 73.59,
+      "max": 158.06
+    },
+    "senales_faciales": {
+      "n": 2143,
+      "p50": 0.07,
+      "p95": 0.21,
+      "max": 0.41
+    },
+    "rppg": {
+      "n": 1430,
+      "p50": 0.57,
+      "p95": 3.24,
+      "max": 8.94
+    },
+    "vision_total": {
+      "n": 933,
+      "p50": 34.13,
+      "p95": 98.6,
+      "max": 236.93
+    },
+    "vad": {
+      "n": 1296,
+      "p50": 0.01,
+      "p95": 3.57,
+      "max": 7.99
+    },
+    "asr_vosk": {
+      "n": 2173,
+      "p50": 84.22,
+      "p95": 251.07,
+      "max": 440.51
+    },
+    "fusion_fsm": {
+      "n": 2435,
+      "p50": 0.27,
+      "p95": 0.61,
+      "max": 1.66
+    },
+    "websocket": {
+      "n": 3574,
+      "p50": 6.28,
+      "p95": 28.42,
+      "max": 71.07
+    },
+    "tts_primer_sonido": {
+      "n": 1444,
+      "p50": 147.05,
+      "p95": 256.91,
+      "max": 775.64
+    }
+  },
+  "confirmaciones": 3,
+  "deshacer": 1,
+  "problemas_privacidad": [],
+  "jugadores_perfil": [
+    {
+      "seat": 1,
+      "nombre": "Yo",
+      "nivel_declarado": "intermedio",
+      "nivel_observado": "intermedio",
+      "manos": 12,
+      "radar": {
+        "agresividad": 68.5,
+        "farol": 45.6,
+        "expresividad": 57.1,
+        "control": 59.7,
+        "rapidez": 59.5
+      },
+      "aciertos": 29,
+      "n": 45,
+      "ic": [
+        0.38,
+        0.69
+      ],
+      "recordado": true
+    },
+    {
+      "seat": 2,
+      "nombre": "Padre",
+      "nivel_declarado": "intermedio",
+      "nivel_observado": "intermedio",
+      "manos": 12,
+      "radar": {
+        "agresividad": 54.6,
+        "farol": 35.7,
+        "expresividad": 57.9,
+        "control": 45.8,
+        "rapidez": 58.5
+      },
+      "aciertos": 29,
+      "n": 45,
+      "ic": [
+        0.38,
+        0.69
+      ],
+      "recordado": true
+    }
+  ],
+  "perfiles_guardados": [
+    "Yo",
+    "Padre"
+  ],
+}

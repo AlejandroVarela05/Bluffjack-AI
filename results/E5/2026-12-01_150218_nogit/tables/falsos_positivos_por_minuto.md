@@ -1,0 +1,20 @@
+| bloque      | detector       |   minutos |   fp_por_min |
+|:------------|:---------------|----------:|-------------:|
+| B1_reposo   | mano_a_la_cara |         1 |         0    |
+| B1_reposo   | mirar_carta    |         1 |         0    |
+| B1_reposo   | evento_breve   |         1 |         1    |
+| B1_reposo   | mirada         |         1 |         0    |
+| B1_reposo   | tragar_saliva  |         1 |         1    |
+| B1_reposo   | empuje_fichas  |         1 |         0    |
+| B2_hablando | mano_a_la_cara |         1 |         0    |
+| B2_hablando | mirar_carta    |         1 |         0    |
+| B2_hablando | evento_breve   |         1 |        15    |
+| B2_hablando | mirada         |         1 |         6    |
+| B2_hablando | tragar_saliva  |         1 |         0    |
+| B2_hablando | empuje_fichas  |         1 |         0    |
+| B6_luz_baja | mano_a_la_cara |         3 |         0    |
+| B6_luz_baja | mirar_carta    |         3 |        23.33 |
+| B6_luz_baja | evento_breve   |         3 |         8.33 |
+| B6_luz_baja | mirada         |         3 |        20    |
+| B6_luz_baja | tragar_saliva  |         3 |         1.33 |
+| B6_luz_baja | empuje_fichas  |         3 |         0    |

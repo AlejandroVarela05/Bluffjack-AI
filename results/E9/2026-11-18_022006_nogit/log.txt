@@ -1,0 +1,73 @@
+=== E9 · 2026-11-18 02:20:06 · semilla 11 ===
+Modelo phi3:mini · instrucción «config» · temperatura 0.0
+Calentando el modelo (la 1.ª ejecución sin calentar dejó 11 de 30 resúmenes en timeout por la carga en frío)...
+mano 1: llm · Gana el jugador 1 con 13 y se la jugó con el ocho de diamantes. Al jugador 2 se le quedó en 13.
+mano 2: llm · Gana el jugador 1 con 17 y se la jugó con la reina de tréboles. Al jugador 2 se le quedó en 16.
+mano 3: llm · Gana el jugador 2 con 20 y se la jugó con la reina de diamantes. Al jugador 1 se le quedó en 16.
+mano 4: llm · Gana el jugador 2 con 19 y se la jugó con el nueve de tréboles. Al jugador 1 se le quedó en 7.
+mano 5: llm · Gana el jugador 2 con 17 y se la jugó con el nueve de tréboles. Al jugador 1 se le quedó en 11.
+mano 6: llm · Gana el jugador 2 con 20 y se la jugó con la reina de tréboles. Al jugador 1 se le quedó en 6.
+mano 7: llm · Gana el jugador 1 con 17 y se la jugó con la sota de tréboles. El jugador 2 se quedó en 6.
+mano 8: llm · Gana el jugador 1 con 16 y se la jugó con el rey de diamantes. El jugador 2 se quedó en 12.
+mano 9: llm · Gana el jugador 1 con 14 y se la jugó con el diez de picas. El jugador 2 se quedó en 8.
+mano 10: llm · Gana el jugador 1 con 20 y se la jugó con la sota de tréboles. Al jugador 2 se le quedó en 18.
+mano 11: llm · Gana el jugador 2 con 21 y se la jugó con el as de diamantes. Al jugador 1 se le quedó en 13.
+mano 12: llm · Gana el jugador 1 con 18 y se la jugó con la sota de corazones. El jugador 2 se quedó en 15.
+mano 13: llm · Gana el jugador 1 con 20 y se la jugó con la reina de tréboles. El jugador 2 se quedó en 12.
+mano 14: llm · Gana el jugador 2 con 17 y se la jugó con el rey de diamantes. Al jugador 1 se le quedó en 12.
+mano 15: llm · Gana el jugador 1 con 14 y se la jugó con la as de tréboles. El jugador 2 se quedó en 12.
+mano 16: llm · Gana el jugador 1 con 18 y se la jugó con la sota de picas. El jugador 2 se quedó en 9.
+mano 17: llm · Gana el jugador 1 con 14 y se la jugó con el as de picas. El jugador 2 se quedó en 14.
+mano 18: llm · Gana el jugador 2 con 17 y se la jugó con el rey de tréboles. Al jugador 1 se le quedó en 10.
+mano 19: llm · Gana el jugador 2 con 20 y se la jugó con la reina de diamantes. Al jugador 1 se le quedó en 12.
+mano 20: llm · Gana el jugador 1 con 15 y se la jugó con el nueve de diamantes. El jugador 2 se quedó en 14.
+mano 21: llm · Gana el jugador 1 con 16 y se la jugó con el ocho de corazones. El jugador 2 se quedó en 7.
+mano 22: llm · Gana el jugador 2 con 19 y se la jugó con el rey de diamantes. Al jugador 1 se le quedó en 10.
+mano 23: llm · Gana el jugador 1 con 19 y se la jugó con la as de picas. El jugador 2 se quedó en 17.
+mano 24: llm · Gana el jugador 1 con 20 y se la jugó con el rey de tréboles. El jugador 2 se quedó en 14.
+mano 25: llm · Gana el jugador 1 con 20 y se la jugó con la reina de picas. Al jugador 2 se le quedó en 14.
+mano 26: llm · Gana el jugador 2 con 16 y se la jugó con el nueve de tréboles. Al jugador 1 se le quedó en 10.
+mano 27: llm · Gana el jugador 2 con 18 y se la jugó con el rey de diamantes. Al jugador 1 se le quedó en 16.
+mano 28: llm · Gana el jugador 1 con 18 y se la jugó con la sota de diamantes. El jugador 2 se quedó en 18.
+mano 29: llm · Gana el jugador 2 con 18 y se la jugó con el nueve de diamantes. Al jugador 1 se le quedó en 12.
+mano 30: llm · Gana el jugador 2 con 20 y se la jugó con el rey de diamantes. Al jugador 1 se le quedó en 12.
+mano 31: llm · Gana el jugador 2 con 19 y se la jugó con la sota de diamantes. Al jugador 1 se le quedó en 12.
+mano 32: llm · Gana el jugador 1 con 13 y se la jugó con el tres de corazones. Al jugador 2 se le quedó en 8.
+mano 33: llm · Gana el jugador 2 con 20 y se la jugó con la reina de diamantes. Al jugador 1 se le quedó en 17.
+mano 34: llm · Gana el jugador 2 con 20 y se la jugó con la reina de picas. Al jugador 1 se le quedó en 5.
+mano 35: llm · Gana el jugador 1 con 13 y se la jugó con el as de corazones. Al jugador 2 se le quedó en 12.
+mano 36: llm · Gana el jugador 2 con 19 y se la jugó con el diez de corazones. El jugador 1 se quedó en 7.
+mano 37: llm · Gana el jugador 1 con 17 y se la jugó con la reina de picas. El jugador 2 se quedó en 15.
+mano 38: llm · Gana el jugador 1 con 16 y se la jugó con el as de tréboles. El jugador 2 se quedó en 4.
+mano 39: llm · Gana el jugador 1 con 20 y se la jugó con la as de corazones. El jugador 2 se quedó en 14.
+mano 40: llm · Gana el jugador 1 con 19 y se la jugó con la reina de diamantes. El jugador 2 se quedó en 11.
+mano 41: llm · Gana el jugador 2 con 18 y se la jugó con la sota de picas. Al jugador 1 se le quedó en 12.
+mano 42: llm · Gana el jugador 1 con 14 y se la jugó con el as de picas. El jugador 2 se quedó en 13.
+mano 43: llm · Gana el jugador 1 con 12 y se la jugó con el tres de tréboles. Al jugador 2 se le quedó en 10.
+mano 44: llm · Gana el jugador 1 con 18 y se la jugó con la sota de tréboles. El jugador 2 se quedó en 13.
+mano 45: llm · Gana el jugador 1 con 17 y se la jugó con el seis de diamantes. El jugador 2 se quedó en 15.
+mano 46: llm · Gana el jugador 1 con 13 y se la jugó con el nueve de corazones. Al jugador 2 se le quedó en 12.
+mano 47: llm · Gana el jugador 2 con 15 y se la jugó con el rey de picas. Al jugador 1 se le quedó en 14.
+mano 48: llm · Gana el jugador 1 con 21 y se la jugó con la as de corazones. El jugador 2 se quedó en 13.
+mano 49: llm · Gana el jugador 1 con 20 y se la jugó con la reina de tréboles. Al jugador 2 se le quedó en 16.
+mano 50: llm · Gana el jugador 1 con 9 y se la jugó con el seis de tréboles. El jugador 2 se quedó en 6.
+mano 51: llm · Gana el jugador 2 con 18 y se la jugó con la reina de tréboles. Al jugador 1 se le quedó en 14.
+mano 52: llm · Gana el jugador 1 con 19 y se la jugó con el rey de corazones. El jugador 2 se quedó en 19.
+mano 53: llm · Gana el jugador 2 con 13 y se la jugó con el ocho de corazones. Al jugador 1 se le quedó en 12.
+mano 54: plantilla · Mano 54: gana el jugador 1 con 13. El jugador 1 sumó 13 y el jugador 2 sumó 12.
+mano 55: llm · Gana el jugador 1 con 16 y se la jugó con el nueve de tréboles. El jugador 2 se quedó en 8.
+mano 56: llm · Gana el jugador 2 con 14 y se la jugó con el as de diamantes. Al jugador 1 se le quedó en 13.
+mano 57: llm · Gana el jugador 2 con 18 y se la jugó con la as de tréboles. Al jugador 1 se le quedó en 10.
+mano 58: llm · Gana el jugador 2 con 14 y se la jugó con el as de diamantes. Al jugador 1 se le quedó en 12.
+mano 59: plantilla · Mano 59: gana el jugador 1 con 13. El jugador 1 sumó 13 y el jugador 2 sumó 12.
+mano 60: llm · Gana el jugador 2 con 14 y se la jugó con el nueve de picas. Al jugador 1 se le quedó en 12.
+[métrica] porcentaje_mostrado_es_del_llm = 96.67 n=60
+[métrica] porcentaje_del_llm_que_menciona_una_carta = 100 n=58
+[métrica] resumenes_totales = 60
+[métrica] porcentaje_con_dato_inventado_antes_de_verificar = 3.333 n=60
+[métrica] porcentaje_rechazados = 3.333 n=60
+[métrica] timeouts_o_sin_respuesta = 0 n=60
+[métrica] latencia_p50_s = 0.7215 n=60
+[métrica] latencia_p95_s = 0.7655 n=60
+[métrica] datos_falsos_mostrados = 0 n=60
+[métrica] criterio_cero_datos_falsos_mostrados = 1

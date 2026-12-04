@@ -1,0 +1,25 @@
+# Aquí dejo las listas de habla de mesa, que es lo que la gente dice fuera de las órdenes. Las rellené con ejemplos
+# habituales y las iré ampliando tras las primeras partidas. Sirven para detectar exclamaciones, positivas o
+# negativas, y muletillas, como "eh" o "mmm", que luego alimentan el modelo según el nivel.
+positivas:
+  - que locura
+  - toma ya
+  - madre mia
+  - vamos
+  - buenisimo
+  - genial
+  - esto es mio
+negativas:
+  - vaya
+  - que mala suerte
+  - venga ya
+  - no puede ser
+  - ay
+  - uf
+muletillas:
+  - eh
+  - mmm
+  - bueno
+  - a ver
+  - pues
+  - este

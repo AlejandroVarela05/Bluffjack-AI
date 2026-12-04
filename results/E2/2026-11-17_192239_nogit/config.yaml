@@ -1,0 +1,5 @@
+experimento: E2
+parametros:
+  n_fusion: 2000
+  n_websocket: 200
+semilla: 42

@@ -1,0 +1,9 @@
+%% Flujo v1, versión para la memoria: los cinco pasos numerados y, debajo, lo que la v1 no tenía.
+%%{init: {"flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 16, "wrappingWidth": 360}}}%%
+flowchart TB
+    subgraph FLUJO["Flujo lineal de la v1"]
+        direction LR
+        A["1 · Repartir"] --> B["2 · Decir<br/>«podéis mirar»"] --> C["3 · Apuestas"] --> D["4 · Mostrar<br/>cartas"] --> E["5 · Ganador"]
+    end
+    FALTA["Sin ramas de error<br/>Sin consentimiento<br/>Sin auditoría contra la verdad<br/>Sin modo degradado"]
+    FLUJO ~~~ FALTA

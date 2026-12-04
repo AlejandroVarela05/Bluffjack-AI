@@ -1,0 +1,28 @@
+%% Máquina de estados del juego, versión para la memoria, parte 2 de 2: segunda ronda de apuestas, showdown (o fin sin showdown), auditoría, revisión y resumen, más las salidas de CONFIRMAR. Mismas transiciones que estados_juego; las cinco acciones de apuesta se definen una sola vez en la leyenda. Los recuadros «viene de / sigue en la parte 1» enlazan con la otra mitad.
+%%{init: {"flowchart": {"nodeSpacing": 50, "rankSpacing": 60, "padding": 12, "curve": "basis", "wrappingWidth": 320}}}%%
+flowchart TB
+    P1(["Viene de la parte 1:<br/><b>PEDIR</b>"]) -- "plantarse" --> APUESTAS_2(["<b>APUESTAS_2</b>"])
+    P2(["Viene de la parte 1:<br/><b>APUESTAS</b>"]) -- "acción de apuesta" --> FIN(["<b>FIN_SIN_SHOWDOWN</b>"])
+    APUESTAS_2 -- "acción de apuesta" --> APUESTAS_2
+    APUESTAS_2 -- "acción de apuesta" --> SHOWDOWN(["<b>SHOWDOWN</b>"])
+    APUESTAS_2 -- "acción de apuesta" --> FIN
+    SHOWDOWN -- "carta" --> SHOWDOWN
+    SHOWDOWN -- "carta" --> REVISION(["<b>REVISION</b>"])
+    SHOWDOWN -- "ambas cartas descubiertas" --> AUDITORIA(["<b>AUDITORIA</b>"])
+    FIN -- "carta" --> FIN
+    FIN -- "carta · no_ensenar" --> REVISION
+    FIN -- "carta del ganador o no_enseñar" --> AUDITORIA
+    AUDITORIA -- "automático" --> REVISION
+    CONFIRMAR(["<b>CONFIRMAR</b>"]) -- "confirmar · cancelar" --> SHOWDOWN
+    CONFIRMAR -- "confirmar · cancelar" --> FIN
+    CONFIRMAR -- "confirmar" --> REVISION
+    CONFIRMAR -- "confirmar · cancelar" --> E1(["Sigue en la parte 1:<br/><b>ENSENAR</b>"])
+    CONFIRMAR -- "confirmar" --> E2(["Sigue en la parte 1:<br/><b>PEDIR</b>"])
+    REVISION -- "listo" --> V1(["Sigue en la parte 1:<br/><b>REPARTO</b>"])
+    REVISION -- "terminar" --> RESUMEN(["<b>RESUMEN</b>"])
+    RESUMEN -- "salir · borrar" --> RESUMEN
+    RESUMEN --> FINAL(((" ")))
+    LEY["<b>Acción de apuesta</b> =<br/>apostar · subir · pasar ·<br/>igualar · retirarse"]
+    P1 ~~~ LEY
+    classDef leyenda stroke-dasharray: 6 4,fill:#f4f4f4,stroke:#777,color:#444
+    class LEY leyenda

@@ -1,0 +1,13 @@
+=== E4 · 2026-11-17 22:04:00 · semilla 42 ===
+  0/1440 audios
+Traceback (most recent call last):
+  File "C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\experiments\runner.py", line 142, in ejecutar
+    funcion(ctx)
+  File "C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\experiments\e4_arousal.py", line 100, in ejecutar
+    filas.append({"actor": actor, "y": y, "egemaps": eg.to_numpy(), "mfcc": mfcc(x, rate), "ms": t_eg})
+                                                                            ^^^^^^^^^^^^^
+  File "C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\experiments\e4_arousal.py", line 57, in mfcc
+    marcos = np.array([audio[i: i + 400] * ventana for i in range(0, max(1, len(audio) - 400), salto)])
+                       ~~~~~~~~~~~~~~~~~~^~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (400,2) (400,) 
+

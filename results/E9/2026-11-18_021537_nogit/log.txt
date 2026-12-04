@@ -1,0 +1,73 @@
+=== E9 · 2026-11-18 02:15:37 · semilla 11 ===
+Modelo qwen2.5:3b · instrucción «base» · temperatura 0.2
+Calentando el modelo (la 1.ª ejecución sin calentar dejó 11 de 30 resúmenes en timeout por la carga en frío)...
+mano 1: llm · La mano terminó con un empate entre los jugadores, ambos con una pareja de ocho y dos pares de cinco y seis. Jugador 1 apostó 10, mientras que jugador 2 igualó la apuesta.
+mano 2: llm · Cartas de la mano: Reina de tréboles, Siete de tréboles, Seis de corazones, Sota de diamantes. Ganador: Reina de tréboles, Siete de tréboles, con una suma de 17.
+mano 3: plantilla · Mano 3: gana el jugador 2 con 20. El jugador 1 sumó 16 y el jugador 2 sumó 20.
+mano 4: plantilla · Mano 4: gana el jugador 2 con 19. El jugador 1 sumó 7 y el jugador 2 sumó 19.
+mano 5: plantilla · Mano 5: gana el jugador 2 con 17. El jugador 1 sumó 11 y el jugador 2 sumó 17.
+mano 6: plantilla · Mano 6: gana el jugador 2 con 20. El jugador 1 sumó 6 y el jugador 2 sumó 20.
+mano 7: llm · La mano terminó con el jugador 1 ganando con una suma de 17, igualando la suma del jugador 2 con cartas de sota de tréboles y siete de picas. El jugador 2 tenía cartas de dos de diamantes y cuatro de corazones.
+mano 8: llm · La mano terminó con el 8 como ganador y un total de 16, mientras que el jugador 1 tiene 16 en su mano con seis de diamantes y rey de diamantes. El jugador 2 tiene 12 con cuatro de corazones y ocho de diamantes.
+mano 9: llm · La mano muestra un par de diezes de picas, con el jugador 1 teniendo ambos diezes y el jugador 2 con un par de seises de diamantes.
+mano 10: llm · Cartas de jugador 1: Sota de tréboles y Sota de corazones. Cartas de jugador 2: As de tréboles y Siete de picas.
+mano 11: llm · La mano terminó con el jugador 2 ganando con 21 puntos, superando la suma de 13 del jugador 1.
+mano 12: llm · La mano terminó con el jugador 1 ganando con una sota de corazones y un ocho de tréboles, superando con una suma de 18 a las cartas de el jugador 2, que eran un diez de corazones y un cinco de tréboles.
+mano 13: llm · La mano terminó con el jugador 1 ganando 20 puntos, mostrando sota de diamantes y reina de tréboles. El jugador 2 tenía reina de diamantes y dos de corazones, igualando la apuesta de 20 puntos.
+mano 14: llm · La mano terminó con el jugador 2 ganando con un doble de corazones y un siete de tréboles, superando el doble de corazones y el rey de diamantes del jugador 1 con una suma de 17 contra 12.
+mano 15: llm · El crupier reparte un as de tréboles y un tres de tréboles para el jugador 1, mientras que el jugador 2 tiene un dos de tréboles y una sota de picas. La mano termina con un ganador de 14 puntos.
+mano 16: llm · La mano terminó con el jugador 1 ganando con una suma de 18, mientras que el jugador 2 tenía 9 con las cartas ocho de tréboles y cuatro de diamantes.
+mano 17: llm · La mano incluye el tres de picas y el as de picas en la mano del jugador 1, empatando con el nueve de corazones y el cinco de diamantes en la mano del jugador 2.
+mano 18: plantilla · Mano 18: gana el jugador 2 con 17. El jugador 1 sumó 10 y el jugador 2 sumó 17.
+mano 19: llm · Cartas de jugador 1: Siete de tréboles, Quinto de corazones. Cartas de jugador 2: Reina de picas, Reina de diamantes.
+mano 20: plantilla · Mano 20: gana el jugador 1 con 15. El jugador 1 sumó 15 y el jugador 2 sumó 14.
+mano 21: plantilla · Mano 21: gana el jugador 1 con 16. El jugador 1 sumó 16 y el jugador 2 sumó 7.
+mano 22: llm · La mano terminó con el 2 de tréboles como ganador, superando la suma de 19 contra los 10 de jugador 1. Jugador 2 habló de ocho de diamantes y rey de diamantes, mientras que jugador 1 tenía ocho de diamantes y dos de tréboles.
+mano 23: plantilla · Mano 23: gana el jugador 1 con 19. El jugador 1 sumó 19 y el jugador 2 sumó 17.
+mano 24: llm · La mano muestra un doble doble doble agujero con el jugador 1 teniendo diez de diamantes y rey de tréboles, mientras que el jugador 2 posee cuatro de tréboles y reina de corazones.
+mano 25: plantilla · Mano 25: gana el jugador 1 con 20. El jugador 1 sumó 20 y el jugador 2 sumó 14.
+mano 26: llm · Cartas de jugador 1: Seis de diamantes y cuatro de picas. Cartas de jugador 2: Nueve de tréboles y siete de diamantes.
+mano 27: llm · La mano muestra un doble doble aces (27) ganado por el jugador 2 con una pareja de diez (18) y un par de reyes (18). Jugador 1 tiene seis de corazones y diez de corazones, mientras que jugador 2 tiene ocho de tréboles y rey de diamantes.
+mano 28: llm · La mano terminó con el jugador 1 ganando con una pareja de nueves, mientras que el jugador 2 tenía una sota de diamantes y un ocho de picas.
+mano 29: llm · La mano muestra un cuatro de tréboles y un ocho de corazones en la mano 1, sumando 12, contra un nueve de corazones y un nueve de diamantes en la mano 2, sumando 18. El jugador 1 iguala el apuesta de jugador 2.
+mano 30: llm · La mano incluye el As de diamantes y As de picas en la mano del jugador 1, mientras que el jugador 2 tiene Sota de corazones y Rey de diamantes. La suma ganadora es de 20, mientras que la suma del jugador 1 es de 12.
+mano 31: llm · La mano incluye cuatro de diamantes y ocho de tréboles en la mano del jugador 1, mientras que el jugador 2 tiene nueve de diamantes y sota de diamantes. El jugador 2 igualó la apuesta del jugador 1.
+mano 32: llm · La mano muestra tres de corazones y diez de corazones como cartas del jugador 1, mientras que el jugador 2 tiene tres de tréboles y cinco de tréboles. La suma del jugador 1 es 13, igual que la del jugador 2, que gana después de que el jugador 1 apostó 10.
+mano 33: plantilla · Mano 33: gana el jugador 2 con 20. El jugador 1 sumó 17 y el jugador 2 sumó 20.
+mano 34: plantilla · Mano 34: gana el jugador 2 con 20. El jugador 1 sumó 5 y el jugador 2 sumó 20.
+mano 35: llm · La mano es un Full House con dos de picas y dos de diamantes como tripulación, mientras que el jugador 1 tiene dos de picas y as de corazones, y el jugador 2 tiene dos de diamantes y reina de tréboles. El jugador 1 apostó 20 unidades, siendo igualado por el jugador 2.
+mano 36: llm · La mano muestra un cuatro de corazones y un tres de diamantes en la mano del jugador 1, mientras que el jugador 2 tiene un nueve de diamantes y una diez de corazones. La suma del jugador 2 (19) es igual a la del ganador (19).
+mano 37: llm · La mano incluye el siete de picas y la reina de picas, ganadas por el jugador 1 con una suma de 17 contra el as de corazones y el cuatro de tréboles de la jugador 2.
+mano 38: llm · La mano incluye el As de Tréboles y el Dos de Picas en manos de jugadores 1 y 2, respectivamente, con una suma total de 16 para ambos.
+mano 39: llm · La mano incluye el As de corazones y el Sota de picas para el jugador 1, mientras que el As de corazones y el Cuatro de diamantes para el jugador 2. La suma del ganador es 20, superando la suma de 14 del otro jugador.
+mano 40: llm · Cartas de la mano: nueve de picas y reina de diamantes. Suma del ganador: 19. Cartas de jugador 1: nueve de picas y reina de diamantes. Cartas de jugador 2: cuatro de tréboles y siete de corazones.
+mano 41: plantilla · Mano 41: gana el jugador 2 con 18. El jugador 1 sumó 12 y el jugador 2 sumó 18.
+mano 42: llm · La mano muestra un as de tréboles, un as de picas y un tres de corazones para el ganador con una suma de 14. El jugador 1 tiene un as de picas y un tres de corazones, mientras que el jugador 2 posee un as de tréboles y un dos de tréboles.
+mano 43: llm · La mano muestra un doble doble doble doble (43) con el jugador 1 teniendo tres de tréboles y nueve de diamantes, mientras que el jugador 2 posee dos de picas y diez de corazones. El ganador es el jugador 1 con una suma de 12.
+mano 44: plantilla · Mano 44: gana el jugador 1 con 18. El jugador 1 sumó 18 y el jugador 2 sumó 13.
+mano 45: llm · La mano incluye el seis de diamantes y el as de tréboles en la mano del jugador 1, mientras que el cinco de diamantes y la sota de tréboles están en la mano del jugador 2. El jugador 1 ha apostado 10 unidades.
+mano 46: llm · La mano muestra un par de cuatros con una reina de diamantes como asistente. Jugadores 1 apostó 20 y jugadores 2 igualó.
+mano 47: llm · La mano muestra al as de tréboles y tres de corazones como cartas habladas, con el as de tréboles ganador. Jugador 2 igualó la apuesta de jugador 1.
+mano 48: llm · La mano muestra un As de Corazones y una Diez de Picas para el ganador con una suma de 21. El jugador 1 tiene un As de Corazones y una Diez de Picas, mientras que el jugador 2 tiene un Seis de Corazones y un Siete de Tréboles.
+mano 49: llm · La mano incluye el diez de tréboles y la reina de tréboles de la jugadora 1, mientras que la jugadora 2 tiene el nueve de corazones y el siete de picas. La jugadora 1 apostó 10 unidades, mientras que la jugadora 2 igualó.
+mano 50: llm · Cartas del jugador 1: Seis de tréboles y tres de picas. Cartas del jugador 2: Cuatro de diamantes y dos de corazones.
+mano 51: plantilla · Mano 51: gana el jugador 2 con 18. El jugador 1 sumó 14 y el jugador 2 sumó 18.
+mano 52: llm · El jugador 1 tiene un par de nueves y un par de reyes, mientras que el jugador 2 tiene un par de nueves y un par de reinas. El jugador 1 apostó 50 unidades, pero el jugador 2 no respondió.
+mano 53: llm · La mano incluye la sota de tréboles y el ocho de corazones para el jugador 1, y el dos de tréboles y el cinco de corazones para el jugador 2. El jugador 2 gana con una suma de 13 contra la suma de 12 del jugador 1.
+mano 54: llm · La mano muestra cuatro de tréboles y nueve de diamantes como cartas habladas, dejando al jugador 1 con una suma de 13 y al jugador 2 con una suma de 12. El jugador 1 apostó 10, mientras que el jugador 2 igualó.
+mano 55: llm · La mano es un Full House con dos nueves de tréboles, ganador con un dieciséis. Jugador 1 tiene dos nueves de tréboles, mientras que jugador 2 tiene un cinco de diamantes y un tres de picas.
+mano 56: llm · Cartas de jugador 1: seis de diamantes y siete de picas. Cartas de jugador 2: as de diamantes y tres de picas.
+mano 57: llm · La mano muestra un par de cinco, con cartas de cinco de picas y cinco de corazones, liderado por el siete de corazones con 18 puntos. El jugador 1 tiene un par de cinco, mientras que el jugador 2 posee un siete de corazones y un as de tréboles.
+mano 58: llm · La mano muestra un as de diamantes y un tres de picas en la mesa, mientras que el jugador 1 tiene un reina de diamantes y un dos de corazones, y el jugador 2 posee un dos de corazones y un as de diamantes.
+mano 59: plantilla · Mano 59: gana el jugador 1 con 13. El jugador 1 sumó 13 y el jugador 2 sumó 12.
+mano 60: llm · La mano incluye el siete de corazones y el nueve de picas de la jugador 2, mientras que el jugador 1 tiene el siete de corazones y el cinco de tréboles.
+[métrica] porcentaje_mostrado_es_del_llm = 75 n=60
+[métrica] porcentaje_del_llm_que_menciona_una_carta = 91.11 n=45
+[métrica] resumenes_totales = 60
+[métrica] porcentaje_con_dato_inventado_antes_de_verificar = 25 n=60
+[métrica] porcentaje_rechazados = 25 n=60
+[métrica] timeouts_o_sin_respuesta = 0 n=60
+[métrica] latencia_p50_s = 1.018 n=60
+[métrica] latencia_p95_s = 1.298 n=60
+[métrica] datos_falsos_mostrados = 0 n=60
+[métrica] criterio_cero_datos_falsos_mostrados = 1

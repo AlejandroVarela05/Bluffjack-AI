@@ -1,0 +1,29 @@
+%% Aquí dibujo la arquitectura W3C MMI de BluffJack, en la que el gestor de interacción decide y los componentes solo perciben o emiten.
+flowchart TB
+    subgraph Entradas
+        CAM[Cámara del móvil por USB]
+        MIC[Micrófono 16 kHz]
+        TEC[Teclado]
+    end
+    subgraph Modalidades["Componentes de modalidad (modalities/)"]
+        VIS["Visión: MediaPipe ×2 asientos + manos<br/>rPPG · parpadeo · mirada · gestos · empuje"]
+        AUD["Audio: Silero VAD · Vosk con gramática<br/>eGeMAPS · quién habla"]
+        KEY[Entrada por teclado]
+    end
+    BUS(("Bus de eventos<br/>interpretación · confianza · inicio/fin · n-best"))
+    GM["Gestor de interacción (interaction/)<br/>máquina de estados · fusión de órdenes<br/>política de conflictos · fisión"]
+    DAT["Componente de datos (game/ + inference/)<br/>estado de la partida · líneas base<br/>modelo de farol · auditoría"]
+    subgraph Salidas
+        WEB[Interfaz web local: mesa, cartas, vídeo, señales]
+        NAR[Narrador Piper: frases cortas + subtítulos]
+        LOG[Registro JSONL: solo rasgos, nunca vídeo]
+    end
+    CAM --> VIS --> BUS
+    MIC --> AUD --> BUS
+    TEC --> KEY --> BUS
+    BUS --> GM
+    GM <--> DAT
+    GM --> WEB
+    GM --> NAR
+    GM --> LOG
+    NAR -. "narrator_busy → el audio del micro se marca como eco" .-> AUD

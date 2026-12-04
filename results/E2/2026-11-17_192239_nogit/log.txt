@@ -1,0 +1,7 @@
+=== E2 · 2026-11-17 19:22:39 · semilla 42 ===
+[métrica] fusion_maquina_p50_ms = 0.235 n=2000
+[métrica] fusion_maquina_p95_ms = 0.3287 (IC 0.3004–0.3452) n=2000
+[métrica] websocket_ida_vuelta_p50_ms = 0.9811 n=200
+[métrica] websocket_ida_vuelta_p95_ms = 1.51 (IC 1.267–1.671) n=200
+[métrica] ram_proceso_mb = 128.8
+[métrica] criterio_orden_reflejada_p95_lt_1000ms_parte_software = 1

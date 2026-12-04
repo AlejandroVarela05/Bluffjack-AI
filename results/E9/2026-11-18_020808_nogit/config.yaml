@@ -1,0 +1,7 @@
+experimento: E9
+parametros:
+  instruccion: ejemplo
+  modelo: llama3:8b
+  n_manos: 30
+  temperatura: 0.0
+semilla: 11

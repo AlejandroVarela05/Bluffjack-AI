@@ -1,0 +1,132 @@
+{
+  "manos": 1,
+  "perfil": "cpu",
+  "origen": "directo",
+  "jugadores": [
+    "Prueba1 (novato)",
+    "Prueba2 (intermedio)"
+  ],
+  "auditoria": {
+    "n": 5,
+    "aciertos": 3,
+    "precision": 0.6,
+    "brier": 0.2956056693335497,
+    "calibracion": [
+      {
+        "p_media": 0.37598607949783086,
+        "frecuencia": 0.0,
+        "n": 1
+      },
+      {
+        "p_media": 0.48360089361343384,
+        "frecuencia": 0.0,
+        "n": 2
+      },
+      {
+        "p_media": 0.9590301821316725,
+        "frecuencia": 0.5,
+        "n": 2
+      }
+    ]
+  },
+  "marcador": {
+    "n": 1,
+    "humano_aciertos": 1,
+    "sistema_aciertos": 1,
+    "solo_humano": 0,
+    "solo_sistema": 0,
+    "mcnemar_p": null
+  },
+  "latencias": {
+    "cara": {
+      "n": 347,
+      "p50": 29.999200021848083,
+      "p95": 47.674500005086884,
+      "max": 200.72080002864823
+    },
+    "manos": {
+      "n": 207,
+      "p50": 61.1106000142172,
+      "p95": 101.79665000177916,
+      "max": 137.52129999920726
+    },
+    "senales_faciales": {
+      "n": 357,
+      "p50": 0.06749999010935426,
+      "p95": 0.1905799959786236,
+      "max": 0.39659999310970306
+    },
+    "rppg": {
+      "n": 357,
+      "p50": 0.5171000375412405,
+      "p95": 3.39691996341571,
+      "max": 77.5120000471361
+    },
+    "vision_total": {
+      "n": 346,
+      "p50": 79.72730000619777,
+      "p95": 138.44395002524834,
+      "max": 218.45679997932166
+    },
+    "vad": {
+      "n": 811,
+      "p50": 0.010000017937272787,
+      "p95": 3.541299985954538,
+      "max": 62.91199999395758
+    },
+    "tts_primer_sonido": {
+      "n": 9,
+      "p50": 156.00000001722947,
+      "p95": 266.00000000325963,
+      "max": 266.00000000325963
+    }
+  },
+  "confirmaciones": 0,
+  "deshacer": 0,
+  "problemas_privacidad": [],
+  "jugadores_perfil": [
+    {
+      "seat": 1,
+      "nombre": "Prueba1",
+      "nivel_declarado": "novato",
+      "nivel_observado": null,
+      "manos": 1,
+      "radar": {
+        "agresividad": 66.7,
+        "farol": 52.6,
+        "expresividad": 0.0,
+        "control": 50.0,
+        "rapidez": 100.0
+      },
+      "aciertos": 2,
+      "n": 3,
+      "ic": [
+        0.19412044968324346,
+        0.932414013511457
+      ],
+      "recordado": false
+    },
+    {
+      "seat": 2,
+      "nombre": "Prueba2",
+      "nivel_declarado": "intermedio",
+      "nivel_observado": null,
+      "manos": 1,
+      "radar": {
+        "agresividad": 0.0,
+        "farol": 0.0,
+        "expresividad": 0.0,
+        "control": 50.0,
+        "rapidez": 100.0
+      },
+      "aciertos": 1,
+      "n": 2,
+      "ic": [
+        0.09429932405024612,
+        0.9057006759497539
+      ],
+      "recordado": false
+    }
+  ],
+  "perfiles_guardados": []
+}

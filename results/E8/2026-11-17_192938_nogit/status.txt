@@ -1,0 +1,2 @@
+skipped
+Faltan los CSV del estudio en C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\docs\user_study\datos (observaciones.csv y cuestionarios.csv).

@@ -1,0 +1,29 @@
+%% Secuencia 2, versión para la memoria: se tapa la cámara durante una apuesta, con su degradación y su recuperación. Los pasos van numerados y los participantes agrupados por capa.
+%%{init: {"sequence": {"wrap": true, "width": 200, "actorMargin": 45, "messageMargin": 42, "boxMargin": 10, "mirrorActors": true}}}%%
+sequenceDiagram
+    autonumber
+    actor J as Jugador
+    box transparent Percepción
+        participant Cam as Cámara<br/>+ visión
+        participant Pol as Políticas<br/>(histéresis)
+    end
+    box transparent Lógica del juego
+        participant Eng as Motor de<br/>inferencia
+        participant FSM as Máquina<br/>de estados
+    end
+    box transparent Salida
+        participant UI as Web
+    end
+    J->>Cam: tapa la cámara (o F5)
+    Cam-->>Pol: calidad cara = 0<br/>(sin cara > 1 s)
+    Pol->>Pol: mala calidad > 1 s →<br/>modalidad NO disponible
+    Pol-->>UI: banner «Sin imagen fiable:<br/>uso solo voz» (< 2 s)
+    J->>FSM: «igualo» (voz) o tecla C
+    FSM->>FSM: la fase NO cambia por el fallo,<br/>la orden se aplica
+    FSM-->>Eng: acción aceptada
+    Eng->>Eng: pesos de cara y embedding = 0<br/>· bloque «juego» sí aporta
+    Eng-->>UI: índices solo con voz y juego<br/>(incertidumbre alta)
+    J->>Cam: destapa la cámara
+    Cam-->>Pol: calidad cara buena
+    Pol->>Pol: buena calidad > 2 s →<br/>disponible de nuevo
+    Pol-->>UI: banner desaparece<br/>(sin parpadeos)

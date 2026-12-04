@@ -1,0 +1,21 @@
+=== E4 · 2026-11-17 22:04:13 · semilla 42 ===
+  0/1440 audios
+  200/1440 audios
+  400/1440 audios
+  600/1440 audios
+  800/1440 audios
+  1000/1440 audios
+  1200/1440 audios
+  1400/1440 audios
+entrenamiento 832 · validación 208 · test 208 (por actor, sin solapar)
+[métrica] mfcc_svm_macroF1 = 0.6898 n=208
+[métrica] mfcc_svm_AUC = 0.9111 (IC 0.8735–0.9481) n=208
+[métrica] mfcc_svm_ECE = 0.1551 n=208
+[métrica] egemaps_logistica_macroF1 = 0.8359 n=208
+[métrica] egemaps_logistica_AUC = 0.9394 (IC 0.9055–0.9679) n=208
+[métrica] egemaps_logistica_ECE = 0.1293 n=208
+[métrica] egemaps_boosting_macroF1 = 0.8433 n=208
+[métrica] egemaps_boosting_AUC = 0.9518 (IC 0.9221–0.9726) n=208
+[métrica] egemaps_boosting_ECE = 0.08127 n=208
+Mejor modelo eGeMAPS (egemaps_boosting, AUC 0.952) guardado en C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\data\models\arousal_egemaps.joblib
+[métrica] criterio_ECE_lt_0_1_y_AUC_gt_0_5 = 1

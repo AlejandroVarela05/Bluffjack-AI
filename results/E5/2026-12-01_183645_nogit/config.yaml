@@ -1,0 +1,9 @@
+experimento: E5
+parametros:
+  carpeta: data/D2_fichas
+  protocolo: corregido
+  solo:
+  - empuje_fichas
+  ventana_fin_s: 3.5
+  ventana_inicio_s: 0.0
+semilla: 42

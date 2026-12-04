@@ -1,0 +1,2 @@
+=== E8 · 2026-11-17 19:29:38 · semilla 42 ===
+[saltado] Faltan los CSV del estudio en C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\docs\user_study\datos (observaciones.csv y cuestionarios.csv).

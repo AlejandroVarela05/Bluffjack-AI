@@ -1,0 +1,2 @@
+=== E9 · 2026-11-17 19:29:38 · semilla 11 ===
+[saltado] Ollama no responde en localhost:11434 (instálalo y ejecuta `ollama pull qwen2.5:3b`).

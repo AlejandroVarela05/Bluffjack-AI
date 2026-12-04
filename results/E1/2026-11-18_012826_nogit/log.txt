@@ -1,0 +1,31 @@
+=== E1 · 2026-11-18 01:28:26 · semilla 42 ===
+20 sujetos: 10 de ajuste y 10 de prueba
+  subject20 procesado
+  subject22 procesado
+  subject23 procesado
+  subject24 procesado
+  subject25 procesado
+  subject3 procesado
+  subject4 procesado
+  subject5 procesado
+  subject8 procesado
+  subject9 procesado
+[métrica] mae_green = 19.83 (IC 17.13–22.68) n=249
+[métrica] rmse_green = 30.34 n=249
+[métrica] pearson_green = 0.2633 n=249
+[métrica] mae_chrom = 13.04 (IC 10.14–16.28) n=249
+[métrica] rmse_chrom = 28.22 n=249
+[métrica] pearson_chrom = 0.3002 n=249
+[métrica] mae_ica = 18.37 (IC 15.38–21.72) n=249
+[métrica] rmse_ica = 31.98 n=249
+[métrica] pearson_ica = 0.1817 n=249
+[métrica] mae_pos = 16.08 (IC 12.86–19.63) n=249
+[métrica] rmse_pos = 31.87 n=249
+[métrica] pearson_pos = 0.1246 n=249
+[métrica] mae_pos_snr = 15.81 (IC 13.09–18.86) n=249
+[métrica] rmse_pos_snr = 28.08 n=249
+[métrica] pearson_pos_snr = 0.2001 n=249
+[métrica] mae_pos_snr_kalman = 15.34 (IC 12.69–18.2) n=249
+[métrica] rmse_pos_snr_kalman = 27.1 n=249
+[métrica] pearson_pos_snr_kalman = 0.2244 n=249
+[métrica] criterio_nuestro_le_pos_en_mae = 1

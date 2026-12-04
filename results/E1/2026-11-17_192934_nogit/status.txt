@@ -1,0 +1,2 @@
+skipped
+UBFC-rPPG no encontrado en C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\data\datasets\UBFC-rPPG\DATASET_2 (hacen falta ≥ 4 sujetos). Descárgalo de la web oficial de UBFC-rPPG.

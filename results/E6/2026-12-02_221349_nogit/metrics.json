@@ -1,0 +1,116 @@
+{
+  "AUC_solo_juego (referencia tonta)": {
+    "valor": 0.661058881741712,
+    "ic_bajo": 0.5439555555555556,
+    "ic_alto": 0.7737586226969758,
+    "n": 90
+  },
+  "Brier_solo_juego (referencia tonta)": {
+    "valor": 0.2213834569118457,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 90
+  },
+  "AUC_juego + cara": {
+    "valor": 0.7065809005442849,
+    "ic_bajo": 0.5928055953072286,
+    "ic_alto": 0.8085373762988619,
+    "n": 90
+  },
+  "Brier_juego + cara": {
+    "valor": 0.21946075261906697,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 90
+  },
+  "AUC_juego + manos_empuje": {
+    "valor": 0.615536862939139,
+    "ic_bajo": 0.4952118347338936,
+    "ic_alto": 0.731242075270337,
+    "n": 90
+  },
+  "Brier_juego + manos_empuje": {
+    "valor": 0.2387947951956644,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 90
+  },
+  "AUC_juego + cuello": {
+    "valor": 0.7342899554675903,
+    "ic_bajo": 0.6244319576130788,
+    "ic_alto": 0.8325851791333818,
+    "n": 90
+  },
+  "Brier_juego + cuello": {
+    "valor": 0.21576803609157594,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 90
+  },
+  "AUC_juego + voz_habla": {
+    "valor": 0.6749134092033646,
+    "ic_bajo": 0.5556418620079612,
+    "ic_alto": 0.7898511256354394,
+    "n": 90
+  },
+  "Brier_juego + voz_habla": {
+    "valor": 0.22708315198846127,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 90
+  },
+  "AUC_juego + embedding": {
+    "valor": 0.661058881741712,
+    "ic_bajo": 0.5439555555555556,
+    "ic_alto": 0.7737586226969758,
+    "n": 90
+  },
+  "Brier_juego + embedding": {
+    "valor": 0.2213834569118457,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 90
+  },
+  "AUC_todos sin embedding": {
+    "valor": 0.6288965858485899,
+    "ic_bajo": 0.5114875,
+    "ic_alto": 0.7397412450814961,
+    "n": 90
+  },
+  "Brier_todos sin embedding": {
+    "valor": 0.23673069782038197,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 90
+  },
+  "AUC_todos con embedding": {
+    "valor": 0.6288965858485899,
+    "ic_bajo": 0.5114875,
+    "ic_alto": 0.7397412450814961,
+    "n": 90
+  },
+  "Brier_todos con embedding": {
+    "valor": 0.23673069782038197,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 90
+  },
+  "AUC_azar": {
+    "valor": 0.5,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "p_permutacion_modelo_completo": {
+    "valor": 0.015984015984015984,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 1000
+  },
+  "aporte_biometrico_AUC_menos_referencia_tonta": {
+    "valor": -0.03216229589312214,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  }
+}

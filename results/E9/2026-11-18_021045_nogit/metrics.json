@@ -1,0 +1,53 @@
+{
+  "_notas": {
+    "calentamiento": "Modelo calentado antes de medir; la ejecución previa sin calentar se conserva en results/E9/."
+  },
+  "resumenes_totales": {
+    "valor": 30.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "porcentaje_con_dato_inventado_antes_de_verificar": {
+    "valor": 3.3333333333333335,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 30
+  },
+  "porcentaje_rechazados": {
+    "valor": 3.3333333333333335,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 30
+  },
+  "timeouts_o_sin_respuesta": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 30
+  },
+  "latencia_p50_s": {
+    "valor": 0.47055440000258386,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 30
+  },
+  "latencia_p95_s": {
+    "valor": 0.6300595750275533,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 30
+  },
+  "datos_falsos_mostrados": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 30
+  },
+  "criterio_cero_datos_falsos_mostrados": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  }
+}

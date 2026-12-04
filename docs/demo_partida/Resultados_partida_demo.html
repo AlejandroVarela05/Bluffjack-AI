@@ -1,0 +1,34 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Resultados de la partida de demostración</title>
+<style>@page{size:A4 portrait;margin:12mm}body{font-family:"Segoe UI",Arial,sans-serif;font-size:10.5pt;color:#111;line-height:1.35}
+h1{font-size:18pt;margin:0 0 2mm}h2{font-size:12.5pt;margin:5mm 0 1.5mm;background:#e8eef7;padding:1mm 2mm;border-left:3px solid #2b5aa8}
+img{width:100%;border:1px solid #ccc}.pag{page-break-after:always}.pag:last-child{page-break-after:auto}table{border-collapse:collapse}
+td,th{border:1px solid #888;padding:1mm 2.5mm}th{background:#f1f1f1}.aviso{border:1.5px solid #b00020;background:#fdeaea;padding:2mm 3mm;margin:3mm 0}
+.ok{border:1.5px solid #1b7a3d;background:#eaf7ef;padding:2mm 3mm;margin:3mm 0}</style></head><body>
+<div class="pag"><h1>BluffJack-AI · Resultados de la partida de demostración</h1>
+<p>Una mano jugada por <b>dos personas</b> con el sistema completo: calibración, comprobación de gestos, partida con las dos rondas de apuestas, showdown y revisión.
+Todo lo de este documento sale del <b>registro que guardó el propio juego</b> (solo números), no de un montaje.</p>
+<h2>Qué se quería demostrar y qué pasó</h2>
+<table><tr><th>Objetivo</th><th>Resultado en esta mano</th></tr>
+<tr><td>El juego entiende la voz</td><td><b>13 de 13</b> órdenes entraron por voz (ninguna por teclado), con las cartas y apuestas correctas</td></tr>
+<tr><td>El crupier guía</td><td>El narrador estuvo activo durante toda la mano (se comprueba en el vídeo; el registro guarda números, no el audio del narrador)</td></tr>
+<tr><td>Se detectan gestos</td><td>Detectados en la prueba y en la mano: mano a la cara, empujar ficha, tragar saliva, levantar cejas, fruncir el ceño (tabla de abajo). En la propia mano no hubo toques a la cara ni empujes: se hicieron en la comprobación previa</td></tr>
+<tr><td>El índice de farol funciona</td><td>Entre <b>36 % y 50 %</b> en las 9 acciones evaluadas: ya no se satura. Acertó 8 de 9</td></tr>
+<tr><td>El resultado es correcto</td><td>Ganó el jugador con la suma más alta y las fichas cuadran</td></tr>
+<tr><td>Se guardan los datos</td><td>Registro de la sesión con solo números, sin vídeo ni audio</td></tr></table>
+<h2>Gestos detectados</h2>
+<table><tr><th rowspan="2">Gesto</th><th colspan="2">Antes de la mano<br><small>(comprobación de gestos y preparación)</small></th><th colspan="2">Durante la mano</th></tr>
+<tr><th>Jugador 1</th><th>Jugador 2</th><th>Jugador 1</th><th>Jugador 2</th></tr><tr><td>mano a la cara</td><td>3</td><td>1</td><td>0</td><td>0</td></tr><tr><td>empujar ficha</td><td>5</td><td>1</td><td>0</td><td>0</td></tr><tr><td>tragar saliva</td><td>6</td><td>4</td><td>6</td><td>4</td></tr><tr><td>levantar cejas</td><td>9</td><td>24</td><td>4</td><td>30</td></tr><tr><td>fruncir el ceño</td><td>53</td><td>45</td><td>18</td><td>44</td></tr>
+<tr><td>gestos faciales breves (todos)</td><td>186</td><td>165</td><td>136</td><td>134</td></tr>
+<tr><td>miradas esquivas</td><td>122</td><td>12</td><td>104</td><td>7</td></tr></table>
+<div class="aviso"><b>Lectura honesta.</b> Los detectores de gestos faciales saltan muy a menudo (cientos de eventos en una mano), así que el índice de farol
+casi no se mueve: se queda cerca de su valor inicial y apenas distingue una jugada honesta de una engañosa. Que «acierte» 8 de 9 se debe sobre todo a que
+casi todas las acciones de esta mano eran honestas y el sistema decía «probablemente honesta»; <b>no es una prueba de que detecte faroles</b>.
+Lo que sí demuestra la partida es que <b>todo el recorrido funciona de principio a fin</b>.</div></div>
+<div class="pag"><h2>1 · Lo que dejaste ver (pantalla de revisión)</h2><img src="01_resultado_de_la_mano.png">
+<h2>2 · El índice de farol en cada decisión</h2><img src="02_indice_de_farol.png"></div>
+<div class="pag"><h2>3 · La mano en el tiempo</h2><img src="03_linea_de_tiempo.png">
+<h2>4 · Órdenes de voz</h2><img src="04_ordenes_de_voz.png"></div>
+<div class="pag"><h2>5 · Lo que se guardó</h2><img src="05_datos_guardados.png">
+<div class="ok" style="margin-top:6mm"><b>Qué se evaluó y qué no.</b> Esta es una partida de prueba entre dos personas con las cartas pactadas para ver todo el recorrido; no es una evaluación con participantes
+ni se ha usado para calcular las métricas de los experimentos. El resto de resultados medidos está en la memoria.</div></div>
+</body></html>

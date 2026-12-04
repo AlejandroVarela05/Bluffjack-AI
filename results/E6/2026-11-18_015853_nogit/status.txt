@@ -1,0 +1,2 @@
+skipped
+Hacen falta ≥ 40 eventos etiquetados de ≥ 2 jugadores y con las dos clases (hay 0). Juega más partidas con amigos (el showdown etiqueta cada mano).

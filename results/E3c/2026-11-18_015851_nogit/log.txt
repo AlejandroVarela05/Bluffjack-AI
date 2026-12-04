@@ -1,0 +1,2 @@
+=== E3c · 2026-11-18 01:58:51 · semilla 42 ===
+[saltado] Hacen falta ≥ 20 órdenes de voz atribuidas con 2 asientos en data/sessions/ (hay 0). Juega sesiones EN DIRECTO con micrófono y cámara reales: el modo repetición no genera estas puntuaciones.

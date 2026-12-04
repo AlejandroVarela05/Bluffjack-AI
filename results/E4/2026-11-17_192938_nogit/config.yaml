@@ -1,0 +1,4 @@
+experimento: E4
+parametros:
+  max_por_actor: 0
+semilla: 42

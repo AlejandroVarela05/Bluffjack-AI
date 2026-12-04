@@ -1,0 +1,31 @@
+%% Motor de inferencia de BluffJack (src/bluffjack/inference/), versión para la memoria, parte 1 de 2: de la calibración a los índices de activación e incertidumbre (secciones ①, ② y ③ de la sección 3.3). Trazo discontinuo = existe en el código, pero hoy nadie lo alimenta.
+%%{init: {"flowchart": {"wrappingWidth": 420, "nodeSpacing": 35, "rankSpacing": 55, "curve": "basis", "padding": 12}}}%%
+flowchart TB
+    CAL["<b>Calibración guiada</b> (app.py)<br/>50 s, o 30 s si los dos ya tienen perfil<br/>acumula blendshapes de tensión, asimetrías,<br/>mirada, cabeceo y pulso"]
+    PER[("<b>Perfil guardado</b> (SQLite)<br/>línea base · pesos β · estadísticas")]
+    LENTA["<b>Actualización lenta</b> (media exponencial, α = 0,01)<br/>fuera de ventanas de observación y de habla<br/>definida en baseline.py, sin ninguna llamada"]
+    LB["<b>① Línea base robusta</b> (baseline.py)<br/>por asiento y rasgo: mediana y MAD<br/>(con al menos 5 muestras)<br/>z = clip((x − mediana) / max(1,4826·MAD, ε), ±3,5)<br/>ε = 0,01 · pulso: sigma mínima de 2,0 lpm"]
+    SINBASE["<b>Sin muestras de calibración</b><br/>tasa de parpadeo, F0 e intensidad:<br/>su z vale siempre 0"]
+    RAS["<b>Rasgos de cada asiento</b>, cada uno con (z, q)<br/>• pulso_rel_z · q = sigmoide(0,5·SNR en dB)<br/>• inquietud_z = clip(1,5·ln(energía relativa), ±3,5)<br/>• parpadeo_z, f0_z, intensidad_z: z de línea base<br/>• activacion_vocal_z = 6·(p − 0,5), p de la voz<br/>q = 1,0 en todos menos en el pulso"]
+    QUAL["<b>② Calidad por modalidad, de 0 a 1</b><br/>(quality.py + policies.py)<br/>• cara y manos: fracción de fotogramas<br/>   con detección en 2 s<br/>• pulso: sigmoide(0,5·SNR)<br/>• histéresis cada 0,5 s: bajo 0,5 más de 1,0 s<br/>   → no disponible; desde 0,5 más de 2,0 s<br/>   → disponible<br/>• sin dato de calidad → 1,0"]
+    subgraph Informativo["Camino informativo, 10 veces por segundo"]
+        IDX["<b>③ Índice de activación A e incertidumbre U</b><br/>(indices.py)<br/>A = 100·sigmoide(Σ q·w·z / Σ q·w)<br/>U = 1 − Σ q·w / Σ w<br/>w: pulso 1,5 · parpadeo 0,8 · inquietud 1,0<br/>F0 1,0 · intensidad 0,7 · activación vocal 1,0<br/>(Σ w = 6,0) · rasgo que falta: q = 0<br/>sin ninguna señal: A = 50, U = 1"]
+        INC["<b>Aviso de incongruencia</b> (indices.py)<br/>expresión − max(pulso, voz) mayor que 1,5<br/>q del pulso mayor que 0,5<br/>y (duración mayor que 1,5 s<br/>o asimetría mayor que 2,0)"]
+    end
+    UI["<b>Interfaz web</b><br/>barra de activación con banda de incertidumbre"]
+    LEY["Leyenda: trazo discontinuo = existe en el código,<br/>pero hoy nadie lo alimenta"]
+    CAL -- "mediana y MAD al cerrar" --> LB
+    PER -- "jugador conocido:<br/>cargar (arranque en caliente)" --> LB
+    LENTA -.-> LB
+    SINBASE -.-> RAS
+    LB -- "z de cada valor nuevo" --> RAS
+    LB ~~~ QUAL
+    RAS -- "(z, q)" --> IDX
+    RAS -. "faltan expresion_z, duracion_expr<br/>y asimetria_z: ningún emisor" .-> INC
+    QUAL -- "calidad del pulso" --> INC
+    IDX --> UI
+    INC -.-> UI
+    IDX ~~~ INC
+    UI ~~~ LEY
+    classDef noalimentado stroke-dasharray: 6 4,fill:#f4f4f4,stroke:#777,color:#444
+    class LENTA,SINBASE,INC,LEY noalimentado

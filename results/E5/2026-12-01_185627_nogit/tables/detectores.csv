@@ -1,0 +1,2 @@
+detector,aciertos,pautas,falsos_positivos,precision,recall,f1
+empuje_fichas,21,24,8,0.7241379310344828,0.875,0.7924528301886793

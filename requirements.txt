@@ -1,0 +1,43 @@
+# Aquí dejo las dependencias directas con la versión exacta (==) con la que probé el proyecto. Lo hago así porque
+# fijar las versiones es lo que permite reproducir el entorno en otro ordenador, que es la rúbrica de
+# reproducibilidad. Las versiones salen de pip freeze sobre el entorno de desarrollo y las limpié de lo que no uso
+# directamente.
+#
+# Es importante, con PyTorch con GPU, que torch se instala aparte desde pytorch.org para tener CUDA, por ejemplo con
+# pip install torch --index-url https://download.pytorch.org/whl/cu124. La versión de abajo es la de PyPI, que es de
+# CPU, y sirve para el perfil cpu y para los tests.
+
+# Aquí va el núcleo, con el juego, la web y el modo repetición.
+numpy==2.5.5
+scipy==1.18.1
+PyYAML==6.0.3
+fastapi==0.163.1
+uvicorn[standard]==0.54.0
+opencv-python-headless==5.1.0.95
+psutil==7.2.2
+
+# Aquí va la percepción en directo, con la cámara, el micrófono y la voz.
+mediapipe==1.2.3
+sounddevice==0.5.6
+soundfile==0.14.0
+vosk==0.3.45
+silero-vad==6.2.3
+opensmile==2.6.0
+piper-tts==1.8.0
+faster-whisper==1.2.1
+pyttsx3==2.99
+torch==2.15.0
+
+# Aquí van los experimentos, el entrenamiento y los tests.
+pandas==3.1.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+joblib==1.6.0
+tabulate==0.10.0
+pytest==9.2.0
+httpx==0.28.1
+ruff==0.17.5
+
+# Aquí van las opcionales, que no se instalan por defecto y se explican en el README.
+# transformers      # lo uso para el ajuste fino de WavLM (training/finetune_wavlm.py)
+# speechbrain       # lo uso para el embedding de voz ECAPA-TDNN, que dice quién habla

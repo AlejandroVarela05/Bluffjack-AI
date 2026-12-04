@@ -1,0 +1,60 @@
+# Aquí defino el proyecto como un paquete instalable de Python. Lo hago así porque, de esta forma, cualquier persona
+# puede ejecutar python -m bluffjack, o simplemente bluffjack, sin tener que tocar rutas ni copiar archivos a mano,
+# que es el requisito de ejecutable por terceros del enunciado.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bluffjack"
+version = "0.1.0"
+description = "BluffJack-AI: crupier virtual multimodal para una partida de cartas de farol entre dos personas."
+readme = "README.md"
+authors = [{ name = "Alejandro Varela García" }]
+# Python 3.11 es la versión que fijé en environment.yml porque es compatible con MediaPipe y PyTorch. Dejo el mínimo
+# en 3.11 para que el código no dependa de nada más moderno de lo necesario.
+requires-python = ">=3.11"
+
+# Aquí van las dependencias del núcleo, que son lo imprescindible para que el juego, la web y el modo repetición
+# funcionen. Las librerías pesadas, como mediapipe, vosk y torch, están en requirements.txt como extras de percepción,
+# ya que no quiero obligar a quien solo quiere ver la demo en modo repetición a instalarlas.
+dependencies = [
+    "numpy",
+    "scipy",
+    "pyyaml",
+    "fastapi",
+    "uvicorn[standard]",
+    "opencv-python-headless",
+]
+
+[project.optional-dependencies]
+# Aquí va la percepción en directo, con cámara, micrófono, voz sintética y demás.
+perception = ["mediapipe", "sounddevice", "vosk", "silero-vad", "opensmile", "piper-tts", "faster-whisper"]
+# Aquí va el análisis, los experimentos y el entrenamiento.
+research = ["pandas", "matplotlib", "scikit-learn", "torch", "transformers", "speechbrain"]
+dev = ["pytest", "ruff", "httpx"]
+
+# El script de consola bluffjack apunta a la función main de __main__.py.
+[project.scripts]
+bluffjack = "bluffjack.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Aquí va la configuración del linter ruff, con la longitud de línea y las reglas básicas de calidad.
+[tool.ruff]
+line-length = 110
+src = ["src", "tests", "experiments", "training", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+# Para E501, la longitud de línea ya la limito con line-length, y mis comentarios explicativos son largos a propósito.
+# Para E702, E731 y E741, en los scripts de experimentos uso varias instrucciones en una línea y variables como l o
+# lambda en expresiones cortas y claras.
+ignore = ["E501", "E702", "E731", "E741"]
+
+# Aquí va la configuración de pytest, en la que le indico dónde están los tests y que el código vive en src/.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

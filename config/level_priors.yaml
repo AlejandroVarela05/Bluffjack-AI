@@ -1,0 +1,28 @@
+# Aquí dejo los pesos iniciales, o prior, del modelo de farol por nivel de jugador, traducidos de la tabla de la
+# sección 7.10, de modo que "fuerte" es 1.0, "medio" es 0.5, "bajo" es 0.2 y "casi nada" es 0.0. Son una opinión de
+# partida, ya que el modelo se aleja de ellos solo tanto como los datos del showdown lo justifiquen, gracias a la
+# regularización τ. Los bloques coinciden con los cinco que agrupa inference/feature_blocks.py.
+tau: 1.0                 # fuerza de la regularización hacia el prior, y cuanto más pequeño es, más pegado queda al prior
+bloques: [cara, manos_empuje, cuello, voz_habla, juego, embedding]
+niveles:
+  novato:
+    cara: 0.5
+    manos_empuje: 0.5
+    cuello: 0.5
+    voz_habla: 1.0       # la exclamación de alegría es un fuerte indicio de mano buena
+    juego: 0.5
+    embedding: 0.2
+  intermedio:
+    cara: 0.2
+    manos_empuje: 0.5
+    cuello: 0.5
+    voz_habla: 0.2       # puede ir al revés, porque exclama precisamente para engañar
+    juego: 1.0
+    embedding: 0.2
+  experto:
+    cara: 0.0
+    manos_empuje: 1.0
+    cuello: 1.0
+    voz_habla: 0.0
+    juego: 1.0
+    embedding: 0.2

@@ -1,0 +1,104 @@
+/*
+ * Aquí defino el sistema de diseño, con todas las variables, que son los colores, la tipografía, el espaciado, las
+ * sombras y las duraciones. Lo hago así porque un único sitio con las decisiones visuales garantiza coherencia y
+ * permite las variantes de accesibilidad, que son el alto contraste, el movimiento reducido y la escala de letra,
+ * cambiando solo valores aquí. Los colores de estado usan la paleta Okabe-Ito, pensada para que se distingan con
+ * daltonismo, y además cada estado lleva una forma, que es círculo, rombo o triángulo, y un texto, de modo que nunca
+ * dependo solo del color.
+ */
+:root {
+  /* Aquí van el fieltro, la madera y la luz. */
+  --fieltro: #14513a;
+  --fieltro-oscuro: #0b2f22;
+  --madera: #4a2a17;
+  --madera-clara: #7a4a28;
+  --fondo: #0a0f0d;
+  --panel: rgba(12, 20, 16, 0.82);
+  --borde: rgba(255, 255, 255, 0.14);
+  --texto: #eef3ef;
+  --texto-suave: #b4c2b9;
+  --acento: #e9c46a;
+
+  /* Aquí van los estados, con la paleta Okabe-Ito. */
+  --ok: #009e73;          /* verde azulado */
+  --aviso: #e69f00;       /* naranja o ámbar */
+  --error: #d55e00;       /* bermellón */
+  --gris: #8a948e;
+  --info: #56b4e9;        /* azul cielo */
+
+  /* Aquí van los palos, tanto de la baraja normal como de la de cuatro colores. */
+  --palo-rojo: #c0392b;
+  --palo-negro: #1d1d1d;
+  --palo-s: #1d1d1d;
+  --palo-h: #c0392b;
+  --palo-d: #c0392b;
+  --palo-c: #1d1d1d;
+
+  /* Aquí van la tipografía y el espaciado. */
+  --fuente: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --escala: 1;                     /* a11y.js lo cambia entre 1 y 2 */
+  --t-base: calc(16px * var(--escala));
+  --t-peq: calc(13px * var(--escala));
+  --t-grande: calc(22px * var(--escala));
+  --esp: 12px;
+  --radio: 14px;
+  --sombra: 0 8px 28px rgba(0, 0, 0, 0.55);
+
+  /* Aquí van las duraciones de las animaciones, de 200 a 400 ms, que pasan a 0 con "movimiento reducido". */
+  --anim-corta: 200ms;
+  --anim-media: 320ms;
+  --anim-larga: 400ms;
+}
+
+/* Aquí va la variante de cuatro colores, en la que cada palo tiene su color y su símbolo, para quien distingue mal los colores. */
+:root[data-cuatro-colores="1"] {
+  --palo-s: #1d1d1d;
+  --palo-h: #c0392b;
+  --palo-d: #0072b2;
+  --palo-c: #1b7a3d;
+}
+
+/* Aquí va el alto contraste, con fondo negro, texto blanco y bordes marcados. */
+:root[data-alto-contraste="1"] {
+  --fondo: #000;
+  --panel: #000;
+  --borde: #fff;
+  --texto: #fff;
+  --texto-suave: #fff;
+  --fieltro: #003b1f;
+  --fieltro-oscuro: #001a0d;
+}
+
+/* Aquí va el movimiento reducido, sin animaciones, que también se activa solo si el sistema lo pide. */
+:root[data-movimiento-reducido="1"] {
+  --anim-corta: 0ms;
+  --anim-media: 0ms;
+  --anim-larga: 0ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --anim-corta: 0ms; --anim-media: 0ms; --anim-larga: 0ms; }
+}
+
+/* Aquí va el modo proyector, que se activa con la tecla P y hace todo más grande para la defensa. */
+:root[data-proyector="1"] { --escala: 1.35; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--fondo);
+  color: var(--texto);
+  font: var(--t-base) / 1.45 var(--fuente);
+  overflow: hidden;
+}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.saltar { position: absolute; left: -9999px; }
+.saltar:focus { left: 8px; top: 8px; background: #fff; color: #000; padding: 6px 10px; z-index: 99; }
+button, select, input { font: inherit; color: inherit; }
+button {
+  background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: 8px 14px; cursor: pointer;
+}
+button:hover { border-color: var(--acento); }
+button.primario { background: var(--acento); color: #1b1405; border-color: var(--acento); font-weight: 600; }
+button.icono { padding: 4px 10px; }
+:focus-visible { outline: 3px solid var(--info); outline-offset: 2px; }
+[hidden] { display: none !important; }

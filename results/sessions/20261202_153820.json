@@ -1,0 +1,91 @@
+{
+  "manos": 1,
+  "perfil": "cpu",
+  "origen": "directo  · E8 ronda 1",
+  "jugadores": [
+    "P1",
+    "Inv (intermedio)"
+  ],
+  "auditoria": {
+    "n": 6,
+    "aciertos": 3,
+    "precision": 0.5,
+    "brier": 0.28,
+    "calibracion": []
+  },
+  "marcador": {
+    "n": 1,
+    "humano_aciertos": 1,
+    "sistema_aciertos": 0,
+    "solo_humano": 1,
+    "solo_sistema": 0,
+    "mcnemar_p": null
+  },
+  "latencias": {
+    "cara": {
+      "n": 300,
+      "p50": 19.87,
+      "p95": 36.98,
+      "max": 95.02
+    },
+    "manos": {
+      "n": 300,
+      "p50": 26.28,
+      "p95": 75.39,
+      "max": 144.49
+    },
+    "senales_faciales": {
+      "n": 300,
+      "p50": 0.07,
+      "p95": 0.2,
+      "max": 0.34
+    },
+    "rppg": {
+      "n": 300,
+      "p50": 0.61,
+      "p95": 3.46,
+      "max": 5.28
+    },
+    "vision_total": {
+      "n": 300,
+      "p50": 33.15,
+      "p95": 99.33,
+      "max": 248.78
+    },
+    "vad": {
+      "n": 300,
+      "p50": 0.01,
+      "p95": 3.57,
+      "max": 11.01
+    },
+    "asr_vosk": {
+      "n": 300,
+      "p50": 82.96,
+      "p95": 236.91,
+      "max": 707.95
+    },
+    "fusion_fsm": {
+      "n": 300,
+      "p50": 0.27,
+      "p95": 0.58,
+      "max": 1.65
+    },
+    "websocket": {
+      "n": 300,
+      "p50": 5.91,
+      "p95": 29.43,
+      "max": 70.63
+    },
+    "tts_primer_sonido": {
+      "n": 300,
+      "p50": 145.85,
+      "p95": 269.3,
+      "max": 654.39
+    }
+  },
+  "confirmaciones": 2,
+  "deshacer": 0,
+  "problemas_privacidad": [],
+  "jugadores_perfil": [],
+  "perfiles_guardados": [],
+}

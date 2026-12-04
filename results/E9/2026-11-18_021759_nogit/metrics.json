@@ -1,0 +1,65 @@
+{
+  "_notas": {
+    "calentamiento": "Modelo calentado antes de medir; la ejecución previa sin calentar se conserva en results/E9/."
+  },
+  "porcentaje_mostrado_es_del_llm": {
+    "valor": 61.666666666666664,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 60
+  },
+  "porcentaje_del_llm_que_menciona_una_carta": {
+    "valor": 45.945945945945944,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 37
+  },
+  "resumenes_totales": {
+    "valor": 60.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "porcentaje_con_dato_inventado_antes_de_verificar": {
+    "valor": 38.333333333333336,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 60
+  },
+  "porcentaje_rechazados": {
+    "valor": 38.333333333333336,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 60
+  },
+  "timeouts_o_sin_respuesta": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 60
+  },
+  "latencia_p50_s": {
+    "valor": 0.3803137999784667,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 60
+  },
+  "latencia_p95_s": {
+    "valor": 0.718632084983983,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 60
+  },
+  "datos_falsos_mostrados": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 60
+  },
+  "criterio_cero_datos_falsos_mostrados": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  }
+}

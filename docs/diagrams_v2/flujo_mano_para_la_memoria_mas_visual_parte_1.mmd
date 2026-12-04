@@ -1,0 +1,20 @@
+%% Flujo de una mano, versión para la memoria, parte 1 de 2: del reparto a la primera ronda de apuestas. Línea continua = camino normal; línea de puntos = rama de error o excepción (sección 4.6 de la arquitectura).
+%%{init: {"flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 12, "curve": "basis", "wrappingWidth": 300}}}%%
+flowchart TD
+    A(["Reparto: ante y<br/>1 carta boca abajo"]) --> B["Narrador:<br/>«podéis mirar las cartas»"]
+    B --> C{"Ventana de<br/>observación 5 s"}
+    C -. "jugador fuera de cámara" .-> C1["Ventana marcada<br/>«sin datos»"]
+    C -. "cartas ocultan la cara" .-> C2["Se usan frente y ojos,<br/>más incertidumbre"]
+    C --> D
+    C1 --> D
+    C2 --> D
+    D["Primera ronda de apuestas<br/>por turnos"] --> E{"¿Orden recibida?"}
+    E -. "no llega en 10 s" .-> E1["Recordatorio,<br/>nunca avanza solo"]
+    E -. "llega mal / ilegal" .-> E2["Se rechaza y explica<br/>qué se puede decir"]
+    E -. "llega tarde y el estado cambió" .-> E3["Se descarta"]
+    E1 --> D
+    E2 --> D
+    E3 --> D
+    E -- "válida" --> F{"¿Retirada?"}
+    F -- "sí" --> Z1(["Sigue en la parte 2:<br/>retirada"])
+    F -- "no, apuestas<br/>igualadas" --> G(["Sigue en la parte 2:<br/>pedir carta o plantarse"])

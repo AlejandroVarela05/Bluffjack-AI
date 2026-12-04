@@ -1,0 +1,41 @@
+=== E9 · 2026-11-18 02:11:09 · semilla 11 ===
+Modelo gemma3:1b · instrucción «ejemplo» · temperatura 0.0
+Calentando el modelo (la 1.ª ejecución sin calentar dejó 11 de 30 resúmenes en timeout por la carga en frío)...
+mano 1: llm · El jugador 1 gana con 13. El jugador 2 sumó 13.
+mano 2: llm · El jugador 1 gana con 17. El jugador 2 sumó 16.
+mano 3: llm · El jugador 3 gana con 20. El jugador 1 sumó 16 y el jugador 2 sumó 20.
+mano 4: llm · El jugador 2 gana con 19. El jugador 1 sumó 7 y el jugador 2 sumó 19.
+mano 5: llm · El jugador 2 gana con 17. El jugador 1 sumó 11 y el jugador 2 sumó 17.
+mano 6: llm · El jugador 6 gana con 20. El jugador 2 suma 20 y el jugador 1 suma 6.
+mano 7: llm · El jugador 7 gana con 17. El jugador 1 sumó 17 y el jugador 7 sumó 6.
+mano 8: llm · El jugador 8 gana con 16. El jugador 1 sumó 16 y el jugador 2 sumó 12.
+mano 9: llm · El jugador 9 gana con 1. El jugador 1 sumó 14 y el jugador 9 sumó 14.
+mano 10: llm · El jugador 1 gana con 20. El jugador 2 suma 18.
+mano 11: llm · El jugador 2 gana con 21. El jugador 1 sumó 13 y el jugador 2 sumó 21.
+mano 12: llm · El jugador 1 gana con 18. El jugador 2 sumó 15.
+mano 13: llm · El jugador 1 gana con 20. El jugador 2 se queda con 1.
+mano 14: llm · El jugador 2 gana con 17. El jugador 1 sumó 12 y el jugador 2 sumó 17.
+mano 15: llm · El jugador 1 gana con 15. El jugador 2 gana con 1.
+mano 16: llm · El jugador 1 gana con 18. El jugador 2 suma 9.
+mano 17: llm · El jugador 1 gana con 17. El jugador 2 sumó 14.
+mano 18: llm · El jugador 2 gana con 17. El jugador 1 sumó 10 y el jugador 2 sumó 17.
+mano 19: llm · El jugador 1 gana con 20. El jugador 2 gana con 20.
+mano 20: llm · El jugador 2 gana con 20. El jugador 1 sumó 15 y el jugador 2 sumó 14.
+mano 21: llm · El jugador 2 gana con 16. El jugador 1 sumó 16 y el jugador 2 sumó 7.
+mano 22: llm · El jugador 2 gana con 19. El jugador 1 sumó 10 y el jugador 2 sumó 19.
+mano 23: llm · El jugador 2 gana con 19. El jugador 1 sumó 19 y el jugador 2 sumó 17.
+mano 24: llm · El jugador 2 gana con 20. El jugador 1 sumó 20 y el jugador 2 sumó 14.
+mano 25: llm · El jugador 2 gana con 20. El jugador 1 sumó 20 y el jugador 2 sumó 14.
+mano 26: llm · El jugador 2 gana con 16. El jugador 1 sumó 10 y el jugador 2 sumó 16.
+mano 27: llm · El jugador 2 gana con 27. El jugador 1 sumó 16 y el jugador 2 sumó 18.
+mano 28: llm · El jugador 2 gana con 18. El jugador 1 sumó 18 y el jugador 2 sumó 18.
+mano 29: llm · El jugador 2 gana con 29. El jugador 1 sumó 12 y el jugador 2 sumó 18.
+mano 30: llm · El jugador 2 gana con 20. El jugador 1 sumó 12 y el jugador 2 sumó 20.
+[métrica] resumenes_totales = 30
+[métrica] porcentaje_con_dato_inventado_antes_de_verificar = 0 n=30
+[métrica] porcentaje_rechazados = 0 n=30
+[métrica] timeouts_o_sin_respuesta = 0 n=30
+[métrica] latencia_p50_s = 0.5633 n=30
+[métrica] latencia_p95_s = 0.6641 n=30
+[métrica] datos_falsos_mostrados = 0 n=30
+[métrica] criterio_cero_datos_falsos_mostrados = 1

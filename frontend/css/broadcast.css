@@ -1,0 +1,113 @@
+/*
+ * Aquí defino el estilo de retransmisión de póker, con el marcador superior con "EN DIRECTO", las barras de
+ * probabilidad, el rótulo inferior del narrador, la barra de atajos, los banners de modo degradado y las pantallas P0
+ * a P6. La barra superior muestra siempre el estado de las cuatro modalidades (Nielsen 1, visibilidad del estado), en
+ * verde, ámbar o gris con forma y texto, y el indicador "te escucho" se enciende en menos de 100 ms.
+ */
+#barra-estado { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; padding: 8px 18px; background: linear-gradient(#1b2620, #101813); border-bottom: 1px solid var(--borde); flex-wrap: wrap; }
+.punto-directo { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #e53935; margin-right: 4px; }
+.estados { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.estado { display: inline-flex; gap: 4px; align-items: center; font-size: var(--t-peq); }
+.estado .forma { font-style: normal; }
+.estado em { font-style: normal; color: var(--texto-suave); }
+.estado[data-estado="ok"] .forma { color: var(--ok); }
+.estado[data-estado="warning"] .forma { color: var(--aviso); }
+.estado[data-estado="error"] .forma { color: var(--error); }
+.estado[data-estado="gris"] .forma { color: var(--gris); }
+.te-escucho { opacity: 0.25; font-size: var(--t-peq); transition: opacity 60ms; }
+.te-escucho.on { opacity: 1; color: var(--ok); font-weight: 700; }
+
+#banners { position: relative; z-index: 3; display: flex; flex-direction: column; gap: 4px; padding: 0 18px; }
+.banner { margin-top: 6px; padding: 8px 14px; border-radius: 10px; background: var(--panel); border: 1px solid var(--aviso);
+  display: flex; gap: 8px; align-items: center; }
+.banner.error { border-color: var(--error); } .banner.info { border-color: var(--info); }
+.banner .forma { font-style: normal; }
+
+#rotulo-narrador { position: relative; z-index: 2; margin: 6px 18px 0; padding: 10px 16px; border: 2px solid var(--info);
+  border-radius: 10px; background: rgba(20, 50, 70, 0.75); font-size: var(--t-grande); }
+#rotulo-narrador b { letter-spacing: 0.12em; font-size: var(--t-peq); margin-right: 8px; color: var(--info); }
+#barra-atajos { position: relative; z-index: 2; margin: 6px 18px 8px; padding: 6px 16px; border: 1px solid var(--borde);
+  border-radius: 10px; background: var(--panel); font-size: var(--t-peq); display: flex; justify-content: space-between; gap: 12px; }
+#transcripcion { position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%); z-index: 4;
+  background: rgba(0, 0, 0, 0.7); padding: 4px 14px; border-radius: 999px; font-size: var(--t-peq); opacity: 0; transition: opacity var(--anim-corta); }
+#transcripcion.on { opacity: 1; }
+
+/* Aquí van las pantallas. */
+.pantalla { position: fixed; inset: 0; z-index: 10; overflow: auto; padding: 28px;
+  background: radial-gradient(ellipse at 50% 20%, #17402f, #07140e 70%); }
+.pantalla.superposicion { background: rgba(0, 0, 0, 0.78); display: grid; place-items: center; z-index: 20; }
+.tarjeta { background: var(--panel); border: 1px solid var(--borde); border-radius: var(--radio); padding: 20px 24px;
+  max-width: 980px; width: 100%; margin: 0 auto; box-shadow: var(--sombra); }
+.pantalla h1 { margin-top: 0; font-size: calc(var(--t-grande) * 1.5); letter-spacing: 0.04em; }
+.logo { font-size: 2.2rem; font-weight: 800; letter-spacing: 0.06em; color: var(--acento); text-align: center; }
+.dos-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 760px) { .dos-col { grid-template-columns: 1fr; } }
+.campo { display: flex; flex-direction: column; gap: 4px; margin: 8px 0; }
+.campo input[type="text"], .campo select { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--borde); background: #0c1511; }
+.aviso-legal { font-size: var(--t-peq); color: var(--texto-suave); border-left: 3px solid var(--aviso); padding: 6px 12px; margin: 12px 0; }
+.semaforos { display: flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+.semaforo { display: inline-flex; gap: 4px; align-items: center; font-size: var(--t-peq); border: 1px solid var(--borde); border-radius: 999px; padding: 2px 10px; }
+.progreso { height: 10px; background: rgba(255, 255, 255, 0.14); border-radius: 999px; overflow: hidden; margin: 10px 0; }
+.progreso > div { height: 100%; background: var(--ok); transition: width 250ms linear; }
+.candidatas { display: flex; gap: 22px; justify-content: center; margin: 16px 0; flex-wrap: wrap; }
+.candidata { text-align: center; }
+.candidata kbd, kbd { border: 1px solid var(--borde); border-radius: 6px; padding: 1px 8px; background: #0c1511; }
+.veredicto { display: grid; gap: 8px; margin: 10px 0; }
+.veredicto .fila { border: 1px solid var(--borde); border-radius: 10px; padding: 8px 12px; }
+.veredicto .acierto { color: var(--ok); } .veredicto .fallo { color: var(--error); }
+table.simple { border-collapse: collapse; width: 100%; }
+table.simple th, table.simple td { border-bottom: 1px solid var(--borde); padding: 4px 8px; text-align: left; }
+#panel-f2 { position: fixed; right: 12px; top: 56px; z-index: 40; background: rgba(0, 0, 0, 0.88); border: 1px solid var(--borde);
+  border-radius: 10px; padding: 10px 14px; font-size: var(--t-peq); max-height: 70vh; overflow: auto; }
+dialog#panel-a11y { background: var(--panel); color: var(--texto); border: 1px solid var(--borde); border-radius: var(--radio); padding: 18px 22px; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+.radar { width: 280px; height: 280px; display: block; margin: 0 auto; }
+
+/* La línea "AHORA" de la barra inferior es lo primero que se lee, porque dice en qué fase estamos y qué toca decir. */
+#texto-atajos { font-size: 1.08rem; font-weight: 600; line-height: 1.35; }
+
+
+/* La calibración (P1) va toda en grande para que cualquiera sepa qué hacer sin leer letra pequeña. */
+.cal-guia { text-align: center; margin: 4px auto 10px; max-width: 70rem; }
+.cal-paso { font-size: calc(24px * var(--escala)); letter-spacing: 0.08em; text-transform: uppercase; color: var(--texto-suave); }
+.cal-titulo { font-size: calc(46px * var(--escala)); font-weight: 800; line-height: 1.1; margin: 4px 0 6px; }
+.cal-detalle { font-size: calc(28px * var(--escala)); line-height: 1.3; }
+.cal-frase { font-size: calc(40px * var(--escala)); font-style: italic; font-weight: 700; margin: 12px auto; padding: 10px 18px;
+  border: 3px solid var(--ok); border-radius: 14px; background: rgba(255, 255, 255, 0.07); }
+.cal-reloj { font-size: calc(56px * var(--escala)); font-weight: 800; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.progreso.grande { height: 18px; }
+.cal-estado { font-size: calc(28px * var(--escala)); font-weight: 800; min-height: 1.3em; margin-top: 6px; text-align: center; }
+.tarjeta.cal-activa { border: 4px solid var(--ok); box-shadow: 0 0 24px rgba(80, 220, 140, 0.45); }
+.tarjeta.cal-espera { opacity: 0.55; }
+.cal-botones { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 12px; }
+.cal-botones button { font-size: calc(18px * var(--escala)); }
+
+
+/* La comprobación de gestos es una lista grande con ✓ por jugador. */
+.gestos-cuerpo { display: grid; grid-template-columns: 220px 1fr 220px; gap: 16px; align-items: start; max-width: 80rem; margin: 0 auto; }
+@media (max-width: 900px) { .gestos-cuerpo { grid-template-columns: 1fr; } }
+.gestos-jugador { text-align: center; }
+.gestos-cuenta { font-size: calc(30px * var(--escala)); font-weight: 800; margin-top: 8px; }
+.gestos-tabla { width: 100%; border-collapse: collapse; }
+.gestos-tabla th { font-size: calc(22px * var(--escala)); text-align: center; padding: 6px; color: var(--texto-suave); }
+.gestos-tabla td { padding: 10px 8px; border-top: 1px solid var(--borde); }
+.gesto-texto { font-size: calc(30px * var(--escala)); font-weight: 700; line-height: 1.2; }
+.gesto-celda { text-align: center; width: 9rem; }
+.gesto-ok { font-size: calc(56px * var(--escala)); font-weight: 900; color: var(--ok); }
+.gesto-no { font-size: calc(56px * var(--escala)); color: var(--gris); }
+.gestos-nota { text-align: center; font-size: calc(22px * var(--escala)); max-width: 60rem; margin: 10px auto; }
+
+/* La comprobación de gestos tiene que caber en un portátil, de unos 768 px de alto, sin hacer scroll, así que los tamaños son algo menores que en la calibración. */
+#p1b { padding: 14px 24px; }
+#p1b h1 { margin: 0 0 4px; font-size: calc(22px * var(--escala)); }
+#p1b .cal-titulo { font-size: calc(36px * var(--escala)); margin: 0; }
+#p1b .cal-detalle { font-size: calc(22px * var(--escala)); }
+#p1b .gestos-tabla td { padding: 5px 8px; }
+#p1b .gesto-texto { font-size: calc(26px * var(--escala)); }
+#p1b .gesto-ok, #p1b .gesto-no { font-size: calc(42px * var(--escala)); line-height: 1; }
+#p1b .gestos-nota { font-size: calc(18px * var(--escala)); margin: 6px auto 0; }
+#p1b .cal-botones { margin-top: 6px; padding: 8px; }
+#p1b .gestos-jugador { padding: 10px; }
+#p1b .gestos-jugador .video-redondo { width: 130px !important; height: 130px !important; }
+#p1b .gestos-cuerpo { grid-template-columns: 170px 1fr 170px; }

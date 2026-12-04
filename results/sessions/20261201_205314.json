@@ -1,0 +1,115 @@
+{
+  "manos": 1,
+  "perfil": "cpu",
+  "origen": "directo",
+  "jugadores": [
+    "Prueba1 (novato)",
+    "Prueba2 (intermedio)"
+  ],
+  "auditoria": {
+    "n": 5,
+    "aciertos": 5,
+    "precision": 1.0,
+    "brier": 0.1560091988614724,
+    "calibracion": [
+      {
+        "p_media": 0.347125160149675,
+        "frecuencia": 0.0,
+        "n": 3
+      },
+      {
+        "p_media": 0.5076468721758522,
+        "frecuencia": 0.5,
+        "n": 2
+      }
+    ]
+  },
+  "marcador": {
+    "n": 1,
+    "humano_aciertos": 1,
+    "sistema_aciertos": 1,
+    "solo_humano": 0,
+    "solo_sistema": 0,
+    "mcnemar_p": null
+  },
+  "latencias": {
+    "cara": {
+      "n": 1067,
+      "p50": 16.351400001440197,
+      "p95": 27.67069999827071,
+      "max": 38.65470003802329
+    },
+    "manos": {
+      "n": 534,
+      "p50": 25.205249985447153,
+      "p95": 44.031600040034384,
+      "max": 69.41019999794662
+    },
+    "vision_total": {
+      "n": 1067,
+      "p50": 30.528100032825023,
+      "p95": 62.370180001016685,
+      "max": 97.57279994664714
+    },
+    "vad": {
+      "n": 1177,
+      "p50": 0.011400028597563505,
+      "p95": 3.3590800012461863,
+      "max": 115.60989997815341
+    },
+    "tts_primer_sonido": {
+      "n": 11,
+      "p50": 156.00000001722947,
+      "p95": 296.49999999674037,
+      "max": 311.9999999762513
+    }
+  },
+  "confirmaciones": 0,
+  "deshacer": 0,
+  "problemas_privacidad": [],
+  "jugadores_perfil": [
+    {
+      "seat": 1,
+      "nombre": "Prueba1",
+      "nivel_declarado": "novato",
+      "nivel_observado": null,
+      "manos": 1,
+      "radar": {
+        "agresividad": 66.7,
+        "farol": 52.6,
+        "expresividad": 0.0,
+        "control": 50.0,
+        "rapidez": 100.0
+      },
+      "aciertos": 3,
+      "n": 3,
+      "ic": [
+        0.3976353643835254,
+        0.9936905367902902
+      ],
+      "recordado": false
+    },
+    {
+      "seat": 2,
+      "nombre": "Prueba2",
+      "nivel_declarado": "intermedio",
+      "nivel_observado": null,
+      "manos": 1,
+      "radar": {
+        "agresividad": 0.0,
+        "farol": 0.0,
+        "expresividad": 0.0,
+        "control": 50.0,
+        "rapidez": 100.0
+      },
+      "aciertos": 2,
+      "n": 2,
+      "ic": [
+        0.29240177382128674,
+        0.9915962413403874
+      ],
+      "recordado": false
+    }
+  ],
+  "perfiles_guardados": []
+}

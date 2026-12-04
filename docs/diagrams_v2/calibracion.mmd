@@ -1,0 +1,28 @@
+%% Aquí dibujo la calibración de los dos asientos a la vez (P1), con sus cuatro tramos y sus salidas, mirando la clase Calibracion y TRAMOS de app.py, los ajustes de config/settings.yaml y la tabla de game_fsm.py. Los segundos entre paréntesis son los de la duración de 50 s.
+%%{init: {"flowchart": {"wrappingWidth": 520, "nodeSpacing": 30, "rankSpacing": 36, "curve": "basis", "padding": 10}}}%%
+flowchart TD
+    A([Fase ENTRADA: los dos asientos pulsan «listo»]) --> B["Fase CALIBRACION: la máquina de estados publica «calibracion»<br/>y la app arranca el reloj, con esta duración:<br/>50 s si algún jugador es nuevo (seconds_new)<br/>30 s si los dos ya eran conocidos (seconds_known)<br/>6 s en modo repetición: no hay nada que medir"]
+    B --> E["Cada 0,25 s: progreso = tiempo / duración<br/>y evento CALIBRATION con el tramo y los segundos que faltan (anillo de la pantalla)"]
+
+    E --> T1["① colocación · 0-14 % (≈ 7 s)<br/>«Colócate en la silueta: cara, cuello y manos a la vista»"]
+    T1 --> T2["② reposo · 14-34 % (≈ 10 s)<br/>«Quieto, mirando la mesa»"]
+    T2 --> T3["③ frase · 34-66 % (≈ 16 s)<br/>«Lee la frase en voz alta»<br/>asiento 1 la primera mitad (≈ 8 s), asiento 2 la segunda (≈ 8 s)"]
+    T3 --> T4["④ empuje · 66-100 % (≈ 17 s)<br/>«Empuja fichas al bote 3 veces»"]
+
+    E -.-> ACUM["Durante toda la ventana, por asiento con biometría:<br/>Visión guarda en la línea base los gestos de tensión de la cara,<br/>las asimetrías, la mirada (horizontal y vertical) y la inclinación de la cabeza,<br/>el pulso (una estimación por segundo) y las referencias de empuje"]
+    T3 -.-> AUD["Audio: guarda por asiento solo lo que cae dentro del tramo ③"]
+
+    T4 --> G["Progreso al 100 % → terminar, por asiento con biometría:<br/>Visión cierra la línea base (mediana y MAD, con ≥ 5 muestras)<br/>y fija la inquietud basal de las manos"]
+    ACUM -.-> G
+    G --> H["Si hay embedding de voz (el perfil cpu lo quita):<br/>inscribe la voz de cada asiento con su frase"]
+    AUD -.-> H
+    H --> I[Orden «calibrado» a la máquina de estados]
+    I --> J{gesture_check activo<br/>y no todos sin biometría?}
+    J -- sí --> K[Fase GESTOS: pantalla opcional que comprueba que se ven tus gestos]
+    K -- «listo»: comprobados o saltados --> L
+    J -- no --> L([Fase REPARTO: empieza la primera mano])
+
+    B -.-> X["Órdenes que acepta la fase CALIBRACION además del fin automático:<br/>«reintentar» → publica «calibracion» otra vez y el reloj arranca de nuevo<br/>«sin_biometria» (un asiento) → se marca y va directo a REPARTO, sin gestos<br/>«listo» (atajo de teclado) → igual que «calibrado»"]
+
+    classDef lateral fill:#f4f4f4,stroke:#777,color:#444,stroke-dasharray: 6 4
+    class ACUM,AUD,X lateral

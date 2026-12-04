@@ -1,0 +1,62 @@
+{
+  "tareas_completadas_sin_ayuda_pct": {
+    "valor": 76.66666666666667,
+    "ic_bajo": 60.0,
+    "ic_alto": 90.0,
+    "n": 30
+  },
+  "criterio_exito_ge_80pct": {
+    "valor": 0.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "SUS_media": {
+    "valor": 71.0,
+    "ic_bajo": 69.0,
+    "ic_alto": 73.0,
+    "n": 5
+  },
+  "criterio_SUS_ge_68": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "seq_t1_media": {
+    "valor": 5.4,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 5
+  },
+  "seq_t2_media": {
+    "valor": 4.6,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 5
+  },
+  "seq_t3_media": {
+    "valor": 5.8,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 5
+  },
+  "seq_t4_media": {
+    "valor": 5.6,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 5
+  },
+  "seq_t5_media": {
+    "valor": 3.2,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 5
+  },
+  "seq_t6_media": {
+    "valor": 6.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 5
+  }
+}

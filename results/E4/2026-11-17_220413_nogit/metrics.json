@@ -1,0 +1,65 @@
+{
+  "mfcc_svm_macroF1": {
+    "valor": 0.6897923110914715,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 208
+  },
+  "mfcc_svm_AUC": {
+    "valor": 0.9111328125,
+    "ic_bajo": 0.8734570512789359,
+    "ic_alto": 0.9481278648853494,
+    "n": 208
+  },
+  "mfcc_svm_ECE": {
+    "valor": 0.15506727445432633,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 208
+  },
+  "egemaps_logistica_macroF1": {
+    "valor": 0.8359078763201425,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 208
+  },
+  "egemaps_logistica_AUC": {
+    "valor": 0.93935546875,
+    "ic_bajo": 0.9055497408293461,
+    "ic_alto": 0.9678833360679867,
+    "n": 208
+  },
+  "egemaps_logistica_ECE": {
+    "valor": 0.12930780133375755,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 208
+  },
+  "egemaps_boosting_macroF1": {
+    "valor": 0.8433368828402981,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 208
+  },
+  "egemaps_boosting_AUC": {
+    "valor": 0.9517578125,
+    "ic_bajo": 0.9221049210573502,
+    "ic_alto": 0.9726390131160112,
+    "n": 208
+  },
+  "egemaps_boosting_ECE": {
+    "valor": 0.08127207749436355,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": 208
+  },
+  "criterio_ECE_lt_0_1_y_AUC_gt_0_5": {
+    "valor": 1.0,
+    "ic_bajo": null,
+    "ic_alto": null,
+    "n": null
+  },
+  "_notas": {
+    "dominio": "RAVDESS son actores ingleses actuando: el acierto NO se traslada directamente a jugadores españoles hablando (E4b lo mediría)."
+  }
+}

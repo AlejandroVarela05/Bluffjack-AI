@@ -1,0 +1,22 @@
+=== E6 · 2026-12-02 22:13:49 · semilla 7 ===
+90 eventos etiquetados, 2 jugadores, 48% engañosos
+[métrica] AUC_solo_juego (referencia tonta) = 0.6611 (IC 0.544–0.7738) n=90
+[métrica] Brier_solo_juego (referencia tonta) = 0.2214 n=90
+[métrica] AUC_juego + cara = 0.7066 (IC 0.5928–0.8085) n=90
+[métrica] Brier_juego + cara = 0.2195 n=90
+[métrica] AUC_juego + manos_empuje = 0.6155 (IC 0.4952–0.7312) n=90
+[métrica] Brier_juego + manos_empuje = 0.2388 n=90
+[métrica] AUC_juego + cuello = 0.7343 (IC 0.6244–0.8326) n=90
+[métrica] Brier_juego + cuello = 0.2158 n=90
+[métrica] AUC_juego + voz_habla = 0.6749 (IC 0.5556–0.7899) n=90
+[métrica] Brier_juego + voz_habla = 0.2271 n=90
+[métrica] AUC_juego + embedding = 0.6611 (IC 0.544–0.7738) n=90
+[métrica] Brier_juego + embedding = 0.2214 n=90
+[métrica] AUC_todos sin embedding = 0.6289 (IC 0.5115–0.7397) n=90
+[métrica] Brier_todos sin embedding = 0.2367 n=90
+[métrica] AUC_todos con embedding = 0.6289 (IC 0.5115–0.7397) n=90
+[métrica] Brier_todos con embedding = 0.2367 n=90
+[métrica] AUC_azar = 0.5
+[métrica] p_permutacion_modelo_completo = 0.01598 n=1000
+[métrica] aporte_biometrico_AUC_menos_referencia_tonta = -0.03216
+Las señales biométricas NO aportan de forma apreciable sobre el contexto de juego: se informa tal cual.

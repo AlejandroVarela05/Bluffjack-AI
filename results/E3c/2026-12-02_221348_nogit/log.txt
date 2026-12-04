@@ -1,0 +1,5 @@
+=== E3c · 2026-12-02 22:13:48 · semilla 42 ===
+[métrica] acierto_labios_solo (órdenes con ambas fuentes) = 0.8605 (IC 0.8081–0.9128) n=172
+[métrica] acierto_voz_solo (órdenes con ambas fuentes) = 0.8895 (IC 0.8372–0.936) n=172
+[métrica] acierto_fusion (órdenes con ambas fuentes) = 0.9593 (IC 0.9244–0.9826) n=172
+[métrica] criterio_fusion_ge_cada_fuente = 1

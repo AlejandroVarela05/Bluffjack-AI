@@ -1,0 +1,22 @@
+%% Flujo de una mano, versión para la memoria, parte 2 de 2: pedir carta, segunda ronda, showdown, auditoría y revisión. Línea continua = camino normal; línea de puntos = rama de error o excepción (sección 4.6 de la arquitectura).
+%%{init: {"flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 12, "curve": "basis", "wrappingWidth": 300}}}%%
+flowchart TD
+    P1(["Viene de la parte 1:<br/>apuestas igualadas"]) --> G["Pedir carta o plantarse"]
+    P2(["Viene de la parte 1:<br/>retirada"]) --> Z1
+    G -- "pide" --> H["Ventana de robo 5 s"]
+    H --> I{"Carta dicha"}
+    I -. "no llega en 8 s" .-> I1["Narrador recuerda<br/>+ selector de carta"]
+    I -. "confianza baja o duplicada" .-> I2["Confirmación n-best 1/2/3"]
+    I1 --> I
+    I2 --> I
+    I -- "ok" --> G
+    G -- "se planta (ambos)" --> D2["Segunda ronda de apuestas:<br/>misma mecánica,<br/>abre quien no abrió antes"]
+    D2 --> F2{"¿Retirada?"}
+    F2 -- "sí" --> Z1["Bote al otro;<br/>pide enseñar su carta"]
+    F2 -- "no, apuestas<br/>igualadas" --> S["Showdown: cada uno dice<br/>su carta oculta"]
+    S --> U["Auditoría: etiquetas 7.5,<br/>actualiza modelo y perfil"]
+    Z1 --> U
+    U --> V["Revisión: lo que dejaste ver<br/>+ IA vs rival"]
+    V --> W{"¿Otra mano?"}
+    W -- "sí" --> A(["Vuelve al reparto<br/>(parte 1)"])
+    W -- "no" --> R(["Resumen y borrado<br/>de datos"])

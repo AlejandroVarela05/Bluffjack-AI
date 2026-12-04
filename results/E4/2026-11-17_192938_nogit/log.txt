@@ -1,0 +1,2 @@
+=== E4 · 2026-11-17 19:29:38 · semilla 42 ===
+[saltado] RAVDESS no encontrado en C:\Users\Alejandro Varela\Documents\Proyecto_Final_Lunes\bluffjack-ai\data\datasets\RAVDESS (hacen falta los 1440 audios de voz). Descarga Audio_Speech_Actors_01-24.zip de Zenodo.

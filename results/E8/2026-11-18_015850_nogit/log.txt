@@ -1,0 +1,2 @@
+=== E8 · 2026-11-18 01:58:50 · semilla 42 ===
+[saltado] Los CSV del estudio están vacíos: todavía no hay sesiones con personas ajenas al grupo.

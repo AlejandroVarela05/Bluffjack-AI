@@ -1,0 +1,29 @@
+%% Secuencia 1, versión para la memoria: digo "enseño reina de picas" con confianza baja y el sistema pide una confirmación n-best. Los pasos van numerados y los participantes agrupados por capa.
+%%{init: {"sequence": {"wrap": true, "width": 200, "actorMargin": 45, "messageMargin": 42, "boxMargin": 10, "mirrorActors": true}}}%%
+sequenceDiagram
+    autonumber
+    actor J as Jugador 1
+    box transparent Reconocimiento
+        participant Mic as Audio<br/>(VAD + Vosk)
+        participant Fus as Fusión<br/>de órdenes
+    end
+    box transparent Lógica del juego
+        participant FSM as Máquina<br/>de estados
+    end
+    box transparent Salida
+        participant UI as Web<br/>(navegador)
+        participant Nar as Narrador<br/>(fisión + TTS)
+    end
+    J->>Mic: «enseño reina de picas»
+    Mic-->>UI: voice.start (< 100 ms)<br/>→ «te escucho»
+    Mic->>Fus: asr.command<br/>(texto, confianza 0,52,<br/>n-best: Q♠ 0,52 · K♠ 0,41 · J♠ 0,07)
+    Fus->>Fus: labios + voz →<br/>atribuye asiento 1
+    Fus->>Fus: confianza < 0,92 →<br/>carta dudosa (coste alto)
+    Fus->>FSM: pedir_confirmacion([Q♠, K♠, J♠])
+    FSM-->>UI: state = CONFIRMAR<br/>+ confirm_request
+    FSM-->>Nar: evento «confirmacion»
+    Nar-->>J: «¿Has dicho reina de picas<br/>o rey de picas?» (+ subtítulo)
+    J->>Fus: «uno» (o tecla 1 / clic)
+    Fus->>FSM: confirmar(1) →<br/>carta Q♠ con confianza 1
+    FSM->>FSM: valida que Q♠ no está en la mesa,<br/>aplica, turno al rival
+    FSM-->>UI: state = PEDIR<br/>(Q♠ visible, P(pasarse) recalculada)

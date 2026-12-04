@@ -1,0 +1,39 @@
+=== E9 · 2026-11-18 01:48:49 · semilla 11 ===
+mano 1: plantilla · Mano 1: gana el jugador 1 con 13. El jugador 1 sumó 13 y el jugador 2 sumó 13.
+mano 2: plantilla · Mano 2: gana el jugador 1 con 17. El jugador 1 sumó 17 y el jugador 2 sumó 16.
+mano 3: plantilla · Mano 3: gana el jugador 2 con 20. El jugador 1 sumó 16 y el jugador 2 sumó 20.
+mano 4: plantilla · Mano 4: gana el jugador 2 con 19. El jugador 1 sumó 7 y el jugador 2 sumó 19.
+mano 5: plantilla · Mano 5: gana el jugador 2 con 17. El jugador 1 sumó 11 y el jugador 2 sumó 17.
+mano 6: plantilla · Mano 6: gana el jugador 2 con 20. El jugador 1 sumó 6 y el jugador 2 sumó 20.
+mano 7: plantilla · Mano 7: gana el jugador 1 con 17. El jugador 1 sumó 17 y el jugador 2 sumó 6.
+mano 8: plantilla · Mano 8: gana el jugador 1 con 16. El jugador 1 sumó 16 y el jugador 2 sumó 12.
+mano 9: plantilla · Mano 9: gana el jugador 1 con 14. El jugador 1 sumó 14 y el jugador 2 sumó 8.
+mano 10: plantilla · Mano 10: gana el jugador 1 con 20. El jugador 1 sumó 20 y el jugador 2 sumó 18.
+mano 11: plantilla · Mano 11: gana el jugador 2 con 21. El jugador 1 sumó 13 y el jugador 2 sumó 21.
+mano 12: llm · La mano incluye el ocho de tréboles y el diez de corazones, sumando 18, que es igual al va
+mano 13: llm · La mano incluye la sota de diamantes y la reina de diamantes del ganador, sumando 20 punto
+mano 14: llm · La mano muestra un doble de corazones y dos reyes de diamantes contra un doble de corazone
+mano 15: llm · El crupier ha repartido las cartas: As de tréboles y Dos de tréboles para el jugador 1, y 
+mano 16: plantilla · Mano 16: gana el jugador 1 con 18. El jugador 1 sumó 18 y el jugador 2 sumó 9.
+mano 17: llm · La mano incluye el as de picas y el tres de picas contra el as de picas y el cinco de diam
+mano 18: llm · La mano muestra un 18 contra un 2 con una suma de 17 para el ganador. Cartas: cuatro de co
+mano 19: llm · La mano muestra un siete de tréboles y una reina de picas contra un cinco de corazones y u
+mano 20: plantilla · Mano 20: gana el jugador 1 con 15. El jugador 1 sumó 15 y el jugador 2 sumó 14.
+mano 21: llm · La mano terminó con un 21 para el jugador 1, quien tenía 16 en su mano y ganó con ocho de 
+mano 22: plantilla · Mano 22: gana el jugador 2 con 19. El jugador 1 sumó 10 y el jugador 2 sumó 19.
+mano 23: llm · La mano incluye el As de Picas y el Rey de Picas, sumando 19 puntos, igualando al ganador.
+mano 24: plantilla · Mano 24: gana el jugador 1 con 20. El jugador 1 sumó 20 y el jugador 2 sumó 14.
+mano 25: llm · La mano incluye la sota de corazones y el cuatro de diamantes para el jugador ganador con 
+mano 26: plantilla · Mano 26: gana el jugador 2 con 16. El jugador 1 sumó 10 y el jugador 2 sumó 16.
+mano 27: plantilla · Mano 27: gana el jugador 2 con 18. El jugador 1 sumó 16 y el jugador 2 sumó 18.
+mano 28: llm · La mano incluye la sota de diamantes y dos nueves, sumando 18 puntos. El jugador que apost
+mano 29: llm · La mano incluye cuatro de tréboles y nueve de corazones del jugador 2, sumando 18, que es 
+mano 30: llm · La mano incluye el as de diamantes y el as de picas para el ganador, mientras que el jugad
+[métrica] resumenes_totales = 30
+[métrica] porcentaje_con_dato_inventado_antes_de_verificar = 20 n=30
+[métrica] porcentaje_rechazados = 20 n=30
+[métrica] timeouts_o_sin_respuesta = 11 n=30
+[métrica] latencia_p50_s = 0.8049 n=19
+[métrica] latencia_p95_s = 0.969 n=19
+[métrica] datos_falsos_mostrados = 0 n=30
+[métrica] criterio_cero_datos_falsos_mostrados = 1

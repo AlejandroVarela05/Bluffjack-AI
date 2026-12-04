@@ -1,0 +1,12 @@
+=== E8 · 2026-12-03 00:49:16 · semilla 42 ===
+5 participantes · 30 observaciones
+[métrica] tareas_completadas_sin_ayuda_pct = 76.67 (IC 60–90) n=30
+[métrica] criterio_exito_ge_80pct = 0
+[métrica] SUS_media = 71 (IC 69–73) n=5
+[métrica] criterio_SUS_ge_68 = 1
+[métrica] seq_t1_media = 5.4 n=5
+[métrica] seq_t2_media = 4.6 n=5
+[métrica] seq_t3_media = 5.8 n=5
+[métrica] seq_t4_media = 5.6 n=5
+[métrica] seq_t5_media = 3.2 n=5
+[métrica] seq_t6_media = 6 n=5

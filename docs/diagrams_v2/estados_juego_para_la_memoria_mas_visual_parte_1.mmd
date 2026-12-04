@@ -1,0 +1,26 @@
+%% Máquina de estados del juego, versión para la memoria, parte 1 de 2: de INICIO a la primera ronda de apuestas y al turno de pedir carta. Mismas transiciones que estados_juego; las cinco acciones de apuesta se definen una sola vez en la leyenda. Los recuadros «viene de / sigue en la parte 2» enlazan con la otra mitad.
+%%{init: {"flowchart": {"nodeSpacing": 50, "rankSpacing": 60, "padding": 12, "curve": "basis", "wrappingWidth": 320}}}%%
+flowchart TB
+    S((" ")) --> INICIO(["<b>INICIO</b>"])
+    INICIO -- "listo" --> ENTRADA(["<b>ENTRADA</b>"])
+    ENTRADA -- "asiento_listo" --> ENTRADA
+    ENTRADA -- "asiento_listo" --> CALIBRACION(["<b>CALIBRACION</b>"])
+    CALIBRACION -- "reintentar" --> CALIBRACION
+    CALIBRACION -- "calibrado · listo · sin_biometria" --> REPARTO(["<b>REPARTO</b>"])
+    REV(["Viene de la parte 2:<br/><b>REVISION</b>"]) -- "listo" --> REPARTO
+    REPARTO -- "listo" --> VENTANA(["<b>VENTANA</b>"])
+    VENTANA -- "fin_ventana" --> APUESTAS(["<b>APUESTAS</b>"])
+    APUESTAS -- "acción de apuesta" --> APUESTAS
+    APUESTAS -- "acción de apuesta" --> PEDIR(["<b>PEDIR</b>"])
+    APUESTAS -- "acción de apuesta" --> SIG1(["Sigue en la parte 2:<br/><b>FIN_SIN_SHOWDOWN</b>"])
+    PEDIR -- "plantarse" --> PEDIR
+    PEDIR -- "plantarse" --> SIG2(["Sigue en la parte 2:<br/><b>APUESTAS_2</b>"])
+    PEDIR -- "pedir" --> VENTANA_ROBO(["<b>VENTANA_ROBO</b>"])
+    VENTANA_ROBO -- "fin_ventana" --> ENSENAR(["<b>ENSENAR</b>"])
+    ENSENAR -- "carta" --> PEDIR
+    CONF(["Viene de la parte 2:<br/><b>CONFIRMAR</b>"]) -- "confirmar · cancelar" --> ENSENAR
+    CONF -- "confirmar" --> PEDIR
+    LEY["<b>Acción de apuesta</b> =<br/>apostar · subir · pasar ·<br/>igualar · retirarse"]
+    APUESTAS ~~~ LEY
+    classDef leyenda stroke-dasharray: 6 4,fill:#f4f4f4,stroke:#777,color:#444
+    class LEY leyenda

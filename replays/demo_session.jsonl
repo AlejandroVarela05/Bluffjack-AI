@@ -1,0 +1,36 @@
+{"type": "session_start", "version_formato": 1, "origen": "SINTÉTICO: generado por scripts/make_demo_replay.py (no es una grabación real)", "alias": {"1": "J1", "2": "J2"}, "seq": 1}
+{"type": "vision.brief_event", "t": 1.0, "t_end": 1.0, "seat": 1, "value": {"blend": "browInnerUp", "dur": 0.28, "amp": 3.4, "asim_z": 0.6, "sostenida": false}, "quality": 0.9, "seq": 2}
+{"type": "vision.blink", "t": 2.2, "t_end": 2.2, "seat": 2, "value": {"dur": 0.15, "tasa": 14.0, "z": 0.3}, "quality": 0.9, "seq": 3}
+{"type": "rppg.hr", "t": 3.0, "t_end": 3.0, "seat": 1, "value": {"hr": 78.0, "snr": 4.0, "z": 0.4, "viejo": 0}, "quality": 0.78, "seq": 4}
+{"type": "rppg.hr", "t": 3.0, "t_end": 3.0, "seat": 2, "value": {"hr": 71.0, "snr": 5.5, "z": 0.1, "viejo": 0}, "quality": 0.85, "seq": 5}
+{"type": "vision.chip_push", "t": 5.8, "t_end": 5.8, "seat": 1, "value": {"rasgos": {"duracion": 1.4, "vel_max": 1.1}, "z": {"duracion": 1.6, "vel_max": -1.2, "submov": 1.9, "sparc": -1.4, "pausa": 1.1}, "calidad": 0.9}, "quality": 0.9, "seq": 6}
+{"type": "voice.start", "t": 5.9, "seat": 1, "seq": 7}
+{"type": "asr.command", "t": 6.8, "t_end": 7.8, "seat": 1, "confidence": 0.94, "value": {"texto": "apuesto veinte"}, "nbest": [["apuesto veinte", 0.94]], "seq": 8}
+{"type": "audio.table_talk", "t": 7.2, "t_end": 7.2, "seat": 1, "value": {"categoria": "positiva", "muletillas": 0, "ritmo": 2.8, "texto": "toma ya"}, "quality": 0.8, "seq": 9}
+{"type": "rppg.hr", "t": 7.5, "t_end": 7.5, "seat": 1, "value": {"hr": 84.0, "snr": 3.0, "z": 1.3, "viejo": 0}, "quality": 0.7, "seq": 10}
+{"type": "vision.adaptor", "t": 10.0, "t_end": 10.0, "seat": 2, "value": {"zona": "boca", "dur": 0.7, "dist_min": 0.2}, "quality": 0.9, "seq": 11}
+{"type": "voice.start", "t": 10.6, "seat": 2, "seq": 12}
+{"type": "asr.command", "t": 11.5, "t_end": 12.5, "seat": 2, "confidence": 0.91, "value": {"texto": "igualo"}, "nbest": [["igualo", 0.91]], "seq": 13}
+{"type": "voice.start", "t": 14.0, "seat": 1, "seq": 14}
+{"type": "asr.command", "t": 14.9, "t_end": 15.9, "seat": 1, "confidence": 0.93, "value": {"texto": "pido carta"}, "nbest": [["pido carta", 0.93]], "seq": 15}
+{"type": "vision.adaptor", "t": 16.0, "t_end": 16.0, "seat": 1, "value": {"zona": "nariz", "dur": 0.8, "dist_min": 0.25}, "quality": 0.9, "seq": 16}
+{"type": "vision.gaze", "t": 17.5, "t_end": 17.5, "seat": 1, "value": {"dur": 0.6, "tipo": "esquiva"}, "quality": 0.9, "seq": 17}
+{"type": "vision.fidget", "t": 18.0, "t_end": 18.0, "seat": 1, "value": {"z": 1.8, "energia_rel": 3.2}, "quality": 0.9, "seq": 18}
+{"type": "voice.start", "t": 22.1, "seat": 1, "seq": 19}
+{"type": "asr.command", "t": 23.0, "t_end": 24.0, "seat": 1, "confidence": 0.52, "value": {"texto": "enseño reina de picas"}, "nbest": [["enseño reina de picas", 0.52], ["enseño rey de picas", 0.41], ["enseño sota de picas", 0.07]], "seq": 20}
+{"type": "voice.start", "t": 26.1, "seat": 1, "seq": 21}
+{"type": "asr.command", "t": 27.0, "t_end": 28.0, "seat": 1, "confidence": 0.9, "value": {"texto": "uno"}, "nbest": [["uno", 0.9]], "seq": 22}
+{"type": "voice.start", "t": 29.1, "seat": 2, "seq": 23}
+{"type": "asr.command", "t": 30.0, "t_end": 31.0, "seat": 2, "confidence": 0.95, "value": {"texto": "me planto"}, "nbest": [["me planto", 0.95]], "seq": 24}
+{"type": "voice.start", "t": 32.1, "seat": 1, "seq": 25}
+{"type": "asr.command", "t": 33.0, "t_end": 34.0, "seat": 1, "confidence": 0.94, "value": {"texto": "me planto"}, "nbest": [["me planto", 0.94]], "seq": 26}
+{"type": "voice.start", "t": 35.1, "seat": 2, "seq": 27}
+{"type": "asr.command", "t": 36.0, "t_end": 37.0, "seat": 2, "confidence": 0.93, "value": {"texto": "paso"}, "nbest": [["paso", 0.93]], "seq": 28}
+{"type": "voice.start", "t": 38.1, "seat": 1, "seq": 29}
+{"type": "asr.command", "t": 39.0, "t_end": 40.0, "seat": 1, "confidence": 0.94, "value": {"texto": "apuesto treinta"}, "nbest": [["apuesto treinta", 0.94]], "seq": 30}
+{"type": "voice.start", "t": 41.1, "seat": 2, "seq": 31}
+{"type": "asr.command", "t": 42.0, "t_end": 43.0, "seat": 2, "confidence": 0.92, "value": {"texto": "igual"}, "nbest": [["igual", 0.92]], "seq": 32}
+{"type": "voice.start", "t": 45.1, "seat": 1, "seq": 33}
+{"type": "asr.command", "t": 46.0, "t_end": 47.0, "seat": 1, "confidence": 0.96, "value": {"texto": "jugador uno enseña tres de corazones"}, "nbest": [["jugador uno enseña tres de corazones", 0.96]], "seq": 34}
+{"type": "voice.start", "t": 49.1, "seat": 2, "seq": 35}
+{"type": "asr.command", "t": 50.0, "t_end": 51.0, "seat": 2, "confidence": 0.95, "value": {"texto": "jugador dos enseña nueve de diamantes"}, "nbest": [["jugador dos enseña nueve de diamantes", 0.95]], "seq": 36}

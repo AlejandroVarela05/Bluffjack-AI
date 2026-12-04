@@ -1,0 +1,36 @@
+%% Motor de inferencia de BluffJack (src/bluffjack/inference/), versión para la memoria, parte 2 de 2: de la orden de juego al modelo de farol, la auditoría y la actualización (secciones ④ a ⑧ de la sección 3.3). Los recuadros «viene de la parte 1» resumen lo que sale de las secciones ① y ②. Trazo discontinuo = existe en el código, pero hoy nadie lo alimenta.
+%%{init: {"flowchart": {"wrappingWidth": 420, "nodeSpacing": 35, "rankSpacing": 55, "curve": "basis", "padding": 12}}}%%
+flowchart TB
+    LB(["<b>Viene de la parte 1</b><br/>① Línea base robusta"])
+    QUAL(["<b>Viene de la parte 1</b><br/>② Calidad por modalidad"])
+    PER[("<b>Perfil guardado</b> (SQLite)<br/>línea base · pesos β · estadísticas")]
+    subgraph Decision["Camino de decisión, al aceptar una orden de juego"]
+        EV["<b>Orden aceptada</b> (engine._al_comando)<br/>apostar · subir · pasar · igualar ·<br/>plantarse · carta"]
+        EMB["<b>Embedding de la ventana y rareza</b><br/>engine.embeddings_ventana: nadie lo rellena<br/>el bloque embedding (17 rasgos)<br/>llega siempre ausente"]
+        VEC["<b>④ Vector de rasgos de la decisión</b><br/>(feature_blocks.construir)<br/>• huella de la ventana: desde el inicio de su<br/>   última ventana de observación (máximo 30 s atrás)<br/>   hasta la orden + latencia de decisión<br/>+ contexto de juego<br/>6 bloques, 46 rasgos acotados<br/>bloque con peso bajo 0,25 → todo a 0, ausente<br/>sin biometría: solo el bloque de juego"]
+        PRIOR["<b>Punto de partida del modelo</b> (engine.sentar)<br/>• jugador nuevo: prior β de su nivel declarado<br/>   (novato · intermedio · experto), levels.py<br/>   intercepto −0,6, escala 0,5<br/>• jugador conocido: β guardados en su perfil"]
+        MOD["<b>⑤ Modelo de farol del jugador</b> (bluff_model.py)<br/>regresión logística<br/>logit = β0 + Σ βk·xk · p = sigmoide(logit)<br/>con el prior y sin señales: p = sigmoide(−0,6) ≈ 0,35<br/>menos de 5 eventos etiquetados: «calibrando»"]
+    end
+    AUD["<b>⑥ Auditoría del showdown</b> (audit.py)<br/>con la suma real de cada jugador etiqueta<br/>cada decisión (labels.py): 1 engañosa,<br/>0 honesta, sin etiqueta si es ambigua<br/>la empareja con la p guardada<br/>acierto = (p mayor que 0,5) igual a la etiqueta"]
+    UPD["<b>⑦ Actualización del modelo</b> (ajustar_map)<br/>MAP con Newton-Raphson, hasta 8 iteraciones<br/>(para si el paso es menor que 1e-6)<br/>reajusta desde el prior con todos los eventos<br/>de la sesión · regularizado con τ = 1,0"]
+    AUX["<b>Estadísticas del jugador</b><br/>nivel observado, desde 10 eventos etiquetados:<br/>el prior de nivel que mejor explica sus eventos<br/>marcador IA contra rival (McNemar exacto)"]
+    GUARDA["<b>⑧ Perfil</b> (engine.guardar_perfiles)<br/>al terminar la sesión: pesos β, línea base<br/>y estadísticas, solo si marcó «recuérdame»<br/>y tiene biometría"]
+    UI["<b>Interfaz web</b><br/>veredicto del showdown: p, 3 mayores<br/>contribuciones βk·xk y acierto"]
+    LEY["Leyenda: trazo discontinuo = existe en el código,<br/>pero hoy nadie lo alimenta"]
+    LB -- "z de gestos, mirada y latencia" --> VEC
+    QUAL -- "peso de cada bloque: su calidad,<br/>o 0 si no está disponible" --> VEC
+    EV --> VEC
+    EMB -.-> VEC
+    VEC -- "x" --> MOD
+    PER --> PRIOR
+    PRIOR -- "β inicial" --> MOD
+    MOD -- "p, contribuciones y x,<br/>guardados por id de acción" --> AUD
+    AUD --> UPD
+    UPD -- "β nuevos para la siguiente decisión" --> MOD
+    AUD --> AUX
+    AUD --> UI
+    UPD --> GUARDA
+    AUX --> GUARDA
+    GUARDA ~~~ LEY
+    classDef noalimentado stroke-dasharray: 6 4,fill:#f4f4f4,stroke:#777,color:#444
+    class EMB,LEY noalimentado

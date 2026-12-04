@@ -1,0 +1,43 @@
+=== E9 · 2026-11-18 02:10:45 · semilla 11 ===
+Modelo gemma3:1b · instrucción «base» · temperatura 0.2
+Calentando el modelo (la 1.ª ejecución sin calentar dejó 11 de 30 resúmenes en timeout por la carga en frío)...
+mano 1: llm · El jugador ha apostado 10 veces y ha igualado la apuesta. El jugador tiene 13 puntos.
+mano 2: llm · El jugador 1 ha apostado 50 euros y ha ganado la mano. El jugador 2 ha perdido la mano.
+mano 3: llm · El jugador 2 ha ganado la mano con una suma de 20 puntos. El jugador 1 perdió con una suma
+mano 4: llm · El jugador 2 gana con una suma de 19.
+El jugador 1 pierde con una suma de 7.
+mano 5: llm · El jugador 2 ha apostado 10 puntos, y el jugador 1 ha ganado 17 puntos.
+mano 6: llm · El jugador 2 gana con una mano de 6, 20 puntos.
+mano 7: llm · El jugador tiene una mano de 7, y el ganador gana 17 puntos.
+mano 8: llm · El jugador 1 ha apostado 10 unidades, y el jugador 2 ha igualado.
+mano 9: llm · El jugador tiene una mano de 9, y el ganador tiene 14 puntos. El jugador ha apostado 10 pu
+mano 10: llm · El jugador tiene una mano de 10, y el ganador gana 20 puntos.
+mano 11: llm · El jugador tiene una mano de tréboles y dos tréboles, y el ganador tiene 21 puntos. El jug
+mano 12: llm · El jugador ha apostado con un 12 y ha ganado con un 18.
+mano 13: llm · El jugador tiene una mano de diamantes, el ganador tiene 20 puntos y el jugador gana 20 pu
+mano 14: llm · El jugador 2 gana con una mano de 14, con una suma de 17.
+mano 15: llm · El jugador ha apostado 20 en el asiento 1 y ha igualado en el asiento 2. El jugador gana 1
+mano 16: llm · El jugador ha apostado 50 euros y ha ganado 18.
+mano 17: llm · El jugador ha apostado con 50 euros y ha ganado con 14 euros.
+mano 18: llm · El jugador tiene una mano de 18, y el ganador gana 17 puntos. El jugador ha dicho cuatro d
+mano 19: llm · El jugador tiene una mano de 19, y el ganador gana 20 puntos. El jugador ha apostado 10 pu
+mano 20: llm · El jugador 1 ha apostado 20 puntos y ha ganado la mano. El jugador 2 ha igualado la apuest
+mano 21: llm · El jugador ha apostado con éxito, ganando 16 puntos. El jugador ha dejado que el ganador o
+mano 22: plantilla · Mano 22: gana el jugador 2 con 19. El jugador 1 sumó 10 y el jugador 2 sumó 19.
+mano 23: llm · El jugador 1 ha apostado 20 euros y ha ganado la mano. El jugador 2 ha perdido la mano.
+mano 24: llm · El jugador 1 ha apostado 50 euros. El jugador 2 ha ganado 20 euros.
+mano 25: llm · El jugador 1 ha apostado 50 euros y ha ganado la mano. El jugador 2 ha perdido la mano.
+mano 26: llm · El jugador 2 ha apostado 20 euros. El jugador 1 ha ganado 16 euros.
+mano 27: llm · El jugador ha apostado 50 euros y ha ganado 18.
+El jugador tiene una mano de 27 cartas, co
+mano 28: llm · El jugador 1 tiene una mano de diamantes y gana con 18 puntos. El jugador 2 ha apostado 50
+mano 29: llm · El jugador ha apostado 20 y ha igualado. El jugador gana 18 puntos.
+mano 30: llm · El jugador 2 ha apostado 20 en la mano 30, y el jugador 1 ha ganado 20.
+[métrica] resumenes_totales = 30
+[métrica] porcentaje_con_dato_inventado_antes_de_verificar = 3.333 n=30
+[métrica] porcentaje_rechazados = 3.333 n=30
+[métrica] timeouts_o_sin_respuesta = 0 n=30
+[métrica] latencia_p50_s = 0.4706 n=30
+[métrica] latencia_p95_s = 0.6301 n=30
+[métrica] datos_falsos_mostrados = 0 n=30
+[métrica] criterio_cero_datos_falsos_mostrados = 1

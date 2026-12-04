@@ -1,0 +1,43 @@
+%% Secuencia 3, versión para la memoria: se silencia el micrófono con F8 durante una apuesta, con el teclado como plan B. El 3,9 s sale de docs/user_study/hojas_rellenas/HOJA_PARTE_B_rellena.md (Parte B, 02/12/2026). Lo que va dentro del recuadro amarillo no lo explica el código de este repositorio (ver el aviso que lleva dentro).
+%%{init: {"sequence": {"wrap": true, "width": 170, "actorMargin": 30, "messageMargin": 38, "boxMargin": 10, "mirrorActors": true}}}%%
+sequenceDiagram
+    autonumber
+    actor J as Jugador
+    box transparent Interfaz
+        participant Web as Web<br/>(navegador y servidor)
+        participant Fal as Fallos<br/>(runtime/faults.py)
+    end
+    box transparent Audio
+        participant Mic as Micrófono<br/>(AudioSource)
+        participant Vad as Audio<br/>(VAD + Vosk)
+    end
+    box transparent Decisión
+        participant Pol as Políticas<br/>(histéresis)
+        participant Fus as Fusión<br/>de órdenes
+        participant FSM as Máquina<br/>de estados
+    end
+    J->>Web: pulsa F8
+    Web->>Fal: debug_fault(F8) →<br/>alterna «micro_silenciado»
+    Fal-->>Web: evento fault activo
+    Web-->>J: aviso «Fallo provocado: ACTIVO» (4 s)
+    par El micrófono cae
+        loop cada bloque de 32 ms
+            Mic->>Mic: fallo activo → muestras a 0<br/>(el bloque se entrega igual)
+            Mic->>Vad: bloque de ceros
+        end
+        Note over Mic,Vad: el vigilante solo avisa si no llega ningún bloque en 2 s (aquí sí llegan)
+        Vad->>Vad: solo ve ceros → ni voice.start ni voice.end,<br/>la voz no da órdenes
+        rect rgb(255, 243, 205)
+            Note over Mic,Pol: ⚠ Sin explicar en el código: nada publica la calidad de «audio»<br/>(solo cara, manos y pulso emiten QUALITY). En E7 se inyecta con pol.registrar
+            Pol->>Pol: calidad de audio bajo 0,5 durante más de 1,0 s (T_MALA_S)<br/>→ audio NO disponible
+            Pol-->>Web: banner «Mucho ruido: usa el teclado»
+            Pol->>Pol: peso del bloque voz_habla = 0 para el motor de inferencia<br/>(señales solo visuales)
+        end
+    and El teclado sigue dando órdenes
+        J->>Web: tecla C (igualar)
+        Web->>Fus: al_recibir_comando_teclado (confianza 1,0)
+        Fus->>FSM: igualar, origen teclado
+        FSM->>FSM: la fase NO cambia por el fallo,<br/>la orden se aplica
+        FSM-->>Web: state (la partida sigue)
+    end
+    Note over J,FSM: Parte B, 02/12/2026: 3,9 s desde F8 hasta el banner, el aviso más lento de los cuatro que salieron<br/>(F5 1,4 s · F7 1,8 s · F9 2,2 s, F6 no avisó) y por encima del objetivo de 2 s

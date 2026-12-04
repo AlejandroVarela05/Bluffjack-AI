@@ -1,0 +1,18 @@
+=== E5 · 2026-12-01 18:56:27 · semilla 42 ===
+[métrica] pautas_excluidas_por_error_del_autor = 0 n=24
+Vídeo 1280x720 a 30.0 fps; la línea base se calibra con el bloque de reposo (hasta 75 s)
+  1.7 min procesados
+  3.3 min procesados
+  5.0 min procesados
+  6.7 min procesados
+  8.3 min procesados
+[métrica] empuje_fichas_aciertos = 21
+[métrica] empuje_fichas_pautas = 24
+[métrica] empuje_fichas_falsos_positivos = 8
+[métrica] empuje_fichas_precision = 0.7241
+[métrica] empuje_fichas_recall = 0.875
+[métrica] empuje_fichas_f1 = 0.7925
+[métrica] empuje_fichas_f1_por_publicacion = 0
+[métrica] fp_por_min_empuje_fichas_B1_reposo = 0
+[métrica] auc_empuje_seguro_vs_titubeante = 0.4921 n=16
+[métrica] criterio_mano_a_la_cara_f1_ge_0_8 = 0
